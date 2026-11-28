@@ -1,0 +1,24 @@
+.git/
+.github/
+.expo/
+node_modules/
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/coverage/
+**/dist/
+**/build/
+**/*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+# Private tooling and design folders (not in the public export; never needed in an image).
+specs/
+.specify/
+.claude/
+.impeccable/
+.public-export/
+y-yoga-studio-ux-design-&-booking-app/

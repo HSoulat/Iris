@@ -1,0 +1,2335 @@
+{
+  "common": {
+    "retry": "Try again",
+    "close": "Close",
+    "frenchOnly": "Available in French only",
+    "opensExternally": "opens outside the app"
+  },
+  "states": {
+    "loading": "Loading…",
+    "error": "Something went wrong. Check your connection and try again.",
+    "updated": "This information has just been updated."
+  },
+  "appearance": {
+    "label": "Appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "Automatic"
+  },
+  "language": {
+    "label": "Language",
+    "fr": "Français",
+    "en": "English"
+  },
+  "availability": {
+    "available": "{{count}} places left",
+    "almost_full": "Almost full",
+    "full": "Full, join waitlist",
+    "cancelled": "Cancelled"
+  },
+  "nav": {
+    "home": "Home",
+    "schedule": "Schedule",
+    "teachers": "Teachers",
+    "news": "News",
+    "pricing": "Pricing",
+    "mySpace": "My space",
+    "signIn": "Sign in",
+    "main": "Main navigation",
+    "skipToContent": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "more": "More"
+  },
+  "header": {
+    "buyPass": "Buy a pass",
+    "personalMenu": "My space, {{name}}"
+  },
+  "footer": {
+    "information": "Information",
+    "terms": "Terms of use",
+    "privacy": "Privacy",
+    "cancellation": "Cancellation policy",
+    "sourceCode": "Source code",
+    "about": "About Iris",
+    "sections": {
+      "explore": "Explore",
+      "hours": "Hours & arrival",
+      "information": "Information"
+    },
+    "directions": "Directions",
+    "bottom": "© {{year}} {{studio}}"
+  },
+  "home": {
+    "nextClasses": "Next classes",
+    "dayToday": "Today",
+    "dayTomorrow": "Tomorrow",
+    "nextClass": "Your next class",
+    "nextClassesBooked": "Your next classes",
+    "fullSchedule": "Full schedule",
+    "teachers": "Our teachers",
+    "allTeachers": "All teachers",
+    "news": "News",
+    "allNews": "All news",
+    "readMore": "Read more",
+    "findClass": "Find a class",
+    "seePrices": "See prices",
+    "noClassesTitle": "No classes are scheduled yet",
+    "noClassesBody": "Check back soon: the next schedule will appear here.",
+    "noClassesBodyContact": "Check back soon: the next schedule will appear here. You can also contact us.",
+    "contactUs": "Contact us",
+    "seeNews": "See the news",
+    "pricing": {
+      "title": "Pricing",
+      "more": "See all prices"
+    }
+  },
+  "teachers": {
+    "title": "Teachers",
+    "description": "The studio's teachers and their classes.",
+    "empty": "Teacher profiles will be published soon.",
+    "seeClasses": "See {{name}}'s classes",
+    "showcase": {
+      "group": "Teachers",
+      "classesThisWeek_one": "{{count}} class this week",
+      "classesThisWeek_other": "{{count}} classes this week",
+      "viewSessions": "View sessions",
+      "showing": "Showing {{name}}"
+    }
+  },
+  "news": {
+    "title": "News",
+    "description": "News and announcements from the studio.",
+    "empty": "No news yet."
+  },
+  "pages": {
+    "notFound": "This page does not exist or is no longer published.",
+    "description": "Information from the studio."
+  },
+  "class": {
+    "row": {
+      "teacher": "Teacher"
+    },
+    "level": "Level: {{level}}",
+    "unavailableTitle": "This class is no longer available",
+    "unavailableBody": "It may have been cancelled or removed from the schedule.",
+    "seeSchedule": "See the schedule",
+    "free": "Free",
+    "passEligible": "can be paid with a class pass",
+    "placesLeft_one": "{{count}} place left out of {{capacity}}",
+    "placesLeft_other": "{{count}} places left out of {{capacity}}",
+    "policyTitle": "Cancellation",
+    "policyBody": "Free cancellation up to 24 hours before the class: refund to the original payment method, or the session goes back on your pass. Within 24 hours, no refund.",
+    "withTeacher": "With",
+    "pendingNote": "Your booking is waiting for payment confirmation.",
+    "waitingNote": "You are on the waitlist; we will let you know if a place opens up.",
+    "offeredNote": "A place is offered to you: book it before it expires.",
+    "waitlistNote": "This class is full: join the waitlist and we will let you know if a place opens up.",
+    "action": {
+      "book": "Book",
+      "join_waitlist": "Join waitlist",
+      "sign_in": "Sign in to book",
+      "booked": "Booked",
+      "not_available": "Not available",
+      "teaching": "You teach this class"
+    },
+    "description": "Class details, schedule and booking."
+  },
+  "schedule": {
+    "title": "Schedule",
+    "description": "This week's classes, day by day, with places left.",
+    "timeZone": "Times shown in the studio's time zone ({{zone}})",
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "weekOf": "Week of {{date}}",
+    "thisWeek": "This week",
+    "filters": "Filters",
+    "filtersButton": "Filters",
+    "filtersButtonShown": "Filters · {{count}}",
+    "filtersClose": "Done",
+    "filtersButtonCount": "Filters ({{count}})",
+    "time": "Time of day",
+    "times": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "all": "All",
+    "allLevels": "All levels",
+    "allTeachers": "All teachers",
+    "level": "Level",
+    "teacher": "Teacher",
+    "clear": "Clear filters",
+    "noMatch": "No class matches these filters this week.",
+    "emptyWeek": "No classes this week.",
+    "listHeading": "Classes of the day",
+    "emptyDay": "No classes on this day.",
+    "nextDay": "Next day with classes",
+    "today": "Today",
+    "strip": {
+      "label": "Days of the week",
+      "today": "today",
+      "selected": "selected",
+      "count_one": "{{count}} class",
+      "count_other": "{{count}} classes",
+      "status_one": "{{count}} class on {{date}}",
+      "status_other": "{{count}} classes on {{date}}"
+    },
+    "row": {
+      "book": "Book {{title}}, {{day}} at {{time}}",
+      "waitlist": "Join waitlist for {{title}}, {{day}} at {{time}}",
+      "spotsLeft": "{{count}} spots left",
+      "fewSpots_one": "Only {{count}} spot left",
+      "fewSpots_other": "Only {{count}} spots left",
+      "full": "Full"
+    },
+    "past": {
+      "show": "Previous classes ({{count}})",
+      "hide": "Hide previous classes",
+      "none": "No more upcoming classes on this day."
+    }
+  },
+  "auth": {
+    "signInTitle": "Sign in",
+    "registerTitle": "Create an account",
+    "notConfigured": "Signing in from the browser is not available on this site yet.",
+    "back": "Back",
+    "continueWithProvider": "You will continue on the studio's secure sign-in page, then come back here.",
+    "failed": "Sign-in did not complete. Please try again.",
+    "acceptAgreement": "I accept the terms of use and the privacy notice",
+    "signInIntro": "You will continue on the studio's secure sign-in page, then come back here.",
+    "signInAction": "Sign in",
+    "createAccountLink": "Create an account",
+    "errors": {
+      "sign_in_cancelled": "Sign-in was cancelled. You can try again.",
+      "sign_in_expired": "The sign-in took too long or was interrupted. Please try again.",
+      "sign_in_unavailable": "Sign-in is not available right now. Please try again in a moment.",
+      "account_disabled": "This account is disabled. Please contact the studio.",
+      "sign_in_failed": "Sign-in did not complete. Please try again."
+    }
+  },
+  "reverify": {
+    "title": "Confirm it's you",
+    "body": "For your security, please sign in again to continue.",
+    "unsaved": "Anything you have typed and not saved will be lost.",
+    "continue": "Continue",
+    "cancel": "Cancel"
+  },
+  "book": {
+    "title": "Book",
+    "waitlistTitle": "Join the waitlist",
+    "payWith": "Pay with",
+    "online": "Online payment",
+    "pass_one": "My pass ({{count}} session left)",
+    "pass_other": "My pass ({{count}} sessions left)",
+    "passPicker": "Choose which pass to use",
+    "passOption_one": "{{count}} session left, expires {{date}}",
+    "passOption_other": "{{count}} sessions left, expires {{date}}",
+    "voucher": "Voucher",
+    "voucherCode": "Voucher code",
+    "checkVoucher": "Check",
+    "voucherTotal": "Voucher accepted: total {{total}}",
+    "voucherRejected": "This voucher cannot be used for this class.",
+    "voucherUnavailable": "The voucher could not be checked. Please try again.",
+    "confirm": "Confirm booking",
+    "ownClass": "You teach this class, so you cannot book it.",
+    "failed": "The booking did not go through. Please try again in a moment."
+  },
+  "payment": {
+    "pendingBadge": "Payment being confirmed",
+    "waitingBody": "We are waiting for your payment to be confirmed. This usually takes a few seconds.",
+    "slowBody": "Your payment is still being confirmed. We will let you know as soon as it is; your place stays held until the reservation expires.",
+    "myBookings": "My bookings",
+    "confirmedBadge": "Confirmed",
+    "confirmedTitle": "Your booking is confirmed",
+    "seeBooking": "See my booking",
+    "failedBadge": "Payment not completed",
+    "failedBody": "The payment did not go through and the place was released. You can book again.",
+    "bookAgain": "Book again"
+  },
+  "waitlist": {
+    "title": "My waitlist",
+    "empty": "You are not on any waitlist.",
+    "offered": "A place is offered to you",
+    "offerUntil": "Book before {{time}}",
+    "waiting": "Waiting, position {{position}}",
+    "seeClass": "See the class",
+    "withdraw": "Withdraw"
+  },
+  "legal": {
+    "cancellationTitle": "Cancellation policy",
+    "cancellationDescription": "When and how you can cancel a booking.",
+    "termsDescription": "The terms of use of the studio.",
+    "privacyDescription": "How the studio handles your personal data.",
+    "termsTitle": "Terms of use",
+    "privacyTitle": "Privacy policy",
+    "notPublished": "The studio has not published this document yet.",
+    "version": "Version {{version}}",
+    "maps": {
+      "title": "Maps",
+      "body": "When a map is shown, your browser contacts OpenStreetMap, which receives your IP address and browser details. No map is loaded without your consent.",
+      "policy": "OpenStreetMap Foundation privacy policy",
+      "stateOn": "Maps load automatically on this device.",
+      "stateOff": "Maps ask before loading.",
+      "stop": "Stop loading maps automatically"
+    }
+  },
+  "countdown": {
+    "label": "Time left:",
+    "announce_one": "Less than a minute left",
+    "announce_other": "{{count}} minutes left",
+    "expired": "Your reservation has expired and the place was released.",
+    "bookAgain": "Book again"
+  },
+  "bookings": {
+    "title": "My bookings",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "emptyUpcoming": "No upcoming bookings.",
+    "emptyPast": "No past bookings.",
+    "findClass": "Find a class",
+    "offerNotice": "A place opened up for you",
+    "offerAction": "See the offer",
+    "classCancelled": "Class cancelled",
+    "status": {
+      "pending_payment": "Waiting for payment",
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled",
+      "expired": "Expired",
+      "attended": "Attended",
+      "absent": "Absent"
+    },
+    "pay": "Pay now",
+    "usePass_one": "Use my pass ({{count}} session)",
+    "usePass_other": "Use my pass ({{count}} sessions)",
+    "passPending": "Your pass is being applied; we will confirm in a moment.",
+    "addToCalendar": "Add to calendar",
+    "addToCalendarFor": "Add to calendar: {{title}}, {{date}}",
+    "cancelFor": "Cancel booking: {{title}}, {{date}}",
+    "cancel": "Cancel booking",
+    "cancelTitle": "Cancel this booking?",
+    "keep": "Keep my booking",
+    "confirmCancel": "Confirm cancellation",
+    "cancelFailed": "The cancellation did not go through. Please try again.",
+    "actionFailed": "That did not go through. Please try again.",
+    "outcomeTitle": "What will happen"
+  },
+  "outcome": {
+    "refund": "More than 24 hours before the class: you will be refunded to your original payment method.",
+    "pass": "More than 24 hours before the class: the session goes back on your pass.",
+    "late": "Within 24 hours of the class: no refund applies.",
+    "free": "Free class: nothing to refund.",
+    "release": "Your pending reservation will be released; you will not be charged.",
+    "refund_requested": "A refund to your original payment method has been requested.",
+    "pass_session_restore_requested": "The session will go back on your pass.",
+    "no_refund_within_24_hours": "Cancelled within 24 hours of the class: no refund.",
+    "no_charge": "Nothing was charged.",
+    "reservation_released": "Your reservation was released."
+  },
+  "menu": {
+    "label": "My space",
+    "bookings": "My bookings",
+    "waitlist": "My waitlist",
+    "passes": "Buy a pass",
+    "notifications": "Notification preferences",
+    "profile": "My profile",
+    "account": "My account",
+    "signOut": "Sign out",
+    "admin": "Administration"
+  },
+  "account": {
+    "title": "My account",
+    "preferences": "Preferences",
+    "languageNote": "The language you choose is also used for your emails and notifications.",
+    "about": "About Iris",
+    "staff": {
+      "notifications": {
+        "title": "Notification preferences",
+        "intro": "Choose how the studio keeps you informed. Each change is saved straight away."
+      }
+    }
+  },
+  "admin": {
+    "menu": {
+      "label": "Administration menu",
+      "overview": "Overview",
+      "schedule": "Schedule",
+      "rosters": "Classes and attendance",
+      "bookings": "Bookings & waitlists",
+      "content": "Content",
+      "appearance": "Appearance",
+      "offers": "Passes & vouchers",
+      "finance": "Finance & reports",
+      "team": "Team",
+      "teacherProfile": "Public teacher profile",
+      "security": "Security log",
+      "settings": "Studio settings",
+      "account": "My account",
+      "publicSite": "← See the public site",
+      "about": "About",
+      "collapse": "Collapse the menu",
+      "expand": "Expand the menu",
+      "group": {
+        "teaching": "Teaching",
+        "site": "Public site",
+        "business": "Business",
+        "administration": "Administration"
+      }
+    },
+    "reserved": {
+      "title": "Reserved for the studio owner",
+      "body": "This part of the administration is available to the studio owner only.",
+      "back": "Back to Overview"
+    },
+    "overview": {
+      "title": "Overview",
+      "quick": {
+        "title": "Quick actions",
+        "schedule": "Schedule a class",
+        "news": "Publish news",
+        "invite": "Invite a professor"
+      },
+      "today": {
+        "title": "Today’s classes",
+        "empty": "No classes today.",
+        "loadError": "Today’s classes could not be loaded."
+      },
+      "attention": {
+        "title": "Needs attention",
+        "empty": "Nothing needs your attention.",
+        "partial": "Some alerts could not be loaded. The ones below are incomplete.",
+        "loadError": "The alerts could not be loaded.",
+        "kind": {
+          "change_confirmation_pending_one": "{{count}} class change awaiting confirmation",
+          "change_confirmation_pending_other": "{{count}} class changes awaiting confirmation",
+          "class_cancellation_processing_one": "{{count}} class cancellation in progress",
+          "class_cancellation_processing_other": "{{count}} class cancellations in progress",
+          "class_cancellation_failed_one": "{{count}} class cancellation failed",
+          "class_cancellation_failed_other": "{{count}} class cancellations failed",
+          "pass_restoration_failed_one": "{{count}} pass restoration failed",
+          "pass_restoration_failed_other": "{{count}} pass restorations failed",
+          "refund_failed_one": "{{count}} refund failed",
+          "refund_failed_other": "{{count}} refunds failed",
+          "invitation_pending_one": "{{count}} invitation pending",
+          "invitation_pending_other": "{{count}} invitations pending",
+          "offboarding_in_progress_one": "{{count}} departure in progress",
+          "offboarding_in_progress_other": "{{count}} departures in progress",
+          "account_deletion_stalled_one": "{{count}} account deletion stalled",
+          "account_deletion_stalled_other": "{{count}} account deletions stalled"
+        }
+      },
+      "figures": {
+        "title": "Figures"
+      },
+      "period": {
+        "label": "Period",
+        "week": "This week",
+        "month": "This month",
+        "custom": "Custom",
+        "from": "From",
+        "to": "To",
+        "apply": "Apply",
+        "invalid": "Choose a start and an end date, the start not after the end, within 366 days."
+      },
+      "stats": {
+        "title": "Studio activity",
+        "bookings": "Bookings",
+        "cancellations": "Cancellations",
+        "offersMade": "Waitlist offers made",
+        "offersClaimed": "Waitlist offers claimed",
+        "fillRate": "Average fill rate: {{rate}}",
+        "fillRateLabel": "Average fill rate",
+        "loadError": "The activity figures could not be loaded."
+      },
+      "finance": {
+        "title": "Finance summary",
+        "gross": "Gross",
+        "refunds": "Refunds",
+        "net": "Net",
+        "vat": "VAT collected",
+        "passesSold": "Passes sold",
+        "loadError": "The finance summary could not be loaded."
+      }
+    },
+    "bookings": {
+      "title": "Bookings & waitlists",
+      "searchClass": "Search a class by title or teacher",
+      "searchStudent": "Search a student by name or email",
+      "full": "Full",
+      "noClasses": "No class matches in this period.",
+      "noBookings": "No booking matches.",
+      "openAction": "Open",
+      "open": "Open {{title}}",
+      "loadError": "The bookings could not be loaded.",
+      "dismiss": "Close",
+      "rowStatus": "Booking: {{booking}} · Payment: {{payment}}",
+      "cancelFor": "Cancel the booking of {{name}}",
+      "field": {
+        "reason": "Reason",
+        "amount": "Amount ({{currency}})",
+        "position": "New position (1 is first)"
+      },
+      "cancellation": {
+        "processing": "Class cancellation in progress",
+        "completed": "Class cancellation completed",
+        "failed": "Class cancellation failed for some bookings",
+        "counts": "{{bookings}} bookings affected · {{refunds}} refunds · {{restorations}} pass sessions restored"
+      },
+      "cancel": {
+        "action": "Cancel for student",
+        "title": "Cancel this booking for the student?",
+        "consequence": "The booking is cancelled and the student is notified of the cancellation and its outcome. This cannot be undone.",
+        "outcomeRefund": "Under the normal rule (more than 24 hours before class), the student is refunded to the original payment method, or the pass session is restored.",
+        "outcomeLate": "Under the normal rule (less than 24 hours before class), there is no refund and no pass session is restored.",
+        "override": "Refund anyway",
+        "overrideConsequence": "Refunds the payment or restores the pass session even though the 24-hour rule would not. This is recorded in the security log.",
+        "confirm": "Cancel the booking"
+      },
+      "partialEntry": {
+        "title": "Refund part of a payment",
+        "field": "Payment reference",
+        "hint": "Paste the payment ID from the payment record or the finance report.",
+        "open": "Open the partial refund",
+        "done": "The refund was requested.",
+        "invalid": "Enter a valid payment ID."
+      },
+      "partial": {
+        "title": "Partial refund",
+        "consequence": "The amount goes back to the original payment method and the student is notified. The booking or pass is unchanged. This cannot be undone.",
+        "remaining": "Still refundable: {{remaining}}",
+        "confirm": "Refund this amount"
+      },
+      "retryRefund": {
+        "title": "Retry the refund?",
+        "consequence": "The same refund is sent again with its original key, so the student is never refunded twice.",
+        "confirm": "Retry the refund"
+      },
+      "retryRestoration": {
+        "title": "Retry the pass restoration?",
+        "consequence": "The same restoration is sent again with its original key, so a session is never restored twice.",
+        "confirm": "Retry the restoration"
+      },
+      "offerPlace": {
+        "title": "Offer the free place to this student?",
+        "consequence": "The student gets the normal offer window and payment rules. The other waiting students keep their entries.",
+        "confirm": "Offer the place"
+      },
+      "moveWaitlist": {
+        "title": "Move this waiting entry",
+        "consequence": "Nobody is removed from the waitlist; the other entries shift.",
+        "confirm": "Move the entry"
+      },
+      "error": {
+        "reasonRequired": "A reason is required.",
+        "amount": "Enter an amount greater than zero, within the currency's decimals.",
+        "exceeds": "The amount is more than what is left to refund. Only {{remaining}} can still be refunded.",
+        "position": "Enter a position of 1 or more.",
+        "forbidden": "Only the studio owner can do this.",
+        "notFound": "This item no longer exists.",
+        "conflict": "This action is no longer possible. Reload and check the current state.",
+        "unavailable": "The action could not be recorded right now. Nothing was done; try again.",
+        "generic": "The action did not go through."
+      }
+    },
+    "finance": {
+      "title": "Finance & reports",
+      "adjustmentsLink": "Adjustments",
+      "totals": "Period totals",
+      "downloads": "Downloads",
+      "gross": "Gross revenue",
+      "discounts": "Discounts",
+      "refunds": "Refunds",
+      "adjustments": "Adjustments",
+      "net": "Net revenue",
+      "vat": "VAT collected",
+      "payments": "Payments",
+      "refundCount": "Refunds issued",
+      "passesSold": "Passes sold",
+      "passSessionsUsed": "Pass sessions used",
+      "vouchersRedeemed": "Vouchers redeemed",
+      "downloadCsv": "Download spreadsheet (CSV)",
+      "downloadPdf": "Download summary (PDF)",
+      "downloadWebOnly": "Financial reports can be downloaded from the web version of Iris.",
+      "downloadError": "The report could not be downloaded. Nothing was delivered; try again.",
+      "loadError": "The finance figures could not be loaded.",
+      "adjustmentsTitle": "Adjustments",
+      "backToFinance": "Back to Finance & reports",
+      "record": "Record an adjustment",
+      "recordConfirm": "Record adjustment",
+      "cancel": "Cancel",
+      "immutableNotice": "An adjustment is a bookkeeping correction. It moves no money, notifies no one, and cannot be edited or deleted afterwards. To correct a mistake, record another adjustment.",
+      "adjustmentsEmpty": "No adjustments in this period.",
+      "adjustmentsLoadError": "The adjustments could not be loaded.",
+      "adjustmentMeta": "Payment {{payment}} · {{date}}",
+      "field": {
+        "payment": "Original payment",
+        "paymentHint": "Payment identifier",
+        "amount": "Signed amount ({{currency}})",
+        "amountHint": "-12.50 or 5",
+        "reason": "Reason"
+      },
+      "error": {
+        "paymentRequired": "Enter the identifier of the original payment.",
+        "amount": "Enter a non-zero amount, positive or negative, within the currency's decimals.",
+        "reasonRequired": "A reason is required.",
+        "paymentNotFound": "No payment matches this identifier.",
+        "invalid": "The adjustment was refused. Check the amount and the reason.",
+        "unavailable": "The adjustment could not be recorded right now. Try again.",
+        "generic": "The adjustment could not be recorded."
+      },
+      "searchAdjustments": "Search by reference or reason"
+    },
+    "form": {
+      "unsavedChanges": "You have unsaved changes. Leave without saving?",
+      "leave": "Leave",
+      "stay": "Stay",
+      "saveFailed": "The changes could not be saved.",
+      "draftRestored": "Your unsaved changes were restored.",
+      "discardDraft": "Discard the draft",
+      "required": "This field is required."
+    },
+    "confirm": {
+      "description": "Please check what this does before you continue.",
+      "cancel": "Cancel"
+    },
+    "list": {
+      "statusAll": "All",
+      "loadMore": "Load more",
+      "loadingMore": "Loading…",
+      "loadMoreError": "More results could not be loaded. Try again.",
+      "status": {
+        "label": "Status",
+        "draft": "Draft",
+        "published": "Published",
+        "archived": "Archived",
+        "active": "Active",
+        "inactive": "Inactive",
+        "scheduled": "Scheduled",
+        "cancelled": "Cancelled",
+        "completed": "Completed",
+        "pending_payment": "Awaiting payment",
+        "confirmed": "Confirmed",
+        "attended": "Attended",
+        "absent": "Absent",
+        "locked": "Locked",
+        "expired": "Expired",
+        "revoked": "Revoked",
+        "pending": "Pending",
+        "revoking": "Sign-in disabled"
+      }
+    },
+    "content": {
+      "search": "Search by title",
+      "emptyNews": "No news posts match.",
+      "emptyPages": "No pages match.",
+      "loadError": "The content could not be loaded.",
+      "removePageTitle": "Remove the page “{{title}}”?",
+      "removeNewsTitle": "Remove the news post “{{title}}”?",
+      "removePageEffect": "The page disappears from the website and from its menu.",
+      "removeNewsEffect": "The post disappears from the website.",
+      "removeKeepsHistory": "It is archived rather than deleted, so its history stays available.",
+      "removeConfirm": "Remove",
+      "slugInvalid": "Use lowercase letters, digits, and hyphens, for example about-the-studio.",
+      "title": "Pages and news",
+      "newsHeading": "News",
+      "pagesHeading": "Pages",
+      "kindNews": "News",
+      "writeNews": "Write a news post",
+      "newsTitle": "News title",
+      "newsText": "News text",
+      "saveDraft": "Save draft",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "remove": "Remove",
+      "createPage": "Create a page",
+      "editPage": "Edit page",
+      "pageAddress": "Page address",
+      "pageTitle": "Page title",
+      "pageText": "Page text",
+      "savePageDraft": "Save page as draft",
+      "publishPage": "Publish page",
+      "cancelEditing": "Cancel editing",
+      "edit": "Edit",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "inFrench": "{{field}} (French)",
+      "inEnglish": "{{field}} (English)",
+      "noEnglish": "No English",
+      "englishHint": "English is optional. Until it is added, visitors reading in English see the French text.",
+      "navigationLabel": "Menu label",
+      "english": "English"
+    },
+    "offers": {
+      "search": "Search offers by name",
+      "emptyOffers": "No pass offers match.",
+      "emptyVouchers": "No vouchers match.",
+      "loadError": "The offers could not be loaded.",
+      "voucherStatus": "Voucher status",
+      "archiveTitle": "Archive the offer “{{name}}”?",
+      "archiveEffect": "The offer is no longer sold to students.",
+      "archiveKeeps": "Passes already sold keep working until they expire.",
+      "archiveConfirm": "Archive",
+      "deactivateTitle": "Archive the voucher {{code}}?",
+      "deactivateEffect": "The code is refused at checkout until it is reactivated.",
+      "deactivateKeeps": "Purchases already made with it are not changed.",
+      "deactivateConfirm": "Archive",
+      "deleteOfferTitle": "Delete the offer “{{name}}”?",
+      "deleteOfferEffect": "The offer is removed for good. This cannot be undone.",
+      "deleteOfferInUse": "This pass has already been bought: archive it instead.",
+      "deleteVoucherTitle": "Delete the voucher {{code}}?",
+      "deleteVoucherEffect": "The voucher is removed for good. This cannot be undone.",
+      "deleteVoucherInUse": "This voucher has already been used: archive it instead.",
+      "deleteConfirm": "Delete",
+      "delete": "Delete",
+      "onSale": "On sale",
+      "error": {
+        "count": "Enter a whole number greater than zero.",
+        "price": "Enter a price such as 120 or 120.50.",
+        "percentage": "Enter a percentage between 0.01 and 100.",
+        "amount": "Enter an amount between 0.01 and 100.00.",
+        "date": "Enter the end date as YYYY-MM-DD, or leave it empty."
+      },
+      "title": "Passes and vouchers",
+      "readOnly": "Offers are managed by the studio owner. Current status:",
+      "passLine": "Pass offer {{id}}: {{status}} · {{count}} sold",
+      "voucherLine": "Voucher {{id}}: {{status}} · {{count}} used",
+      "newOffer": "New pass offer (draft)",
+      "offerName": "Offer name",
+      "sessions": "Sessions",
+      "validityDays": "Validity days",
+      "price": "Price",
+      "createOffer": "Create offer",
+      "publish": "Publish",
+      "archive": "Archive",
+      "newVoucher": "New voucher",
+      "voucherCode": "Voucher code",
+      "percentage": "Percentage",
+      "fixedAmount": "Fixed amount",
+      "discountPercentage": "Discount percentage",
+      "discountAmount": "Discount amount",
+      "validUntil": "Valid until (YYYY-MM-DD, optional)",
+      "totalUses": "Total number of uses",
+      "usesPerStudent": "Uses per student",
+      "createVoucher": "Create voucher",
+      "eligibility": {
+        "all": "Any purchase",
+        "class_booking": "Class bookings",
+        "session_pass": "Session passes"
+      },
+      "locked": "Locked after repeated wrong or refused attempts.",
+      "reenable": "Unlock",
+      "deactivate": "Archive",
+      "activate": "Reactivate",
+      "saveLimits": "Save limits"
+    },
+    "security": {
+      "searchInvitations": "Search invitations by email",
+      "emptyInvitations": "No invitations match.",
+      "loadError": "This list could not be loaded.",
+      "eventTypePrefix": "Event type starts with",
+      "emptyAudit": "No events match.",
+      "title": "Security log",
+      "intro": "Everything that changes access, money, or settings is recorded here.",
+      "typeLabel": "Event type",
+      "type": {
+        "finance": "Finance",
+        "support": "Support actions",
+        "privacy": "Privacy",
+        "agreement": "Agreement",
+        "settings": "Settings"
+      },
+      "from": "From",
+      "to": "To",
+      "clearDates": "Clear the dates",
+      "dateInvalid": "The start date must not be after the end date.",
+      "occurredAt": "{{date}}"
+    },
+    "roster": {
+      "indexEmpty": "No classes in the next two weeks.",
+      "indexLoadError": "The classes could not be loaded.",
+      "indexIntro": "Classes of the next two weeks. Open a class to see who is booked and to mark attendance.",
+      "openRosterFor": "Roster of {{title}}",
+      "booked": "{{booked}} / {{capacity}} booked"
+    },
+    "team": {
+      "title": "Team",
+      "loadError": "The team could not be loaded.",
+      "inviteTitle": "Invite a professor",
+      "emailLabel": "Professor email",
+      "sendInvitation": "Send invitation",
+      "emailInvalid": "Enter a valid email address.",
+      "emailed": "Invitation emailed to {{email}}.",
+      "notEmailed": "The invitation email to {{email}} could not be sent.",
+      "link": "One-time link for {{email}} (works once, valid 7 days, share it privately):",
+      "invitations": "Invitations",
+      "searchInvitations": "Search invitations by email",
+      "emptyInvitations": "No invitations match.",
+      "invitationLoadError": "The invitations could not be loaded.",
+      "invitationLine": "{{status}} · expires {{date}}",
+      "lockedNote": "Locked after repeated refused attempts with its link.",
+      "reenable": "Re-enable invitation",
+      "professors": "Professors",
+      "emptyProfessors": "No professor yet. Invite one above.",
+      "mfaTitle": "Reset multi-factor sign-in",
+      "verifiedLabel": "I have verified {{name}}’s identity",
+      "verifiedHelp": "I have verified their identity in person or by a trusted channel.",
+      "resetMfa": "Reset MFA",
+      "resetRequested": "Reset requested. They will set up a new authenticator at their next sign-in.",
+      "resetTitle": "Reset the multi-factor sign-in of {{name}}?",
+      "resetEffect": "Their current authenticator stops working now.",
+      "resetEffect2": "They set up a new authenticator at their next sign-in.",
+      "offboardTitle": "Offboard",
+      "disableSignIn": "Disable sign-in now",
+      "showClasses": "Show classes to resolve",
+      "offboardConfirmTitle": "Disable the sign-in of {{name}}?",
+      "offboardEffect": "They cannot sign in any more, starting now.",
+      "offboardEffect2": "Their booked future classes must be reassigned or cancelled before the departure can be completed.",
+      "offboardConfirm": "Disable sign-in",
+      "noneLeft": "No booked classes remain. Completing the revocation cancels their unbooked future classes.",
+      "someLeft_one": "{{count}} booked future class must be reassigned or cancelled first.",
+      "someLeft_other": "{{count}} booked future classes must be reassigned or cancelled first.",
+      "complete": "Complete revocation",
+      "completeTitle": "Complete the departure of {{name}}?",
+      "completeEffect": "Their unbooked future classes are cancelled.",
+      "completeEffect2": "Their access ends for good.",
+      "classLine": "{{date}} · {{count}} booked",
+      "reassign": "Reassign to {{name}}",
+      "reasonLabel": "Cancellation reason for students",
+      "cancelNotify_one": "Cancel and notify {{count}} student, refunding them",
+      "cancelNotify_other": "Cancel and notify {{count}} students, refunding them",
+      "cancelClass": "Cancel class",
+      "cancelTitle": "Cancel “{{title}}”?",
+      "cancelEffect": "The class is cancelled for everyone.",
+      "cancelEffect2": "Booked students are notified with your reason and refunded.",
+      "cancelConfirm": "Cancel the class"
+    },
+    "account": {
+      "profile": "Profile",
+      "owner": "Studio owner",
+      "professor": "Professor",
+      "notifications": "Notification preferences",
+      "notificationsBody": "Choose which emails and notifications you receive.",
+      "openNotifications": "Open notification preferences",
+      "roleLine": "Role: {{role}}"
+    },
+    "access": {
+      "endedTitle": "Your access has ended",
+      "endedBody": "Your access to the administration has ended, or your session has expired. You have been signed out. If you still need access, contact the studio owner.",
+      "endedHome": "Back to the site",
+      "signInAgain": "Sign in again"
+    },
+    "rosterClass": {
+      "back": "Back to rosters",
+      "loadError": "The class could not be loaded.",
+      "notFound": {
+        "title": "Class not found",
+        "description": "This class does not exist or you cannot see it."
+      },
+      "formerStudent": "Former student",
+      "booking": {
+        "pending_payment": "Waiting for payment",
+        "confirmed": "Confirmed",
+        "attended": "Attended",
+        "absent": "Absent",
+        "cancelled": "Cancelled",
+        "expired": "Expired",
+        "other": "Other"
+      },
+      "payment": {
+        "pending": "Payment pending",
+        "paid": "Paid",
+        "pass": "Paid with a pass",
+        "not_required": "No payment required",
+        "other": "Other"
+      }
+    },
+    "attendance": {
+      "reload": "Reload",
+      "state": {
+        "attended": "Present",
+        "absent": "Absent",
+        "notMarked": "Not marked"
+      },
+      "changed": "Changed",
+      "rowLabel": "{{name}}, {{state}}",
+      "rowLabelChanged": "{{name}}, {{state}}, changed",
+      "counter": "{{present}} present of {{total}}",
+      "tickAll": "Tick all",
+      "clearAll": "Clear all",
+      "undo": "Undo",
+      "save": "Save",
+      "saving": "Saving…",
+      "search": "Search by name",
+      "noMatch": "No booking matches this search.",
+      "empty": "No bookings to mark for this class.",
+      "loadError": "The attendance list could not be loaded.",
+      "nothingToSave": "No changes to save.",
+      "readOnly": {
+        "cancelled": "Cancelled class",
+        "notStarted": "Attendance opens at {{start}}",
+        "windowClosed": "Closed on {{end}}; only the owner can change it now"
+      },
+      "saved": {
+        "title": "Attendance saved",
+        "description": "{{present}} present, {{absent}} absent."
+      },
+      "partialFailure": "{{recorded}} recorded, {{remaining}} not saved. Press Save to send the rest.",
+      "saveError": "Attendance could not be saved.",
+      "skipped": {
+        "title": "{{recorded}} recorded, {{skipped}} skipped",
+        "row": "{{name}}: {{reason}}",
+        "dismiss": "Close this message",
+        "reason": {
+          "cancelled": "cancelled",
+          "pending_payment": "waiting for payment",
+          "unknown": "not recorded"
+        }
+      },
+      "conflict": {
+        "message": "Someone else changed this class's attendance. Your ticks are kept; reload the list to see the current marks.",
+        "reload": "Reload list"
+      },
+      "clearMark": "Clear mark",
+      "clearedToast": "Mark cleared.",
+      "rowMenu": "Actions for {{name}}",
+      "notEligible": {
+        "cancelled": "Cancelled",
+        "pending_payment": "Waiting for payment",
+        "unknown": "Cannot be marked"
+      },
+      "errors": {
+        "attendance_window_closed": "The attendance window for this class is closed.",
+        "attendance_not_started": "Attendance has not opened yet.",
+        "attendance_class_not_markable": "This class cannot be marked.",
+        "attendance_clear_owner_only": "Only the owner can clear a mark.",
+        "attendance_booking_not_in_class": "A booking does not belong to this class."
+      }
+    },
+    "classList": {
+      "title": "Classes and attendance",
+      "rowLabel": "{{name}}, {{booking}}, {{payment}}, {{presence}}"
+    },
+    "offersTabs": {
+      "label": "Offers",
+      "pass": "Pass offers",
+      "vouchers": "Vouchers",
+      "newPass": "New pass offer",
+      "newVoucher": "New voucher",
+      "cancel": "Cancel",
+      "passSessions_one": "{{count}} class",
+      "passSessions_other": "{{count}} classes",
+      "passValidity_one": "valid {{count}} day",
+      "passValidity_other": "valid {{count}} days",
+      "publishAria": "Publish {{name}}",
+      "archiveAria": "Archive {{name}}",
+      "deleteAria": "Delete {{name}}",
+      "onSaleAria": "On sale: {{name}}",
+      "passSales": "Pass offer sales"
+    },
+    "vouchers007": {
+      "searchLabel": "Search vouchers by code",
+      "statusLabel": "Status",
+      "listLabel": "Vouchers",
+      "columns": {
+        "code": "Code",
+        "discount": "Discount",
+        "eligibility": "Applies to",
+        "validity": "Validity",
+        "uses": "Uses",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "uses": "{{used}} / {{limit}}",
+      "usesNoLimit": "{{used}} (no limit)",
+      "status": {
+        "active": "Active",
+        "not_yet_valid": "Not yet valid",
+        "expired": "Expired",
+        "used_up": "Used up",
+        "deactivated": "Archived",
+        "locked": "Locked"
+      },
+      "deactivateAria": "Archive {{code}}",
+      "activateAria": "Reactivate {{code}}",
+      "reenableAria": "Unlock {{code}}",
+      "deleteAria": "Delete {{code}}",
+      "onSaleAria": "On sale: {{code}}",
+      "editLimitsAria": "Edit limits of {{code}}",
+      "editLimits": "Edit limits",
+      "limitsTitle": "Limits of {{code}}",
+      "limitsPerStudent": "Uses per student",
+      "saveLimits": "Save limits",
+      "validFrom": "Valid from (YYYY-MM-DD, optional)",
+      "validUntil": "Valid until (YYYY-MM-DD, optional)",
+      "perStudentLabel": "Uses per student (optional)",
+      "previewLabel": "Preview",
+      "preview": {
+        "discountPercentage": "{{value}} off",
+        "discountFixed": "{{value}} off",
+        "eligibility": {
+          "all": "on everything",
+          "class_booking": "on classes",
+          "session_pass": "on passes"
+        },
+        "validityRange": "from {{from}} to {{to}}",
+        "validityFrom": "from {{date}}",
+        "validityUntil": "until {{date}}",
+        "limit_one": "{{count}} use",
+        "limit_other": "{{count}} uses",
+        "perStudent_one": "{{count}} per student",
+        "perStudent_other": "{{count}} per student"
+      },
+      "error": {
+        "dateInvalid": "Enter a date as YYYY-MM-DD.",
+        "percentageTooHigh": "A percentage cannot be more than 100.",
+        "datesInvalid": "The end date cannot be before the start date.",
+        "codeTaken": "This code is already used by another voucher.",
+        "currencyMismatch": "The currency does not match the studio currency.",
+        "limit": "Enter a whole number of at least 1.",
+        "perStudent": "Enter a whole number from 1 up to the total number of uses."
+      }
+    },
+    "contentEditor": {
+      "newPage": "New page",
+      "newNews": "New news post",
+      "editNews": "Edit news post",
+      "back": "Back to pages and news",
+      "missing": "This item was not found, or you are not allowed to open it.",
+      "readOnly": "This item is read-only: its author no longer has access. Only the owner can edit it.",
+      "forbidden": "You are not allowed to change this item.",
+      "linkRefused": "A link in the text is not allowed. Use https://, mailto:, tel:, or a page of this site.",
+      "saved": "Saved.",
+      "saveChanges": "Save changes",
+      "editItem": "Edit {{title}}",
+      "columns": {
+        "title": "Title",
+        "edit": "Edit"
+      }
+    },
+    "media": {
+      "link": "Unused images",
+      "title": "Unused images",
+      "intro": "Images that no page, news post, or profile uses any more. Deleting one frees its storage and cannot be undone.",
+      "empty": "No unused images.",
+      "loadError": "The images could not be loaded.",
+      "thumbnail": "Image",
+      "columns": {
+        "image": "Image",
+        "size": "Size",
+        "date": "Uploaded"
+      },
+      "delete": "Delete",
+      "confirmTitle": "Delete this image?",
+      "confirmEffect": "The image and all its sizes are removed from the studio.",
+      "confirmIrreversible": "This cannot be undone.",
+      "confirm": "Delete image",
+      "inUse_one": "Used by {{count}} item",
+      "inUse_other": "Used by {{count}} items",
+      "forbidden": "You are not allowed to delete images. Sign in again with your second factor and retry.",
+      "deleteFailed": "The image could not be deleted."
+    }
+  },
+  "planning": {
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "class": {
+        "title_required": "Enter a title.",
+        "start_in_past": "Choose a start in the future.",
+        "end_before_start": "The end must be after the start.",
+        "duration_too_long": "A class lasts at most 12 hours.",
+        "capacity_too_low": "Allow at least 1 place.",
+        "capacity_below_reservations": "Capacity cannot be lower than the current bookings.",
+        "price_negative": "The price cannot be negative.",
+        "level_inactive": "This level is no longer offered. Choose another one.",
+        "location_inactive": "This location is no longer active. Choose another one.",
+        "teacher_inactive": "This teacher is no longer active. Choose another one.",
+        "teacher_not_allowed": "Only the studio owner can give a class to another teacher.",
+        "stale_version": "This class was changed elsewhere. Reload and try again.",
+        "not_scheduled": "This class is no longer scheduled and cannot be changed."
+      },
+      "series": {
+        "count_out_of_range": "Choose between 2 and 52 classes.",
+        "nonexistent_local_time": "This time does not exist that day (clock change).",
+        "changed_since_proposal": "This class was changed elsewhere. Reload and try again.",
+        "scope_not_allowed": "Some classes in the series are not assigned to you."
+      },
+      "location": {
+        "name_required": "Enter a location name.",
+        "name_taken": "A location already has this name."
+      }
+    },
+    "title": "Schedule",
+    "schedule": "Schedule a class",
+    "scheduled": "Class scheduled",
+    "form": {
+      "heading": "Schedule a class",
+      "title": "Title",
+      "titleEn": "English title (optional)",
+      "description": "Description (optional)",
+      "date": "Date",
+      "start": "Start",
+      "duration": "Duration",
+      "minutes": "{{count}} min",
+      "other": "Other",
+      "otherMinutes": "Duration in minutes",
+      "end": "Ends: {{time}}",
+      "endNextDay": "Ends: {{time}} (next day)",
+      "timeZone": "Studio time: {{name}} ({{zone}})",
+      "teacher": "Teacher",
+      "level": "Level",
+      "location": "Location",
+      "noLocation": "No location",
+      "capacity": "Capacity",
+      "price": "Price ({{currency}})",
+      "free": "Free",
+      "required": "required",
+      "submit": "Schedule the class",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "failed": "The class could not be saved. Your entries are kept.",
+      "loadFailed": "The form lists could not be loaded.",
+      "repeat": "Repeat weekly",
+      "count": "Number of classes",
+      "seriesDates_one": "{{count}} date",
+      "seriesDates_other": "{{count}} dates",
+      "seriesDate": "{{position}}. {{date}}, {{time}}",
+      "seriesConflict_one": "{{count}} overlap",
+      "seriesConflict_other": "{{count}} overlaps",
+      "descriptionEn": "English description (optional)"
+    },
+    "validation": {
+      "dateRequired": "Choose a date.",
+      "startRequired": "Choose a start time.",
+      "durationInvalid": "Enter a duration between 5 and 720 minutes.",
+      "capacityInvalid": "Enter a whole number of places, at least 1.",
+      "priceInvalid": "Enter a price of zero or more."
+    },
+    "picker": {
+      "openCalendar": "Open the calendar",
+      "typedDate": "Date as dd/mm/yyyy",
+      "invalidDate": "Date not recognised. Use dd/mm/yyyy.",
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "today": "Today",
+      "chooseTime": "Choose a time",
+      "typedTime": "Time such as 18:30",
+      "invalidTime": "Time not recognised. Use for example 18:30 (5-minute steps)."
+    },
+    "conflicts": {
+      "title": "Overlap",
+      "own": "Overlaps “{{title}}” ({{teacher}}, {{start}} – {{end}}{{place}})",
+      "hidden": "{{location}} is already in use from {{start}} to {{end}} by another class.",
+      "note": "You can still schedule this class.",
+      "onDate": "{{date}}: {{text}}"
+    },
+    "mine": "My classes",
+    "scope": {
+      "label": "Classes shown",
+      "all": "All classes",
+      "mine": "My classes"
+    },
+    "header": {
+      "previous": "Previous week",
+      "next": "Next week",
+      "today": "Today",
+      "range": "Week of {{range}}",
+      "timeZone": "Studio time: {{name}}"
+    },
+    "filters": {
+      "teacher": "Teacher",
+      "level": "Level",
+      "all": "All",
+      "archived": "Show archived classes",
+      "search": "Search by title"
+    },
+    "layout": {
+      "label": "Layout",
+      "week": "Week",
+      "list": "List"
+    },
+    "empty": "No classes this week.",
+    "loadError": "The schedule could not be loaded.",
+    "status": {
+      "scheduled": "Scheduled",
+      "cancelled": "Cancelled",
+      "completed": "Completed",
+      "archived": "Archived"
+    },
+    "fill": "{{booked}}/{{capacity}}",
+    "fillLabel": "{{booked}} booked of {{capacity}} places",
+    "series": "{{position}}/{{size}}",
+    "seriesLabel": "Class {{position}} of {{size}} in a series",
+    "teacherInactive": "Inactive teacher",
+    "classLabel": "{{title}}, {{start}} – {{end}}, {{teacher}}",
+    "week": {
+      "grid": "Schedule week",
+      "slot": "Schedule a class on {{date}} at {{time}}",
+      "more": "+{{count}}",
+      "moreLabel": "{{count}} more class(es) on {{date}}, open the list",
+      "before": "Before 6:00 · {{count}}",
+      "after": "After 23:00 · {{count}}",
+      "edgeLabel": "{{count}} class(es) outside 6:00–23:00 on {{date}}, open the list",
+      "hour": "{{padded}}:00",
+      "today": "today"
+    },
+    "detail": {
+      "loadError": "This class could not be loaded.",
+      "notFound": "Class not found",
+      "notFoundBody": "This class does not exist or is not assigned to you.",
+      "back": "← Back to the schedule",
+      "when": "{{date}}, {{start}} – {{end}}",
+      "roster": "Roster",
+      "attendance": "Attendance",
+      "edit": "Edit or reschedule",
+      "editHeading": "Edit the class",
+      "save": "Save changes",
+      "updated": "Class updated",
+      "proposal_one": "This change affects {{count}} booked student. They will be notified once you confirm.",
+      "proposal_other": "This change affects {{count}} booked students. They will be notified once you confirm.",
+      "confirmNotify": "Confirm and notify students",
+      "discard": "Discard the change",
+      "stale": "This class was changed elsewhere.",
+      "reload": "Reload",
+      "cancelHeading": "Cancel the class",
+      "cancelBody": "Every booked student is notified. Paid bookings are refunded and pass sessions restored, regardless of the 24-hour rule.",
+      "reason": "Cancellation reason",
+      "cancelConfirm": "I understand — cancel this class",
+      "cancelled": "Class cancelled",
+      "seriesBadge": "Class {{position}} of {{size}} · every {{weekday}} at {{time}}",
+      "editSeriesHeading_one": "Edit this and following classes ({{count}} class)",
+      "editSeriesHeading_other": "Edit this and following classes ({{count}} classes)",
+      "cancelConfirmTitle": "Cancel the class “{{title}}”?",
+      "cancelEffectBooked_one": "{{count}} booked student is notified and refunded.",
+      "cancelEffectBooked_other": "{{count}} booked students are notified and refunded.",
+      "cancelEffectNone": "Nobody has booked this class.",
+      "cancelEffectFinal": "A cancelled class cannot be scheduled again.",
+      "cancelDialogConfirm": "Cancel the class"
+    },
+    "seriesScheduled_one": "{{count}} class scheduled",
+    "seriesScheduled_other": "{{count}} classes scheduled",
+    "duplicate": {
+      "action": "Duplicate",
+      "actionLabel": "Duplicate “{{title}}”",
+      "heading": "Duplicate a class",
+      "levelRetired": "The original class’s level is no longer offered: “All levels” is selected.",
+      "locationInactive": "The original class’s location is no longer active: choose another location."
+    },
+    "seriesScope": {
+      "title": "This class is part of a series",
+      "description": "Choose which classes this applies to.",
+      "only": "This class only",
+      "following_one": "This and following classes ({{count}} class)",
+      "following_other": "This and following classes ({{count}} classes)",
+      "continue": "Continue"
+    },
+    "seriesReview": {
+      "heading_one": "Review the affected class",
+      "heading_other": "Review the {{count}} affected classes",
+      "cancelHeading_one": "Review the class to cancel",
+      "cancelHeading_other": "Review the {{count}} classes to cancel",
+      "date": "{{date}}, {{start}} – {{end}}",
+      "booked_one": "{{count}} booked",
+      "booked_other": "{{count}} booked",
+      "customized": "changed individually — will be replaced",
+      "confirm": "Confirm",
+      "applied": "Series updated",
+      "cancelled": "Series classes cancelled"
+    },
+    "levelsLink": "Class levels"
+  },
+  "settings": {
+    "locations": {
+      "title": "Locations",
+      "description": "The rooms offered when scheduling a class. A deactivated location is no longer offered but stays on existing classes.",
+      "add": "Add a location",
+      "name": "Location name",
+      "save": "Save",
+      "cancel": "Cancel",
+      "rename": "Rename {{name}}",
+      "deactivate": "Deactivate {{name}}",
+      "reactivate": "Reactivate {{name}}",
+      "active": "Active",
+      "inactive": "Inactive",
+      "moveUp": "Move {{name}} up",
+      "moveDown": "Move {{name}} down",
+      "empty": "No locations yet.",
+      "loadFailed": "The locations could not be loaded.",
+      "stepUp": "To change locations, sign in again with two-factor authentication, then retry.",
+      "saved": "Locations saved",
+      "renameAction": "Rename",
+      "deactivateAction": "Deactivate",
+      "reactivateAction": "Reactivate"
+    },
+    "currencyLocked": "The currency is locked because payments exist.",
+    "vat": {
+      "title": "VAT",
+      "hint": "A change applies from now on. Past payments keep the VAT status and rate they were made with.",
+      "status": "VAT status",
+      "exempt": "Exempt",
+      "registered": "Registered",
+      "rate": "VAT rate (%)",
+      "rateInvalid": "Enter a rate between 0 and 100, with at most two decimals.",
+      "save": "Save VAT setting",
+      "saved": "VAT setting saved.",
+      "saveError": "The VAT setting could not be saved.",
+      "loadError": "The VAT setting could not be loaded."
+    },
+    "error": {
+      "name": "Enter the studio name.",
+      "timezone": "Enter a valid time zone, for example Europe/Paris.",
+      "currency": "Enter a three-letter currency code, for example EUR."
+    },
+    "unavailable": "Settings unavailable",
+    "loading": "Loading settings",
+    "loadingBody": "Fetching studio settings...",
+    "heading": "Studio settings",
+    "identityHeading": "Public identity",
+    "name": "Studio name",
+    "description": "Description",
+    "address": "Street address",
+    "postalCode": "Postal code",
+    "city": "City",
+    "timezone": "Time zone (for example Europe/Paris)",
+    "currency": "Currency (three letters, for example EUR)",
+    "save": "Save changes",
+    "saved": "Saved. The public site shows the new details.",
+    "languages": {
+      "title": "Languages",
+      "french": "French (main language)",
+      "english": "English",
+      "hint": "The change takes effect when you save.",
+      "confirm": {
+        "title": "Turn English off?",
+        "site": "The public site, student area, and admin area will be in French only, with no language switch.",
+        "choosers": "People who chose English will see French, and their choice comes back if English is turned on again.",
+        "text": "English text already entered is kept, hidden, and shown again when English is turned back on.",
+        "editors": "Editors will show French fields only.",
+        "mail": "Emails and notifications switch to French within a minute, and open pages on their next load.",
+        "turnOff": "Turn English off",
+        "cancel": "Cancel"
+      }
+    },
+    "locationDelete": {
+      "action": "Delete",
+      "actionLabel": "Delete {{name}}",
+      "confirm": {
+        "title": "Delete “{{name}}”?",
+        "body": "The location is removed from the list and from the scheduling form. No class has used it.",
+        "order": "The other locations keep their order, and the name can be used again.",
+        "confirm": "Delete location",
+        "cancel": "Cancel"
+      },
+      "inUse": {
+        "title": "This location cannot be deleted",
+        "classes_one": "{{count}} class",
+        "classes_other": "{{count}} classes",
+        "series_one": "{{count}} series",
+        "series_other": "{{count}} series",
+        "used": "Used by {{classes}} and {{series}}",
+        "hint": "A location used by a class keeps its name on that class. You can deactivate it so it is no longer offered.",
+        "deactivate": "Deactivate instead",
+        "close": "Close"
+      }
+    }
+  },
+  "branding": {
+    "title": "Appearance",
+    "tabs": {
+      "colours": "Colours",
+      "header": "Header",
+      "home": "Home page",
+      "brand": "Logo and icon",
+      "footer": "Footer"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "version_conflict": "The appearance was changed by someone else.",
+      "color_invalid": "Enter a colour code, for example #3f6b55.",
+      "preset_unknown": "This palette does not exist.",
+      "contrast_failed": "Fix the flagged contrasts before publishing.",
+      "menu_invalid": "The menu could not be saved. Reload the page.",
+      "locked_entry": "Home and Schedule must stay visible, and their links cannot be removed.",
+      "link_scheme_not_allowed": "Use an https:// address (mailto: and tel: only for contact links).",
+      "label_too_long": "This text is too long.",
+      "too_many_items": "Too many items. Remove some and try again.",
+      "announcement_dates_invalid": "The end date cannot be before the start date.",
+      "home_sections_invalid": "The home-page sections could not be saved. Reload the page.",
+      "no_previous": "No previous version has been published yet.",
+      "image_too_large": "This file is too large.",
+      "image_type": "This image format is not accepted.",
+      "image_dimensions": "The image dimensions are not suitable.",
+      "audit_unavailable": "Publishing could not be recorded; nothing changed."
+    },
+    "stepUp": "To change the appearance, sign in again with your second factor.",
+    "unpublished": "You have unpublished changes.",
+    "status": {
+      "published": "Published on {{date}}",
+      "default": "Iris default appearance"
+    },
+    "save": {
+      "idle": "Draft up to date",
+      "saving": "Saving…",
+      "saved": "Draft saved",
+      "error": "The draft could not be saved."
+    },
+    "actions": {
+      "publish": "Publish",
+      "discard": "Discard changes",
+      "more": "More",
+      "restorePrevious": "Restore previous version",
+      "restoreDefault": "Restore Iris default",
+      "published": "The appearance is published.",
+      "discarded": "The changes were discarded.",
+      "defaultRestored": "The Iris appearance is ready to publish.",
+      "previousRestored": "The previous version is ready to publish."
+    },
+    "confirm": {
+      "discard": {
+        "title": "Discard changes?",
+        "body": "The draft will match the published appearance again."
+      },
+      "default": {
+        "title": "Restore the Iris default?",
+        "body": "The draft's colours, menu, home sections, logo, and icon will be replaced by the original Iris appearance. Nothing changes on the site until you publish."
+      },
+      "previous": {
+        "title": "Restore the previous version?",
+        "body": "The draft will be replaced by the previously published appearance. Nothing changes on the site until you publish."
+      },
+      "cancel": "Back",
+      "ok": "Confirm"
+    },
+    "conflict": {
+      "title": "The appearance was changed by someone else.",
+      "body": "Reload to see the latest version. Your unsaved changes will be lost.",
+      "reload": "Reload"
+    },
+    "preview": {
+      "title": "Preview",
+      "label": "Appearance preview ({{theme}}, {{width}})",
+      "phone": "Phone",
+      "desktop": "Desktop",
+      "size": "Preview size",
+      "introduction": "Breathe, move, come together.",
+      "pageTitle": "Page title",
+      "sectionBand": "Section band",
+      "sectionBandHint": "Sand or tinted section",
+      "highlightCard": "Highlighted card",
+      "highlightCardHint": "Next class, featured pass, news",
+      "classTitle": "Evening vinyasa",
+      "classTime": "Tue 6:30 pm · 1 h",
+      "primary": "Book",
+      "secondary": "Details",
+      "destructive": "Cancel",
+      "field": "Email address",
+      "fieldError": "Enter a complete email address.",
+      "success": "Confirmed",
+      "warning": "Almost full",
+      "danger": "Cancelled"
+    },
+    "colour": {
+      "openPicker": "Choose the {{label}}",
+      "pickerTitle": "Swatches",
+      "swatch": "{{hue}}, {{shade}}",
+      "invalid": "Enter a colour code, for example #3f6b55.",
+      "hues": {
+        "red": "Red",
+        "orange": "Orange",
+        "amber": "Amber",
+        "yellow": "Yellow",
+        "lime": "Lime",
+        "green": "Green",
+        "teal": "Teal",
+        "cyan": "Cyan",
+        "blue": "Blue",
+        "indigo": "Indigo",
+        "violet": "Violet",
+        "pink": "Pink"
+      },
+      "shades": {
+        "darkest": "darkest",
+        "dark": "dark",
+        "mediumDark": "medium dark",
+        "medium": "medium",
+        "light": "light",
+        "lightest": "lightest"
+      }
+    },
+    "colours": {
+      "presetsTitle": "Palette",
+      "custom": "Custom colours",
+      "main": "Main colour",
+      "accent": "Accent colour",
+      "mainSwatch": "Main colour {{colour}}",
+      "accentSwatch": "Accent colour {{colour}}",
+      "secondary": "Secondary colour",
+      "secondaryHint": "Optional. Left empty, it is derived from the main and accent colours.",
+      "secondaryDerived": "Derived from the main and accent colours",
+      "secondaryChoose": "Choose a secondary colour",
+      "secondaryClear": "Derive it again",
+      "secondarySwatch": "Secondary colour {{colour}}",
+      "intensity": {
+        "title": "Colour intensity",
+        "subtle": "Subtle",
+        "balanced": "Balanced",
+        "vivid": "Vivid",
+        "subtleHint": "Colour on buttons, links, and focus only, as before.",
+        "balancedHint": "Adds a coloured page header, menu icons, status badges, and accent highlights.",
+        "vividHint": "Adds coloured section backgrounds and card highlights on top of Balanced."
+      },
+      "header": "Header colour",
+      "footer": "Footer colour",
+      "choice": {
+        "neutral": "Neutral",
+        "main": "Main colour",
+        "accent": "Accent colour",
+        "secondary": "Secondary colour"
+      }
+    },
+    "contrast": {
+      "title": "Contrast",
+      "allPass": "Every combination is readable in light and dark mode.",
+      "blocked": "Fix the flagged contrasts before publishing.",
+      "generic": "A colour combination is hard to read {{theme}}.",
+      "buttonText": "Button text is hard to read on this colour {{theme}}.",
+      "focusRing": "The focus indicator is too faint on {{background}} {{theme}}.",
+      "inputBorder": "Field outlines are too faint on {{background}} {{theme}}.",
+      "primaryText": "Links and headings are hard to read on {{background}} {{theme}}.",
+      "primaryBoundary": "Buttons are hard to tell apart from {{background}} {{theme}}.",
+      "accentText": "The accent is hard to read on {{background}} {{theme}}.",
+      "text": "Text is hard to read on {{background}} {{theme}}.",
+      "status": "Status colours are hard to read on {{background}} {{theme}}.",
+      "theme": {
+        "light": "in light mode",
+        "dark": "in dark mode"
+      },
+      "background": {
+        "surface": "the background",
+        "card": "cards",
+        "primary": "the main colour",
+        "header_bg": "the header colour",
+        "footer_bg": "the footer colour",
+        "primary_soft": "the soft main tint",
+        "accent_soft": "the soft accent tint",
+        "secondary_soft": "the soft secondary tint",
+        "page_header_bg": "the page header band",
+        "section_bg": "section backgrounds",
+        "card_highlight": "highlighted cards",
+        "badge_info_bg": "the info badge",
+        "badge_success_bg": "the success badge",
+        "badge_warning_bg": "the warning badge",
+        "badge_danger_bg": "the danger badge"
+      },
+      "use": {
+        "main": "Use {{hex}} as the main colour",
+        "accent": "Use {{hex}} as the accent colour",
+        "secondary": "Use {{hex}} as the secondary colour"
+      },
+      "failedLabel": "Needs a fix",
+      "headerText": "Header text is hard to read on {{background}} {{theme}}.",
+      "footerText": "Footer text is hard to read on {{background}} {{theme}}.",
+      "badgeText": "Status badge text is hard to read on its badge {{theme}}.",
+      "menuIcon": "Menu icons are hard to see on {{background}} {{theme}}."
+    },
+    "announce": {
+      "moved": "{{label}} moved to position {{position}} of {{total}}",
+      "shown": "{{label}} shown",
+      "hidden": "{{label}} hidden",
+      "failures_one": "{{count}} contrast problem",
+      "failures_other": "{{count}} contrast problems",
+      "previewUpdated": "Preview updated"
+    },
+    "reorder": {
+      "up": "Move {{label}} up",
+      "down": "Move {{label}} down",
+      "upColumn": "Move column {{label}} up",
+      "downColumn": "Move column {{label}} down",
+      "upLink": "Move link {{label}} up",
+      "downLink": "Move link {{label}} down",
+      "visible": "Show {{label}}"
+    },
+    "menu": {
+      "help": "Order and visibility of the site's main menu. A hidden page stays reachable by its link.",
+      "listLabel": "Menu entries",
+      "alwaysVisible": "Always visible: visitors need it to book.",
+      "pageLabel": "{{label}} (information page)"
+    },
+    "home": {
+      "independent": "Section visibility is independent of menu visibility.",
+      "introduction": "Introduction",
+      "introductionNote": "Always first: it holds the main link to the schedule.",
+      "classCount": "Number of classes",
+      "listLabel": "Home-page sections",
+      "sections": {
+        "next_class": "Your next class",
+        "upcoming_classes": "Upcoming classes",
+        "teachers": "Teachers",
+        "news": "Latest news",
+        "pricing": "Pricing"
+      }
+    },
+    "brand": {
+      "choose": "Choose an image",
+      "remove": "Remove",
+      "webOnly": "Add an image from the web version.",
+      "logo": {
+        "title": "Logo",
+        "help": "PNG, JPEG or WebP, 2 MB maximum. The same logo is used in light and dark: check it in the preview.",
+        "current": "Current logo",
+        "none": "No logo: the studio name is shown."
+      },
+      "icon": {
+        "title": "Browser-tab icon",
+        "help": "PNG, JPEG or WebP, 1 MB maximum, at least 32 × 32 px.",
+        "current": "Current icon",
+        "none": "No icon: the Iris icon is used."
+      }
+    },
+    "header": {
+      "lang": {
+        "fr": "{{label}} (French)",
+        "en": "{{label}} (English)"
+      },
+      "menuTitle": "Menu entries",
+      "labelsTitle": "Menu labels",
+      "labelsHelp": "Rename an entry for your visitors. Leave a label empty to use the standard name in each language. At most 24 characters.",
+      "labelFor": "Label of {{entry}}",
+      "remove": "Remove {{label}}",
+      "externalTitle": "External links",
+      "externalHelp": "Add a link to another site in the main menu. It opens in a new tab.",
+      "newLabel": "New link label",
+      "newUrl": "New link address",
+      "urlHint": "Start with https://, mailto: or tel:. At most 500 characters.",
+      "externalFull": "At most 6 external links.",
+      "add": "Add the link",
+      "announcement": {
+        "title": "Announcement",
+        "help": "One line shown above the header. Visitors can close it for their visit; it shows again when you change it.",
+        "text": "Announcement",
+        "textHint": "At most 140 characters. Leave empty for no announcement.",
+        "link": "Announcement link",
+        "linkHint": "Optional. An https:// address or a page of the site, such as /news.",
+        "startsOn": "Show from (YYYY-MM-DD)",
+        "endsOn": "Show until (YYYY-MM-DD)",
+        "datesHint": "Optional dates in the studio time zone. Leave empty to show it right away and without end."
+      }
+    },
+    "footer": {
+      "textTitle": "Footer text",
+      "textHelp": "Shown at the top of the footer, in the same format as pages and news.",
+      "columnsTitle": "Columns",
+      "columnsHelp": "Up to 3 columns of up to 8 links, each with a title.",
+      "columnsList": "Footer columns",
+      "untitledColumn": "Column {{n}}",
+      "removeColumn": "Remove column {{label}}",
+      "newColumnTitle": "New column title",
+      "columnsFull": "At most 3 columns.",
+      "addColumn": "Add the column",
+      "columnTitleFor": "Title of column {{column}}",
+      "linksList": "Links of column {{column}}",
+      "removeLink": "Remove link {{label}}",
+      "pageLink": "Information page",
+      "linkError": "{{label}}: {{message}}",
+      "newLinkLabelIn": "New link label in {{column}}",
+      "newLinkUrlIn": "New link address in {{column}}",
+      "linksFull": "At most 8 links per column.",
+      "addLinkTo": "Add the link to {{column}}",
+      "addLink": "Add link",
+      "socialTitle": "Social links",
+      "socialHelp": "Up to 8 links to your profiles.",
+      "removeSocial": "Remove {{label}}",
+      "network": "Network",
+      "socialUrl": "Social link address",
+      "socialUrlHint": "An https:// address.",
+      "socialFull": "At most 8 social links.",
+      "addSocial": "Add the social link",
+      "socialShow": "Show",
+      "socialShowFor": "Show {{label}}",
+      "socialEdit": "Edit",
+      "editSocial": "Edit {{label}}",
+      "socialSave": "Save",
+      "socialCancel": "Cancel",
+      "socialUrlFor": "{{label}} link address",
+      "socialUrlInvalid": "Enter an https:// address.",
+      "profileTitle": "Studio details",
+      "showAddress": "Show the address",
+      "showContact": "Show the contact details",
+      "showHours": "Show the opening hours",
+      "lockedTitle": "Always shown",
+      "lockedHelp": "These links are in the footer of every page. They cannot be removed or renamed.",
+      "lockedRefused": "These links are always shown and cannot be changed or removed.",
+      "preview": {
+        "footer": "Footer",
+        "student": "Student screen",
+        "studentHeading": "My bookings",
+        "studentClass": "Morning flow",
+        "studentTime": "Tuesday, 9:00",
+        "admin": "Admin screen",
+        "adminHeading": "Attendance",
+        "adminRow": "Marie D.",
+        "adminStatus": "Present"
+      },
+      "targetOf": "Target of link {{n}} in {{column}}: {{target}}",
+      "targetGroup": "Target of link {{n}} in {{column}}",
+      "linkLabelOf": "Label of link {{n}} in {{column}}",
+      "linkUrlOf": "Address of link {{n}} in {{column}}",
+      "addTitle": "Add a link to {{column}}: a page of the site, a built-in page, or another site",
+      "addPageTo": "Add the page {{page}} to {{column}}",
+      "addRouteTo": "Add the {{route}} page to {{column}}"
+    }
+  },
+  "security": {
+    "events": {
+      "appearance": {
+        "published": "Website appearance published"
+      }
+    }
+  },
+  "passes": {
+    "title": "Buy a pass",
+    "myTitle": "My passes",
+    "detailTitle": "Pass",
+    "empty": "You have no passes yet.",
+    "sessionsLeft_one": "{{count}} session left",
+    "sessionsLeft_other": "{{count}} sessions left",
+    "expires": "Valid until {{date}}",
+    "details": "See details",
+    "buyTitle": "Passes on sale",
+    "noOffers": "No pass is on sale at the moment.",
+    "offer_one": "{{count}} class · valid {{days}} days · {{price}}",
+    "offer_other": "{{count}} classes · valid {{days}} days · {{price}}",
+    "buy": "Buy",
+    "haveVoucher": "Have a voucher?",
+    "checkoutFailed": "The payment could not start. Please try again in a moment.",
+    "freeConfirmed": "Done: nothing to pay, your order is confirmed.",
+    "notFound": "This pass could not be found.",
+    "backToList": "Back to my passes",
+    "refundRule": "An unused pass can be refunded to your original payment method. Once a session has been used, it can no longer be refunded.",
+    "refund": "Refund unused pass",
+    "refundConfirmTitle": "Refund this pass?",
+    "refundConfirmBody": "The full price goes back to your original payment method and the pass can no longer be used.",
+    "keep": "Keep my pass",
+    "refundRequested": "Refund requested. It may take a few days to reach your account.",
+    "refundFailed": "The refund could not be requested. Please try again in a moment.",
+    "status": {
+      "active": "Active",
+      "exhausted": "All sessions used",
+      "expired": "Expired",
+      "refunded": "Refunded",
+      "revoked": "Withdrawn"
+    }
+  },
+  "voucher": {
+    "title": "Apply a voucher",
+    "original": "Price: {{amount}}",
+    "discount": "Discount: −{{amount}}",
+    "total": "Total: {{amount}}",
+    "confirm": "Confirm",
+    "pay": "Pay with this voucher",
+    "rejected": "This voucher cannot be used for this purchase."
+  },
+  "notificationPrefs": {
+    "title": "Notification preferences",
+    "intro": "Choose how the studio keeps you informed. Each change is saved straight away.",
+    "failed": "Your choice could not be saved. Please try again.",
+    "mandatory": "Always on: professors are told about every booking and cancellation.",
+    "switchLabel": "{{category}}: {{channel}}",
+    "category": {
+      "bookings": "My bookings",
+      "waitlist": "Waitlist places",
+      "payments": "Payments and refunds",
+      "teaching": "My classes (as a teacher)"
+    },
+    "channel": {
+      "email": "Email",
+      "push": "Phone notification"
+    }
+  },
+  "levels": {
+    "title": "Class levels",
+    "back": "← Back to the schedule",
+    "description": "Levels appear on classes and in schedule filters. Retiring a level keeps it on past classes but hides it from new ones. Levels are never deleted.",
+    "listLabel": "Class levels, in display order",
+    "empty": "No levels yet.",
+    "loadFailed": "The levels could not be loaded.",
+    "add": "Add a level",
+    "addHeading": "New level",
+    "renameHeading": "Rename the level",
+    "nameFr": "Name in French (required)",
+    "nameEn": "Name in English (optional)",
+    "save": "Save",
+    "cancel": "Cancel",
+    "rename": "Rename",
+    "renameLabel": "Rename {{name}}",
+    "retire": "Retire",
+    "retireLabel": "Retire {{name}}",
+    "reactivate": "Reactivate",
+    "reactivateLabel": "Reactivate {{name}}",
+    "retired": "Retired",
+    "frenchRequired": "Enter the French name.",
+    "invalid": "This name cannot be used: the French name is required and must differ from the other active levels.",
+    "stepUp": "To change levels, sign in again with two-factor authentication, then retry.",
+    "failed": "The change could not be saved. Please try again.",
+    "problems": {
+      "nameRequired": "Enter the French name.",
+      "nameTooLong": "A level name can have at most 60 characters.",
+      "nameTaken": "Another active level already has this name.",
+      "noChange": "There is nothing to change.",
+      "reorderMismatch": "The order is out of date. The list has been reloaded; try again.",
+      "levelInactive": "This level is retired and cannot be assigned to a class."
+    }
+  },
+  "studioProfile": {
+    "french": "French",
+    "english": "English",
+    "sections": {
+      "presentation": "Home page presentation",
+      "teachers": "Teacher profiles"
+    },
+    "presentation": {
+      "tagline": "Tagline",
+      "introduction": "Introduction",
+      "hero": "Hero image",
+      "practical": "Practical information",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "directions": "Directions",
+      "openingNotes": "Opening notes",
+      "saveDraft": "Save draft",
+      "preview": "Preview",
+      "hidePreview": "Hide preview",
+      "publish": "Publish",
+      "saved": "Draft saved. Visitors do not see it until you publish.",
+      "published": "Published. Visitors now see these changes.",
+      "previewLabel": "Home page preview",
+      "previewNote": "This is how the home page looks with your draft. Visitors see it only after you publish."
+    },
+    "image": {
+      "choose": "Choose an image",
+      "upload": "Upload image",
+      "remove": "Remove image",
+      "none": "No image yet.",
+      "help": "JPEG, PNG, or WebP, 5 MB at most. Alternative text describes the image for people who cannot see it.",
+      "altFr": "Alternative text (French)",
+      "altEn": "Alternative text (English)"
+    },
+    "teachers": {
+      "bio": "Biography",
+      "photo": "Photo",
+      "showPublicly": "Show this profile on the public site",
+      "published": "Show {{name}} on the public site",
+      "save": "Save profile",
+      "saved": "Profile saved."
+    },
+    "conflict": {
+      "title": "Someone else changed this page",
+      "body": "The presentation was saved or published from another session. Nothing was saved and your changes are still on screen. Copy what you need, then reload to see the latest version, which replaces what you typed.",
+      "reload": "Reload"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "frenchRequired": "The French text is required.",
+      "presentation_version_conflict": "The presentation was changed by someone else. Reload the page.",
+      "presentation_hero_alt_required": "The hero image needs French alternative text before publishing.",
+      "presentation_hero_unknown": "This hero image no longer exists. Upload it again.",
+      "presentation_tagline_invalid": "The tagline must be 1 to 140 characters.",
+      "presentation_introduction_invalid": "The introduction must be 1 to 2000 characters.",
+      "presentation_practical_info_invalid": "Check the practical information: texts are limited to 500 characters and the email needs an @.",
+      "presentation_empty": "There is nothing to save.",
+      "profile_photo_unknown": "This photo no longer exists. Upload it again.",
+      "media_too_large": "This image is too large. Accepted formats are JPEG, PNG, and WebP, up to 5 MB.",
+      "media_type": "This file is not an accepted image. Accepted formats are JPEG, PNG, and WebP, up to 5 MB.",
+      "media_dimensions": "This image is too large in pixels (8,000 × 8,000 at most). Accepted formats are JPEG, PNG, and WebP, up to 5 MB.",
+      "media_alt_text_required": "Enter the French alternative text for the image.",
+      "media_alt_text_too_long": "Alternative text is limited to 250 characters.",
+      "media_file_required": "Choose an image file (JPEG, PNG, or WebP, up to 5 MB).",
+      "content_version_conflict": "The content was changed by someone else. Reload the page and try again.",
+      "media_not_allowed": "This image cannot be used here."
+    },
+    "homeTitle": {
+      "label": "Main title",
+      "hint": "Without a title, the home page shows the studio name. A short title says what people come for.",
+      "tooLong": "The main title can have at most 80 characters.",
+      "changedByAt": "Changed by {{name}} on {{date}}.",
+      "changedBy": "Changed by {{name}}.",
+      "changedAt": "Changed on {{date}}."
+    }
+  },
+  "about": {
+    "title": "About",
+    "description": "About Iris: version, license and source code of the app.",
+    "version": "Version {{version}}",
+    "revision": "Source revision {{revision}}",
+    "license": "License",
+    "licenseName": "GNU Affero General Public License v3.0",
+    "licenseLink": "Read the license",
+    "sourceLink": "View the source code",
+    "intro": "Iris is the studio's booking app: schedule, bookings, waitlists, passes, and student accounts, on the web and on mobile.",
+    "sourceNote": "Iris is free software. You can read, reuse, and modify its source code under the GNU Affero GPL v3.0. If you run a modified version of Iris online, you must offer its source code to your users.",
+    "privacy": "The studio running this service is responsible for your data. See its privacy policy and terms of use."
+  },
+  "privacy": {
+    "account": {
+      "heading": "Your data",
+      "data": "Download my data",
+      "delete": "Delete my account"
+    },
+    "data": {
+      "title": "Download my data",
+      "intro": "Get a copy of your personal data: profile, preferences, bookings, waitlist, passes, payments and notification settings.",
+      "pdf": "Download a readable document (PDF)",
+      "json": "Download a machine-readable file (JSON)",
+      "limit": "You can download your data up to 5 times per hour.",
+      "webOnly": "Downloads are available from the website."
+    },
+    "delete": {
+      "title": "Delete my account",
+      "intro": "Deleting your account cannot be undone. Here is what happens:",
+      "consequence": {
+        "bookings": "Your upcoming bookings are cancelled under the normal refund rules.",
+        "waitlist": "Your waitlist entries are withdrawn.",
+        "passes": "Remaining pass sessions are lost, unless you have the pass refunded first under the unused-pass rule.",
+        "payments": "Your name and email are kept on payment and refund records only, for 10 years, for legal accounting.",
+        "anonymised": "Your profile, preferences and devices are removed, you can no longer sign in, and your past bookings are shown as \"Former student\"."
+      },
+      "phrasePrompt": "To confirm, type {{phrase}} below.",
+      "phraseLabel": "Confirmation phrase",
+      "confirm": "Delete my account",
+      "cancel": "Keep my account",
+      "staff": "Owners and professors cannot delete their account here. Ask the studio owner to remove your access through the Team section first."
+    },
+    "agreement": {
+      "title": "Updated agreement",
+      "intro": "The terms of use and privacy notice have changed. Please read them and accept them to keep using Iris.",
+      "accept": "I accept"
+    },
+    "editor": {
+      "title": "End-user agreement",
+      "open": "Edit the end-user agreement",
+      "intro": "Draft of version {{version}}. Publishing creates a new version that cannot be changed.",
+      "frRequired": "The French text is required.",
+      "save": "Save draft",
+      "saved": "The draft is saved.",
+      "saveFirst": "Save the draft before publishing.",
+      "publish": "Publish",
+      "publishTitle": "Publish this version?",
+      "consequenceImmutable": "A published version cannot be edited afterwards.",
+      "consequenceAccept": "Every student must accept it at their next sign-in.",
+      "published": "Version {{version}} is published.",
+      "stale": "Someone else changed this draft since you opened it. Your text has not been saved.",
+      "loadLatest": "Load the latest draft (discard my text)",
+      "keepMine": "Keep my text and replace the latest draft"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "agreement": {
+        "acceptance_required": "You need to accept the updated agreement first.",
+        "not_published": "No agreement has been published yet.",
+        "not_latest": "A newer version was published. Please read it and accept it.",
+        "draft_stale": "Someone else changed this draft since you opened it.",
+        "draft_missing": "There is no draft to publish yet.",
+        "texts_missing": "Both the French terms and the French privacy notice are required before publishing."
+      },
+      "privacy": {
+        "export_rate_limited": "You have reached the download limit. Please try again in an hour.",
+        "export_unavailable": "The download is unavailable right now. Please try again later.",
+        "export_format_invalid": "This download format is not available.",
+        "deletion_role_conflict": "Owners and professors cannot delete their account while they hold a teacher role.",
+        "deletion_phrase_invalid": "The confirmation phrase does not match. Check it and try again."
+      }
+    }
+  },
+  "ui": {
+    "toast": {
+      "close": "Close"
+    },
+    "form": {
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "list": {
+      "rowActions": "Actions for {{name}}",
+      "loadMore": "Load more"
+    }
+  },
+  "richText": {
+    "cancel": "Cancel",
+    "opensInNewTab": "opens in a new tab",
+    "toolbar": {
+      "label": "Text formatting",
+      "h2": "Heading 2",
+      "h3": "Heading 3",
+      "bold": "Bold",
+      "italic": "Italic",
+      "ul": "Bulleted list",
+      "ol": "Numbered list",
+      "link": "Link",
+      "image": "Image"
+    },
+    "body": {
+      "fr": "Body (French)",
+      "en": "Body (English)"
+    },
+    "language": {
+      "label": "Editing language",
+      "fr": "French",
+      "en": "English"
+    },
+    "preview": {
+      "toggle": "Preview",
+      "fr": "Preview (French)",
+      "en": "Preview (English)"
+    },
+    "link": {
+      "title": "Insert a link",
+      "address": "Web address",
+      "text": "Link text (optional)",
+      "insert": "Insert link",
+      "invalid": "Enter an address that starts with https://, mailto: or tel:, or a page of this site that starts with /."
+    },
+    "image": {
+      "title": "Insert an image",
+      "altFr": "Alternative text (French)",
+      "altEn": "Alternative text (English)",
+      "altEnHelp": "Optional. If left empty, the French text is used.",
+      "altRequired": "Enter the French alternative text for the image.",
+      "choose": "Choose an image",
+      "help": "JPEG, PNG, or WebP, up to 5 MB by default.",
+      "insert": "Insert image"
+    },
+    "upload": {
+      "wrongType": "This file is not an accepted image. Accepted formats are JPEG, PNG, and WebP.",
+      "tooLarge": "This image is too large. The default limit is 5 MB.",
+      "unreadable": "This file could not be read as an image. Choose another one.",
+      "dimensions": "This image is too large in pixels (8,000 × 8,000 at most).",
+      "failed": "The image could not be uploaded. Your text is kept. Try again."
+    },
+    "errors": {
+      "link": "The link “{{url}}” is not allowed. Use https://, mailto:, tel:, or a page of this site that starts with /.",
+      "imageAlt": "An image has no alternative text. Add the French alternative text before saving."
+    },
+    "conflict": {
+      "title": "This text was changed by someone else",
+      "changedByAt": "Changed by {{name}} on {{date}}.",
+      "changedBy": "Changed by {{name}}.",
+      "anotherStaff": "another staff member",
+      "kept": "Your text is still in the editor.",
+      "copy": "Copy my text",
+      "copied": "Your text was copied.",
+      "load": "Load latest version",
+      "confirmTitle": "Load the latest version?",
+      "confirmLoss": "Your unsaved text will be lost.",
+      "confirmAction": "Replace with the latest version"
+    }
+  },
+  "publicChrome": {
+    "announcement": {
+      "region": "Announcement",
+      "close": "Close the announcement"
+    },
+    "social": {
+      "label": "Social networks",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "youtube": "YouTube",
+      "tiktok": "TikTok",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "boot": {
+    "loading": "Loading"
+  },
+  "rework": {
+    "public": {
+      "pageUnavailableTitle": "Page unavailable",
+      "classErrorTitle": "Class unavailable"
+    },
+    "student": {
+      "payment": {
+        "title": "Your payment"
+      },
+      "invitation": {
+        "title": "Teaching invitation",
+        "missingTitle": "Incomplete invitation link",
+        "missingBody": "This invitation link is incomplete. Open the link from your invitation email again, or ask the studio owner to send a new invitation.",
+        "welcome": "Welcome to the teaching team. Before using the admin area you will be asked to set up an authenticator app.",
+        "goAdmin": "Go to the admin area",
+        "acceptAs": "Accept as {{email}}. The invitation only works for the email address it was sent to, once, within seven days.",
+        "accept": "Accept invitation",
+        "accepting": "Accepting…",
+        "errorHint": "If the invitation has expired or was already used, ask the studio owner to send a new one.",
+        "signInPrompt": "Sign in, or create an account with the email address the invitation was sent to, then come back here to accept it.",
+        "signIn": "Sign in",
+        "register": "Create an account",
+        "checking": "Checking your sign-in…"
+      }
+    },
+    "admin": {
+      "common": {
+        "discardChanges": "Discard changes"
+      },
+      "settings": {
+        "regional": "Regional settings"
+      },
+      "security": {
+        "events": {
+          "unknown": "Security event",
+          "auth": {
+            "test_signin": {
+              "succeeded": "Test sign-in succeeded",
+              "rejected": "Test sign-in rejected",
+              "signed_out": "Test sign-in signed out",
+              "reverified": "Test sign-in re-verified",
+              "switched": "Test account switched"
+            },
+            "test_session": {
+              "rejected": "Test session rejected"
+            }
+          }
+        },
+        "colEvent": "Event",
+        "colDate": "Date",
+        "filters": "Filters"
+      },
+      "team": {
+        "colEmail": "Email",
+        "colStatus": "Status",
+        "colExpires": "Expires"
+      }
+    }
+  },
+  "booking": {
+    "dialog": {
+      "payWith": "Pay with",
+      "online": "Online",
+      "pass": "Pass ({{count}} left)",
+      "voucher": "Voucher",
+      "confirm": "Confirm booking",
+      "cancel": "Cancel",
+      "joinWaitlist": "Join waitlist",
+      "alreadyBooked": "You have already booked this class."
+    },
+    "confirmation": {
+      "title": "Booking confirmed",
+      "addToCalendar": "Add to calendar",
+      "viewBooking": "View booking",
+      "done": "Done",
+      "paidWith": "Paid with: {{method}}",
+      "pass": "Pass",
+      "creditsLeft_one": "{{count}} session left on your pass",
+      "creditsLeft_other": "{{count}} sessions left on your pass"
+    }
+  },
+  "myPass": {
+    "button": "My sessions",
+    "buttonA11y_one": "My sessions, {{count}} session left",
+    "buttonA11y_other": "My sessions, {{count}} sessions left",
+    "title": "My sessions",
+    "total_one": "{{count}} practice left",
+    "total_other": "{{count}} practices left",
+    "passLine": "{{count}} left · expires {{date}}",
+    "expiresSoon": "expires soon",
+    "noPass": "No active pass",
+    "upcoming": "Upcoming",
+    "noUpcoming": "No upcoming bookings",
+    "allBookings": "All bookings",
+    "buyPass": "Buy a pass",
+    "seeMyPasses": "See my passes"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "bestValue": "Best value",
+    "buy": "Buy this pass",
+    "singleClass": "Single classes can be booked and paid online from the schedule.",
+    "singleClassTitle": "Single class",
+    "singleClassFrom": "from {{price}}",
+    "singleClassEach": "{{price}} per class",
+    "seeSchedule": "See the schedule",
+    "cancellation": "Cancellation policy",
+    "intro": "Class passes you buy online and use to book classes.",
+    "empty": "No passes are on offer right now.",
+    "practices_one": "{{count}} class",
+    "practices_other": "{{count}} classes",
+    "validity": "Valid {{days}} days",
+    "perPractice": "{{price}} per class",
+    "buyTitle": "Buy {{name}} for {{price}}?",
+    "confirm": "Confirm purchase",
+    "keep": "Not now",
+    "seeAll": "See all prices"
+  },
+  "profile": {
+    "title": "My profile",
+    "menuItem": "My profile",
+    "accountLink": "Manage my profile",
+    "identity": {
+      "title": "Identity",
+      "email": "Email",
+      "changeEmail": "Change",
+      "givenName": "First name",
+      "familyName": "Last name",
+      "splitHint": "We split your name in two; please check it.",
+      "publicDisplayName": "Public display name",
+      "publicDisplayNameHint": "This name appears on the teachers page, in the schedule, on the class page and in the booking pop-up, instead of your full name. Leave it empty to show your full name.",
+      "publicNameElsewhere": "Your public name is set in My profile.",
+      "publicNameLink": "Open My profile",
+      "emailUnavailable": "This address cannot be changed here right now."
+    },
+    "contact": {
+      "title": "Contact details",
+      "phone": "Phone",
+      "line1": "Address",
+      "line2": "Address line 2",
+      "postcode": "Postcode",
+      "city": "City",
+      "country": "Country",
+      "removeAddress": "Remove address"
+    },
+    "birthDate": {
+      "title": "Birth date",
+      "label": "Birth date",
+      "choose": "Choose a date",
+      "clear": "Clear the date"
+    },
+    "purposeNote": "Phone and address are used to contact you and for invoices; birth date only to check the minimum age of 16. These fields are optional.",
+    "privacyLink": "Read the privacy notice",
+    "loading": "Loading your profile…",
+    "editLink": "Edit my profile",
+    "notProvided": "Not provided",
+    "save": "Save",
+    "saved": "Profile saved",
+    "conflict": {
+      "title": "Your profile was changed elsewhere",
+      "body": "These fields have a different value:",
+      "useCurrent": "Use the current values",
+      "fields": {
+        "givenName": "First name",
+        "familyName": "Last name",
+        "publicDisplayName": "Public display name",
+        "phone": "Phone",
+        "address": "Address",
+        "birthDate": "Birth date"
+      },
+      "keepEditing": "Keep editing"
+    },
+    "pending": {
+      "waiting": "Waiting for confirmation of {{email}}, valid until {{time}}",
+      "resend": "Send again",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "name_required": "Enter your first name and last name.",
+      "name_too_long": "This name is too long (80 characters at most).",
+      "name_invalid": "This name contains characters that are not allowed.",
+      "public_name_invalid": "This public name contains characters that are not allowed.",
+      "public_name_too_long": "This public name is too long (60 characters at most).",
+      "public_name_not_allowed": "You cannot set a public display name.",
+      "phone_invalid": "This phone number is not valid.",
+      "address_incomplete": "Complete the address (address, postcode, city and country) or remove it.",
+      "address_too_long": "A part of the address is too long.",
+      "birth_date_invalid": "Enter a valid birth date.",
+      "load": "Your profile could not be loaded. Try again.",
+      "birth_date_future": "The birth date cannot be in the future.",
+      "birth_date_under_minimum": "You must be at least 16 years old.",
+      "version_conflict": "Your profile was changed elsewhere.",
+      "version_required": "Reload the page and try again.",
+      "unknown": "The profile could not be saved. Try again."
+    }
+  },
+  "emailChange": {
+    "title": "Change my email",
+    "newEmail": "New email address",
+    "send": "Send confirmation",
+    "reauth": "For your security, sign in again before changing your email address.",
+    "reauthAction": "Sign in again",
+    "sent": "A confirmation link was sent to this address.",
+    "confirm": {
+      "title": "Email address changed",
+      "success": "Your email address was changed. Sign in with the new address.",
+      "signIn": "Sign in",
+      "working": "Confirming…",
+      "expired": "This link has expired or was already used.",
+      "toProfile": "Go to my profile",
+      "unavailable": "This address cannot be used.",
+      "failed": "The address could not be confirmed right now. Try again later.",
+      "missing": "This confirmation link is incomplete. Open the link from the email again.",
+      "retry": "Try again"
+    },
+    "errors": {
+      "email_change_not_allowed": "Test accounts cannot change their address.",
+      "email_unavailable": "This address cannot be used.",
+      "email_invalid": "This email address is not valid.",
+      "email_unchanged": "This is already your current address.",
+      "email_change_unavailable": "The change is unavailable right now. Try again later.",
+      "email_change_expired": "This link has expired or was already used.",
+      "reauthentication_required": "Sign in again to continue.",
+      "rate_limited": "Too many attempts. Try again in a few minutes."
+    },
+    "pending": "Waiting for confirmation of {{email}}. The link is valid until {{until}}.",
+    "resend": "Send again",
+    "cancelChange": "Cancel the change",
+    "resent": "A new confirmation link was sent.",
+    "cancelled": "The email change was cancelled."
+  },
+  "myClass": {
+    "button": "My class",
+    "a11yLabel": "My class: open the attendance of my current class",
+    "lookupFailed": "We couldn't find your class.",
+    "openList": "Open my classes"
+  },
+  "rosterContact": {
+    "title": "Student contact details",
+    "phone": "Phone",
+    "address": "Address",
+    "birthDate": "Birth date",
+    "notProvided": "Not provided",
+    "errors": {
+      "student_not_found": "This student is not booked in this class.",
+      "unavailable": "Contact details are unavailable right now. Try again.",
+      "unknown": "Contact details could not be loaded. Try again."
+    }
+  },
+  "mapBlock": {
+    "toolbar": "Map",
+    "dialog": {
+      "title": "Map",
+      "address": "Address",
+      "search": "Search",
+      "noResult": "No place found; enter coordinates.",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "zoom": "Zoom",
+      "zoomCity": "City",
+      "zoomStreet": "Street",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "label": "Label ({{lang}})",
+      "addressText": "Displayed address ({{lang}})",
+      "preview": "Preview",
+      "apply": "Insert map",
+      "remove": "Remove map",
+      "mapNotice": "Opening the map loads map images from OpenStreetMap.",
+      "openMap": "Open the map",
+      "pinAtCentre": "Put the pin at the map centre",
+      "mapLabel": "Map: click or drag the pin to set the location"
+    },
+    "openInOsm": "Open in OpenStreetMap",
+    "openInMaps": "Open in maps",
+    "attribution": "© OpenStreetMap contributors",
+    "load": "Load the map",
+    "skip": "Skip the map",
+    "use": "Use the map",
+    "notice": "Loading this map sends your IP address and browser details to OpenStreetMap.",
+    "privacyLink": "Learn more about privacy",
+    "frameTitle": "Map: {{label}}",
+    "loadError": "The map could not be loaded.",
+    "errors": {
+      "geocode_rate_limited": "Too many searches. Try again in a moment.",
+      "geocode_unavailable": "Address search is unavailable. Enter the coordinates.",
+      "map_invalid": "The map is invalid: check the coordinates and zoom.",
+      "map_mismatch": "The maps in the French and English text must have the same location and zoom.",
+      "map_not_allowed": "A map can only be inserted in a content page."
+    }
+  }
+}

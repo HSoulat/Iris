@@ -1,0 +1,31 @@
+name: Trivy image scan
+description: >-
+  Scans an image for fixable HIGH and CRITICAL vulnerabilities (OS and library packages) with
+  the settings used across Iris' workflows.
+inputs:
+  image-ref:
+    description: Image to scan.
+    required: true
+  format:
+    description: Report format (table, json, ...).
+    default: table
+  output:
+    description: Report file; empty prints to the log.
+    default: ""
+  exit-code:
+    description: Exit code when findings exist ("0" records them without failing).
+    default: "1"
+runs:
+  using: composite
+  steps:
+    # Pinned to the commit: trivy-action tags were force-pushed in the March 2026
+    # compromise, and the old `0.28.0` tag no longer exists.
+    - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        image-ref: ${{ inputs.image-ref }}
+        format: ${{ inputs.format }}
+        output: ${{ inputs.output }}
+        exit-code: ${{ inputs.exit-code }}
+        ignore-unfixed: true
+        vuln-type: os,library
+        severity: CRITICAL,HIGH

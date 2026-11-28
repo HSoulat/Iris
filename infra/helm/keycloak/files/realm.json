@@ -1,0 +1,163 @@
+{{- $r := .Values.realm -}}
+{{- $optional := eq $r.staffSecondFactor "optional" -}}
+{{- if not (has $r.staffSecondFactor (list "required" "optional")) }}{{ fail "realm.staffSecondFactor must be required or optional" }}{{ end -}}
+{{- if and $optional (not (has $r.environment (list "development" "test"))) }}{{ fail "realm.staffSecondFactor=optional is only allowed when realm.environment is development or test" }}{{ end -}}
+{{- if not $r.webOrigin }}{{ fail "realm.webOrigin is required (the Iris app origin)" }}{{ end -}}
+{
+  "realm": {{ $r.name | quote }},
+  "displayName": {{ $r.displayName | quote }},
+  "enabled": true,
+{{- if $optional }}
+  "internationalizationEnabled": true,
+  "supportedLocales": ["en", "fr"],
+  "defaultLocale": "en",
+  "localizationTexts": {
+    "en": {"allow-access-authenticator-display-name": "Skip for now (development only)", "allow-access-authenticator-help-text": "Continue without a second factor. Available in development only."},
+    "fr": {"allow-access-authenticator-display-name": "Ignorer pour l'instant (développement uniquement)", "allow-access-authenticator-help-text": "Continuer sans second facteur. Disponible uniquement en développement."}
+  },
+{{- end }}
+  "sslRequired": "external",
+  "registrationAllowed": true,
+  "registrationEmailAsUsername": true,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "verifyEmail": {{ $r.verifyEmail }},
+  "bruteForceProtected": true,
+  "failureFactor": 10,
+  "permanentLockout": false,
+  "maxFailureWaitSeconds": 900,
+  "passwordPolicy": "length(12) and notUsername and notEmail",
+  "otpPolicyType": "totp",
+  "otpPolicyAlgorithm": "HmacSHA1",
+  "otpPolicyDigits": 6,
+  "otpPolicyPeriod": 30,
+  "accessTokenLifespan": 300,
+  "ssoSessionIdleTimeout": 1800,
+  "ssoSessionMaxLifespan": 36000,
+  "roles": {
+    "realm": [
+      {
+        "name": "iris-staff",
+        "description": "Owner and professor accounts: authenticator-app MFA is required. Granted and removed by the Iris identity service."
+      }
+    ]
+  },
+  "requiredActions": [
+    {"alias": "CONFIGURE_TOTP", "name": "Configure OTP", "providerId": "CONFIGURE_TOTP", "enabled": true, "defaultAction": false, "priority": 10},
+    {"alias": "CONFIGURE_RECOVERY_AUTHN_CODES", "name": "Recovery Authentication Codes", "providerId": "CONFIGURE_RECOVERY_AUTHN_CODES", "enabled": true, "defaultAction": false, "priority": 20},
+    {"alias": "VERIFY_EMAIL", "name": "Verify Email", "providerId": "VERIFY_EMAIL", "enabled": true, "defaultAction": false, "priority": 30},
+    {"alias": "UPDATE_PASSWORD", "name": "Update Password", "providerId": "UPDATE_PASSWORD", "enabled": true, "defaultAction": false, "priority": 40}
+  ],
+  "browserFlow": "iris browser",
+  "authenticationFlows": [
+    {
+      "alias": "iris browser",
+      "description": "Password for everyone; authenticator code or a recovery code for iris-staff.",
+      "providerId": "basic-flow",
+      "topLevel": true,
+      "builtIn": false,
+      "authenticationExecutions": [
+        {"authenticator": "auth-cookie", "requirement": "ALTERNATIVE", "priority": 10, "authenticatorFlow": false, "userSetupAllowed": false},
+        {"flowAlias": "iris browser forms", "requirement": "ALTERNATIVE", "priority": 20, "authenticatorFlow": true, "userSetupAllowed": false}
+      ]
+    },
+    {
+      "alias": "iris browser forms",
+      "providerId": "basic-flow",
+      "topLevel": false,
+      "builtIn": false,
+      "authenticationExecutions": [
+        {"authenticator": "auth-username-password-form", "requirement": "REQUIRED", "priority": 10, "authenticatorFlow": false, "userSetupAllowed": false},
+        {"flowAlias": "iris staff second factor", "requirement": "CONDITIONAL", "priority": 20, "authenticatorFlow": true, "userSetupAllowed": false}
+      ]
+    },
+    {
+      "alias": "iris staff second factor",
+      "providerId": "basic-flow",
+      "topLevel": false,
+      "builtIn": false,
+      "authenticationExecutions": [
+        {"authenticator": "conditional-user-role", "authenticatorConfig": "iris staff role", "requirement": "REQUIRED", "priority": 10, "authenticatorFlow": false, "userSetupAllowed": false},
+        {"authenticator": "auth-otp-form", "authenticatorConfig": "staff otp amr", "requirement": "ALTERNATIVE", "priority": 20, "authenticatorFlow": false, "userSetupAllowed": true},
+        {"authenticator": "auth-recovery-authn-code-form", "authenticatorConfig": "staff recovery code amr", "requirement": "ALTERNATIVE", "priority": 30, "authenticatorFlow": false, "userSetupAllowed": false}{{ if $optional }},
+        {"authenticator": "allow-access-authenticator", "requirement": "ALTERNATIVE", "priority": 40, "authenticatorFlow": false, "userSetupAllowed": false}{{ end }}
+      ]
+    }
+  ],
+  "authenticatorConfig": [
+    {"alias": "iris staff role", "config": {"condUserRole": "iris-staff", "negate": "false"}},
+    {"alias": "staff otp amr", "config": {"default.reference.value": "otp", "default.reference.maxAge": "300"}},
+    {"alias": "staff recovery code amr", "config": {"default.reference.value": "recovery", "default.reference.maxAge": "300"}}
+  ],
+  "components": {
+    "org.keycloak.userprofile.UserProfileProvider": [
+      {"providerId": "declarative-user-profile", "config": {"kc.user.profile.config": ["{\"attributes\": [{\"name\": \"username\", \"validations\": {\"length\": {\"min\": 3, \"max\": 255}, \"username-prohibited-characters\": {}, \"up-username-not-idn-homograph\": {}}, \"permissions\": {\"view\": [\"admin\", \"user\"], \"edit\": [\"admin\", \"user\"]}}, {\"name\": \"email\", \"validations\": {\"email\": {}, \"length\": {\"max\": 255}}, \"required\": {\"roles\": [\"user\"]}, \"permissions\": {\"view\": [\"admin\", \"user\"], \"edit\": [\"admin\"]}}, {\"name\": \"firstName\", \"validations\": {\"length\": {\"max\": 255}, \"person-name-prohibited-characters\": {}}, \"required\": {\"roles\": [\"user\"]}, \"permissions\": {\"view\": [\"admin\", \"user\"], \"edit\": [\"admin\", \"user\"]}}, {\"name\": \"lastName\", \"validations\": {\"length\": {\"max\": 255}, \"person-name-prohibited-characters\": {}}, \"required\": {\"roles\": [\"user\"]}, \"permissions\": {\"view\": [\"admin\", \"user\"], \"edit\": [\"admin\", \"user\"]}}]}"]}}
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "iris-web",
+      "name": "Iris website",
+      "description": "Confidential client: the identity service exchanges the code server-side and sets the HttpOnly session cookie.",
+      "enabled": true,
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "implicitFlowEnabled": false,
+      "serviceAccountsEnabled": false,
+      "redirectUris": [{{ printf "%s/api/v1/auth/callback" $r.webOrigin | quote }}],
+      "webOrigins": [{{ $r.webOrigin | quote }}],
+      "attributes": {"pkce.code.challenge.method": "S256", "post.logout.redirect.uris": {{ printf "%s/*" $r.webOrigin | quote }}},
+      "protocolMappers": [
+        {"name": "iris api audience", "protocol": "openid-connect", "protocolMapper": "oidc-audience-mapper", "config": {"included.custom.audience": {{ $r.apiAudience | quote }}, "access.token.claim": "true", "id.token.claim": "false"}},
+        {"name": "authentication methods", "protocol": "openid-connect", "protocolMapper": "oidc-amr-mapper", "config": {"access.token.claim": "true", "id.token.claim": "true", "introspection.token.claim": "true"}}
+      ]
+    },
+    {
+      "clientId": "iris-native",
+      "name": "Iris Android app",
+      "description": "Public client with PKCE; tokens kept in OS secure storage.",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "implicitFlowEnabled": false,
+      "redirectUris": [{{ $r.nativeRedirectUri | quote }}],
+      "attributes": {"pkce.code.challenge.method": "S256"},
+      "protocolMappers": [
+        {"name": "iris api audience", "protocol": "openid-connect", "protocolMapper": "oidc-audience-mapper", "config": {"included.custom.audience": {{ $r.apiAudience | quote }}, "access.token.claim": "true", "id.token.claim": "false"}},
+        {"name": "authentication methods", "protocol": "openid-connect", "protocolMapper": "oidc-amr-mapper", "config": {"access.token.claim": "true", "id.token.claim": "true", "introspection.token.claim": "true"}}
+      ]
+    },
+    {
+      "clientId": "iris-identity-admin",
+      "name": "Iris identity service (admin API)",
+      "description": "Service account limited to user management: grants/removes iris-staff and resets a professor's OTP/recovery codes (FR-009).",
+      "enabled": true,
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "standardFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": true
+    }
+  ],
+  "users": [
+    {
+      "username": "service-account-iris-identity-admin",
+      "enabled": true,
+      "serviceAccountClientId": "iris-identity-admin",
+      "clientRoles": {"realm-management": ["manage-users", "view-users"]}
+    }
+  ],
+  "smtpServer": {
+    "host": {{ $r.smtp.host | quote }},
+    "port": {{ $r.smtp.port | quote }},
+    "from": {{ $r.smtp.from | default (printf "no-reply@%s" (trimPrefix "https://" $r.webOrigin)) | quote }},
+    "starttls": "true",
+    "auth": "true",
+    "user": "${KC_SMTP_USER:}",
+    "password": "${KC_SMTP_PASSWORD:}"
+  }
+}

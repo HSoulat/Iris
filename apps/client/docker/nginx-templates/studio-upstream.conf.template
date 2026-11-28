@@ -1,0 +1,8 @@
+# Rendered at container start by the nginx image (envsubst on /etc/nginx/templates) into
+# /tmp/iris-nginx/studio-upstream.conf, which the /__iris_boot location includes. Only
+# IRIS_STUDIO_URL and NGINX_LOCAL_RESOLVERS are substituted (NGINX_ENVSUBST_FILTER).
+# A variable in proxy_pass makes nginx resolve the host per request, so the container starts
+# even when Studio is not reachable (the include then falls back to the empty stub).
+resolver ${NGINX_LOCAL_RESOLVERS} valid=30s ipv6=off;
+set $iris_studio_boot "${IRIS_STUDIO_URL}/api/v1/appearance/boot-fragment";
+proxy_pass $iris_studio_boot;

@@ -1,0 +1,16 @@
+{{- $owners := list -}}
+{{- range .Values.postgres.databases }}{{ $owners = append $owners .owner }}{{ end -}}
+{{- range concat .Values.postgres.databases .Values.postgres.extraDatabases }}
+{{- if not (has .owner $owners) }}{{ fail (printf "database %s: owner %s is not a role declared in postgres.databases" .name .owner) }}{{ end }}
+---
+apiVersion: postgresql.cnpg.io/v1
+kind: Database
+metadata:
+  name: {{ include "postgres.name" $ }}-{{ .name | replace "_" "-" }}
+spec:
+  cluster:
+    name: {{ include "postgres.name" $ }}
+  name: {{ .name }}
+  owner: {{ .owner }}
+  ensure: present
+{{- end }}

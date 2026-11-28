@@ -1,0 +1,35 @@
+# Deny all ingress by default, then allow only the ingress controller (public API) and the
+# documented service-to-service callers. Workers expose no ports and receive no ingress.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: iris-default-deny-ingress
+spec:
+  podSelector: {}
+  policyTypes: [Ingress]
+{{- range $service, $callers := .Values.internalCallers }}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: iris-{{ $service }}-api-ingress
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: {{ $service }}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - namespaceSelector:
+            {{- toYaml $.Values.ingressController.namespaceSelector | nindent 12 }}
+          podSelector:
+            {{- toYaml $.Values.ingressController.podSelector | nindent 12 }}
+        {{- range $callers }}
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/name: {{ . }}
+        {{- end }}
+      ports:
+        - protocol: TCP
+          port: {{ $.Values.apiPort }}
+{{- end }}

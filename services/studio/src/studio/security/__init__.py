@@ -1,0 +1,1 @@
+"""Studio service authorization interfaces."""

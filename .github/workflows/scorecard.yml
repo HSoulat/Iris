@@ -1,0 +1,59 @@
+# OpenSSF Scorecard: supply-chain posture of the repository (pinned actions, token
+# permissions, branch protection, ...). The repository is private without code scanning, so
+# a score table goes to the job summary (no SARIF: there is no code scanning to upload it to).
+# Not published to the public Scorecard API (publish_results: false).
+name: Scorecard
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Monday 06:00 UTC
+  workflow_dispatch:
+  branch_protection_rule:
+
+permissions: {}
+
+concurrency:
+  group: iris-scorecard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analysis:
+    name: Scorecard analysis
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Read-only scopes from the scorecard-action template. On a private repository the
+    # GraphQL ListCommits query needs `issues` and `pull-requests` ("Resource not accessible
+    # by integration" otherwise); `checks` lets the SAST check see CI runs, and `statuses`
+    # lets the CI-Tests check read commit statuses (403 without it). No `id-token`: it is
+    # only used to publish results, and publish_results is false.
+    permissions:
+      contents: read
+      actions: read
+      issues: read
+      pull-requests: read
+      checks: read
+      statuses: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Without `repo_token`, the Branch-Protection check cannot read the repository's
+      # settings and reports no score. A read-only PAT stored as a secret and passed as
+      # `repo_token` would enable it.
+      - name: Run Scorecard
+        uses: ossf/scorecard-action@fa7117db83c52d787ae5a89f350999701505d78e # v2.5.0
+        with:
+          results_file: results.json
+          results_format: json
+          publish_results: false
+      - name: Summarize scores
+        run: |
+          {
+            echo "## OpenSSF Scorecard"
+            echo
+            echo "Overall score: $(jq -r '.score' results.json)"
+            echo
+            echo "| Check | Score |"
+            echo "|---|---|"
+            jq -r '.checks[] | "| \(.name) | \(.score) |"' results.json
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,34 @@
+replicaCount: 2
+
+image:
+  repository: iris/web
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+
+service:
+  port: 8080
+
+# Studio base URL used by the web nginx to include the boot fragment (published colours and
+# studio name) into index.html; a slow or unreachable Studio gives an empty include (1 s
+# timeouts). Per environment, override with --set studioUrl=... (feature 007, FR-080).
+# Empty means https://iris-studio.<release namespace>.svc.cluster.local:8000. The name must be
+# fully qualified: nginx resolves it itself and ignores the pod's DNS search domains.
+studioUrl: ""
+
+# Non-secret link-preview values injected into index.html at container start (FR-006).
+# Previews are studio-level for every page by design. Never put secrets here.
+config:
+  IRIS_PUBLIC_STUDIO_NAME: "Iris"
+  IRIS_PUBLIC_TAGLINE: ""
+  IRIS_PUBLIC_SHARE_IMAGE: ""
+
+resources:
+  requests:
+    cpu: 20m
+    memory: 32Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi

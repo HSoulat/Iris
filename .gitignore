@@ -1,0 +1,79 @@
+# JavaScript / TypeScript
+node_modules/
+.pnpm-store/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
+.eslintcache
+.expo/
+
+# Expo client (continuous native generation: native projects are generated, not committed)
+apps/client/android/
+apps/client/ios/
+apps/client/web-build/
+.metro-health-check*
+*.apk
+*.aab
+*.ipa
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Local databases (tests use per-test tmp SQLite files; stray copies must not be committed)
+*.sqlite
+*.sqlite3
+*.db
+
+# Helm (packaged charts and downloaded subcharts)
+infra/helm/*/charts/
+*.tgz
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+kubeconfig*
+*.kubeconfig
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+
+# Claude Code (per-user settings; shared agents and skills stay tracked)
+.claude/settings.local.json
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# Claude Code task-scout briefs (throwaway, per task group)
+.claude/briefs/
+
+# Local agent worktrees
+.claude/worktrees/

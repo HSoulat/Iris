@@ -1,0 +1,80 @@
+replicaCount: 2
+
+image:
+  repository: iris/identity
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+
+service:
+  port: 8000
+
+database:
+  existingSecret: identity-secrets
+  secretKey: database-url
+
+logLevel: INFO
+# Proxies (IPs or CIDRs) whose X-Forwarded-For uvicorn trusts. Set it to the ingress
+# controller's pod network, or every client shares one address and the FR-022 per-address
+# attempt limit applies to all of them together.
+forwardedAllowIps: "127.0.0.1"
+otelEndpoint: ""
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+# Non-secret runtime configuration rendered as environment variables (see
+# docs/operations/configuration.md). Never place credentials here.
+config:
+  # Email change (feature 011): Keycloak admin API. Left empty, an email change answers 503
+  # profile.email_change_unavailable. The client secret goes under secretEnv below.
+  KEYCLOAK_ADMIN_BASE_URL: ""
+  KEYCLOAK_ADMIN_REALM: ""
+  KEYCLOAK_ADMIN_CLIENT_ID: ""
+  # Web sign-in (feature 014): base URL for OIDC discovery and token calls from inside the
+  # cluster (for example http://keycloak:8080), skipping the public ingress. Empty uses OIDC_ISSUER.
+  OIDC_INTERNAL_BASE_URL: ""
+#  IRIS_STUDIO_ID: "<studio uuid>"
+#  IDENTITY_INTERNAL_URL: "https://iris-identity-internal"
+
+# Secret-backed environment variables; values come from an external secret manager.
+# Off by default, so a deployment without these Secrets still renders. Add an entry only
+# when its Secret exists in the namespace: a listed entry is a required secretKeyRef.
+secretEnv: []
+#  - name: WORKLOAD_CLIENT_SECRET
+#    secret: identity-workload
+#    key: client-secret
+#  - name: KEYCLOAK_ADMIN_CLIENT_SECRET
+#    secret: iris-identity-admin
+#    key: client-secret
+# Web sign-in (feature 014): required when web sign-in is enabled; the service refuses to
+# start without it.
+#  - name: OIDC_WEB_CLIENT_SECRET
+#    secret: iris-identity-oidc
+#    key: client-secret
+
+# Daily purge of security audit events older than 12 months.
+auditRetention:
+  enabled: true
+  schedule: "17 3 * * *"
+
+# Student account deletions (FR-060): calls commerce, studio, and notifications, then removes
+# the profile. Needs the WORKLOAD_* and *_INTERNAL_URL/AUDIENCE settings of the main deployment.
+accountDeletion:
+  enabled: true
+  schedule: "*/5 * * * *"
+
+# Serve HTTPS inside the pod when set (Secret with tls.crt/tls.key, e.g. from cert-manager).
+tls:
+  secretName: ""
+
+# Trust an additional CA (ConfigMap key ca.crt) for internal calls and OIDC key fetching.
+caBundle:
+  configMap: ""

@@ -1,0 +1,98 @@
+{{- $kc := .Values.keycloak -}}
+{{- if not $kc.hostname }}{{ fail "keycloak.hostname is required (the public sign-in URL)" }}{{ end -}}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "keycloak.fullname" . }}
+  labels:
+    {{- include "keycloak.labels" . | nindent 4 }}
+spec:
+  replicas: {{ $kc.replicaCount }}
+  selector:
+    matchLabels:
+      {{- include "keycloak.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "keycloak.selectorLabels" . | nindent 8 }}
+      annotations:
+        checksum/realm: {{ include (print $.Template.BasePath "/realm-configmap.yaml") . | sha256sum }}
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 0
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: keycloak
+          image: "{{ $kc.image.repository }}:{{ $kc.image.tag | default .Chart.AppVersion }}"
+          imagePullPolicy: {{ $kc.image.pullPolicy }}
+          # The realm is imported only when it does not exist yet.
+          args: ["start", "--import-realm"]
+          ports:
+            - name: http
+              containerPort: 8080
+            - name: management
+              containerPort: 9000
+          env:
+            - name: KC_DB
+              value: postgres
+            - name: KC_DB_URL
+              valueFrom: {secretKeyRef: {name: {{ $kc.database.existingSecret | quote }}, key: {{ $kc.database.urlKey | quote }}}}
+            - name: KC_DB_USERNAME
+              valueFrom: {secretKeyRef: {name: {{ $kc.database.existingSecret | quote }}, key: {{ $kc.database.usernameKey | quote }}}}
+            - name: KC_DB_PASSWORD
+              valueFrom: {secretKeyRef: {name: {{ $kc.database.existingSecret | quote }}, key: {{ $kc.database.passwordKey | quote }}}}
+            - name: KC_BOOTSTRAP_ADMIN_USERNAME
+              valueFrom: {secretKeyRef: {name: {{ $kc.bootstrapAdmin.existingSecret | quote }}, key: {{ $kc.bootstrapAdmin.usernameKey | quote }}}}
+            - name: KC_BOOTSTRAP_ADMIN_PASSWORD
+              valueFrom: {secretKeyRef: {name: {{ $kc.bootstrapAdmin.existingSecret | quote }}, key: {{ $kc.bootstrapAdmin.passwordKey | quote }}}}
+            - name: KC_SMTP_USER
+              valueFrom: {secretKeyRef: {name: {{ .Values.realm.smtp.existingSecret | quote }}, key: {{ .Values.realm.smtp.userKey | quote }}, optional: true}}
+            - name: KC_SMTP_PASSWORD
+              valueFrom: {secretKeyRef: {name: {{ .Values.realm.smtp.existingSecret | quote }}, key: {{ .Values.realm.smtp.passwordKey | quote }}, optional: true}}
+            - name: KC_HOSTNAME
+              value: {{ $kc.hostname | quote }}
+            # TLS ends at the ingress; trust its X-Forwarded-* headers.
+            - name: KC_HTTP_ENABLED
+              value: "true"
+            - name: KC_PROXY_HEADERS
+              value: xforwarded
+            - name: KC_HEALTH_ENABLED
+              value: "true"
+            # Keep health/metrics at /health on port 9000 even when the public path has a prefix.
+            - name: KC_HTTP_MANAGEMENT_RELATIVE_PATH
+              value: /
+            - name: KC_METRICS_ENABLED
+              value: "true"
+            - name: KC_LOG_CONSOLE_OUTPUT
+              value: json
+            {{- with $kc.extraEnv }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
+          readinessProbe:
+            httpGet: {path: /health/ready, port: management}
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: {path: /health/live, port: management}
+            initialDelaySeconds: 60
+            periodSeconds: 20
+          startupProbe:
+            httpGet: {path: /health/started, port: management}
+            periodSeconds: 10
+            failureThreshold: 30
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+          resources:
+            {{- toYaml $kc.resources | nindent 12 }}
+          volumeMounts:
+            - name: realm
+              mountPath: /opt/keycloak/data/import
+              readOnly: true
+      volumes:
+        - name: realm
+          configMap:
+            name: {{ include "keycloak.fullname" . }}-realm

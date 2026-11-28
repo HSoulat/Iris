@@ -1,0 +1,39 @@
+{{- $pg := .Values.postgres -}}
+{{- if and .Values.backup.enabled (not .Values.backup.destinationPath) }}{{ fail "backup.destinationPath is required when backups are enabled" }}{{ end -}}
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: {{ include "postgres.name" . }}
+spec:
+  instances: {{ $pg.instances }}
+  imageName: {{ $pg.imageName | quote }}
+  primaryUpdateStrategy: unsupervised
+  storage:
+    size: {{ $pg.storage.size }}
+    {{- with $pg.storage.storageClass }}
+    storageClass: {{ . }}
+    {{- end }}
+  resources:
+    {{- toYaml $pg.resources | nindent 4 }}
+  postgresql:
+    parameters:
+      archive_timeout: {{ $pg.archiveTimeout | quote }}
+  enableSuperuserAccess: false
+  monitoring:
+    enablePodMonitor: {{ .Values.monitoring.prometheusRule }}
+  managed:
+    roles:
+      {{- range $pg.databases }}
+      - name: {{ .owner }}
+        ensure: present
+        login: true
+        passwordSecret:
+          name: {{ .passwordSecret }}
+      {{- end }}
+  {{- if .Values.backup.enabled }}
+  plugins:
+    - name: barman-cloud.cloudnative-pg.io
+      isWALArchiver: true
+      parameters:
+        barmanObjectName: {{ include "postgres.name" . }}-store
+  {{- end }}

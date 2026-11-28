@@ -1,0 +1,24 @@
+[project]
+name = "iris-security"
+version = "0.1.0"
+description = "Shared deny-by-default authorization primitives for Iris services"
+license = "AGPL-3.0-only"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "PyJWT[crypto]==2.15.1",
+    "fastapi==0.141.0",
+    "sqlalchemy==2.0.40",
+]
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/iris_security"]
+
+[dependency-groups]
+dev = [
+    "httpx==0.28.1",
+    "pytest==9.0.3",
+]

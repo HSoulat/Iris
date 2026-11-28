@@ -1,0 +1,14 @@
+# Non-secret staging overrides. Separate cluster/namespace, database, OIDC audience, and
+# provider sandbox accounts from production. Seed commands are forbidden here.
+replicaCount: 2
+logLevel: INFO
+media:
+  maxUploadBytes: 5242880
+config:
+  IRIS_ENV: staging
+  STUDIO_RESERVATION_MINUTES: "10"
+  PAYMENT_PROVIDER: sandbox
+geocoder:
+  minIntervalSeconds: 2
+worker:
+  replicaCount: 1

@@ -1,0 +1,19 @@
+# CloudNativePG overrides for the k3s test cluster: one instance, backups to the in-cluster
+# Garage store deployed with the test cluster, and one integration-test database per
+# service (`*_TEST_POSTGRES_URL`).
+postgres:
+  instances: 1
+  extraDatabases:
+    - {name: iris_identity_test, owner: iris_identity}
+    - {name: iris_studio_test, owner: iris_studio}
+    - {name: iris_commerce_test, owner: iris_commerce}
+    - {name: iris_notifications_test, owner: iris_notifications}
+  storage: {size: 2Gi}
+  resources:
+    requests: {cpu: 100m, memory: 256Mi}
+    limits: {cpu: "1", memory: 1Gi}
+backup:
+  destinationPath: s3://iris-backups/postgres
+  endpointURL: http://garage.iris-backup.svc:3900
+  region: true
+  retentionPolicy: 7d

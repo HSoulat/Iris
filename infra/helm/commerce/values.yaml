@@ -1,0 +1,76 @@
+replicaCount: 2
+
+image:
+  repository: iris/commerce
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+
+service:
+  port: 8000
+
+database:
+  existingSecret: commerce-secrets
+  secretKey: database-url
+
+# Master key of the voucher code encryption (base64 of at least 32 random bytes; generate with
+# `openssl rand -base64 32`). The service refuses to start without it. Losing or changing it makes
+# stored voucher codes unreadable. The migration job (alembic upgrade head) needs the same value
+# as COMMERCE_VOUCHER_CODE_KEY once voucher rows exist. See docs/operations/configuration.md.
+voucherCode:
+  existingSecret: commerce-secrets
+  secretKey: voucher-code-key
+
+logLevel: INFO
+# Proxies (IPs or CIDRs) whose X-Forwarded-For uvicorn trusts. Set it to the ingress
+# controller's pod network, or every client shares one address and the FR-022 per-address
+# attempt limit applies to all of them together.
+forwardedAllowIps: "127.0.0.1"
+otelEndpoint: ""
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+# Non-secret runtime configuration rendered as environment variables (see
+# docs/operations/configuration.md). Never place credentials here.
+config: {}
+#  IRIS_STUDIO_ID: "<studio uuid>"
+#  IDENTITY_INTERNAL_URL: "https://iris-identity-internal"
+
+# Secret-backed environment variables; values come from an external secret manager.
+secretEnv: []
+#  - name: WORKLOAD_CLIENT_SECRET
+#    secret: commerce-workload
+#    key: client-secret
+
+# Background worker: reservation expiry/settlement retries/outbox delivery.
+worker:
+  enabled: true
+  replicaCount: 1
+  resources:
+    requests:
+      cpu: 50m
+      memory: 96Mi
+    limits:
+      cpu: 250m
+      memory: 256Mi
+
+# Daily purge of payer snapshots past their 10-year retention (FR-061).
+retentionPurge:
+  enabled: true
+  schedule: "30 3 * * *"
+
+# Serve HTTPS inside the pod when set (Secret with tls.crt/tls.key, e.g. from cert-manager).
+tls:
+  secretName: ""
+
+# Trust an additional CA (ConfigMap key ca.crt) for internal calls and OIDC key fetching.
+caBundle:
+  configMap: ""

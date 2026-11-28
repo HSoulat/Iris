@@ -1,0 +1,6 @@
+apiVersion: v2
+name: policies
+description: Namespace network policies for the Iris services
+type: application
+version: 0.2.2
+appVersion: "0.2.2"

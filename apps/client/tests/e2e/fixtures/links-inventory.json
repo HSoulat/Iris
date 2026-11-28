@@ -1,0 +1,418 @@
+{
+  "/": {
+    "fr": {
+      "links": [
+        "(class) -> /classes/:id",
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "Tous les professeurs -> /teachers",
+        "Tout le planning -> /schedule",
+        "Toutes les actualités -> /news",
+        "Voir les séances -> /schedule",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique", "Trouver un cours", "Olivia Owner", "Paul Professor"]
+    },
+    "en": {
+      "links": [
+        "(class) -> /classes/:id",
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "All news -> /news",
+        "All teachers -> /teachers",
+        "Full schedule -> /schedule",
+        "Pricing -> /pricing",
+        "View sessions -> /schedule"
+      ],
+      "buttons": ["Appearance : Automatic", "Find a class", "Olivia Owner", "Paul Professor"]
+    }
+  },
+  "/schedule": {
+    "fr": {
+      "links": [
+        "(class) -> /classes/:id",
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique", "Semaine précédente", "Semaine suivante", "Filtres"]
+    },
+    "en": {
+      "links": [
+        "(class) -> /classes/:id",
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic", "Next week", "Previous week", "Filters"]
+    }
+  },
+  "/classes": {
+    "fr": {
+      "links": [
+        "(class) -> /classes/:id",
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique", "Semaine précédente", "Semaine suivante", "Filtres"]
+    },
+    "en": {
+      "links": [
+        "(class) -> /classes/:id",
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic", "Next week", "Previous week", "Filters"]
+    }
+  },
+  "/classes/:id": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique", "Se connecter pour réserver"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic", "Sign in to book"]
+    }
+  },
+  "/teachers": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "Voir les séances -> /schedule",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique", "Olivia Owner", "Paul Professor"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing",
+        "View sessions -> /schedule"
+      ],
+      "buttons": ["Appearance : Automatic", "Olivia Owner", "Paul Professor"]
+    }
+  },
+  "/news": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic"]
+    }
+  },
+  "/pages/a-propos": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic"]
+    }
+  },
+  "/about": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Lire la licence, s'ouvre en dehors de l'application -> /licenses/agpl-3.0.html",
+        "Planning -> /schedule",
+        "Politique de confidentialité -> /legal/privacy",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos d'Iris -> /about",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing"
+      ],
+      "buttons": ["Apparence : Automatique"]
+    },
+    "en": {
+      "links": [
+        "About Iris -> /about",
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Privacy policy -> /legal/privacy",
+        "Read the license, opens outside the app -> /licenses/agpl-3.0.html",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic"]
+    }
+  },
+  "/legal/terms": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic"]
+    }
+  },
+  "/legal/privacy": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique", "Arrêter le chargement automatique des cartes"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic", "Stop loading maps automatically"]
+    }
+  },
+  "/legal/cancellation": {
+    "fr": {
+      "links": [
+        "Accueil -> /",
+        "Actualités -> /news",
+        "Conditions d’utilisation -> /legal/terms",
+        "Confidentialité -> /legal/privacy",
+        "Iris Yoga -> /",
+        "Planning -> /schedule",
+        "Politique d’annulation -> /legal/cancellation",
+        "Professeurs -> /teachers",
+        "Se connecter -> /sign-in",
+        "À propos -> /pages/a-propos",
+        "Tarifs -> /pricing",
+        "À propos d'Iris -> /about"
+      ],
+      "buttons": ["Apparence : Automatique"]
+    },
+    "en": {
+      "links": [
+        "About -> /pages/a-propos",
+        "Cancellation policy -> /legal/cancellation",
+        "Home -> /",
+        "Iris Yoga -> /",
+        "News -> /news",
+        "Privacy -> /legal/privacy",
+        "Schedule -> /schedule",
+        "Sign in -> /sign-in",
+        "Teachers -> /teachers",
+        "Terms of use -> /legal/terms",
+        "About Iris -> /about",
+        "Pricing -> /pricing"
+      ],
+      "buttons": ["Appearance : Automatic"]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+[project]
+name = "iris-notifications"
+version = "0.2.2"
+description = "Email, push, and live-event delivery service for Iris"
+license = "AGPL-3.0-only"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic==1.15.2",
+    "asyncpg==0.30.0",
+    "babel==2.18.0",
+    "fastapi==0.141.0",
+    "iris-events>=0.1.0",
+    "iris-observability>=0.1.0",
+    "iris-security>=0.1.0",
+    "redis==5.2.1",
+    "sqlalchemy==2.0.40",
+    "starlette==1.7.0",
+    "uvicorn[standard]==0.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "aiosqlite==0.21.0",
+    "httpx==0.28.1",
+    "pytest==9.1.1",
+    "ruff==0.11.5",
+]
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/notifications"]
+
+[tool.uv.sources]
+iris-events = { path = "../../packages/events-python", editable = true }
+iris-observability = { path = "../../packages/observability-python", editable = true }
+iris-security = { path = "../../packages/security-python", editable = true }

@@ -1,0 +1,16 @@
+# Used by every gitleaks run on this repository (CI history scan, export guard, public clone).
+title = "Iris gitleaks configuration"
+
+[extend]
+useDefault = true
+
+# The published development accounts of feature 014 (RA-014-02): passwords and TOTP secrets
+# that only work in the development and test Keycloak realms. Only these files may hold them
+# (gitleaks reports absolute paths in `dir` scans, hence the optional prefix).
+[[allowlists]]
+description = "Published development account credentials (RA-014-02)"
+paths = [
+  '''(^|/)apps/client/tests/e2e/support/dev-accounts\.ts$''',
+  '''(^|/)docs/development/getting-started\.md$''',
+  '''(^|/)services/identity/src/identity/dev_accounts\.py$''',
+]

@@ -1,0 +1,44 @@
+# One CloudNativePG cluster per environment holding every service database, each owned by
+# its own role (services never share credentials). Requires the CloudNativePG operator and
+# the Barman Cloud plugin to be installed in the cluster.
+postgres:
+  instances: 2             # primary + synchronous-capable replica; 1 in development
+  imageName: ghcr.io/cloudnative-pg/postgresql:17.5
+  storage:
+    size: 20Gi
+    storageClass: ""       # cluster default when empty
+  resources:
+    requests: {cpu: 250m, memory: 512Mi}
+    limits: {cpu: "2", memory: 2Gi}
+  # Close a WAL segment at least this often so archived data is never older than this.
+  # Must stay well under the 1-hour RPO.
+  archiveTimeout: 5min
+  # Roles and databases; each role's password comes from an existing basic-auth Secret
+  # (keys `username` and `password`), created by the external secret manager.
+  databases:
+    - {name: iris_identity, owner: iris_identity, passwordSecret: pg-iris-identity}
+    - {name: iris_studio, owner: iris_studio, passwordSecret: pg-iris-studio}
+    - {name: iris_commerce, owner: iris_commerce, passwordSecret: pg-iris-commerce}
+    - {name: iris_notifications, owner: iris_notifications, passwordSecret: pg-iris-notifications}
+    - {name: keycloak, owner: keycloak, passwordSecret: pg-keycloak}
+  # Further databases owned by a role declared in `databases` (no role or Secret of their
+  # own). Development uses them for the service integration-test databases.
+  extraDatabases: []
+
+backup:
+  enabled: true
+  # S3-compatible object store for WAL archives and base backups (bucket per environment).
+  destinationPath: ""      # e.g. s3://iris-backups-production/postgres
+  endpointURL: ""          # empty for AWS; set for Garage, Scaleway, OVH, …
+  credentialsSecret: postgres-backup-s3   # keys ACCESS_KEY_ID, ACCESS_SECRET_KEY[, ACCESS_REGION]
+  # Set true when the store needs an explicit region (read from ACCESS_REGION).
+  region: false
+  retentionPolicy: 30d
+  # Daily base backup (six-field cron, seconds first).
+  schedule: "0 0 2 * * *"
+
+monitoring:
+  # Render a PrometheusRule (requires the Prometheus operator).
+  prometheusRule: false
+  # Public URL probed by the blackbox exporter job named below for the 99.5% target.
+  probeJob: iris-availability

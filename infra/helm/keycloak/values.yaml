@@ -1,0 +1,53 @@
+# Keycloak for Iris (docs/operations/identity-provider.md). Keys live under `keycloak:` so the
+# shared infra/environments overlays (replicaCount, resources) never resize Keycloak.
+keycloak:
+  image:
+    repository: quay.io/keycloak/keycloak
+    tag: ""            # defaults to the chart appVersion
+    pullPolicy: IfNotPresent
+  replicaCount: 2      # production; development uses 1
+  # Public URL users reach, e.g. https://auth.iris.example; also the OIDC issuer base.
+  hostname: ""
+  # Existing Secret with the dedicated Keycloak database connection (never values here).
+  database:
+    existingSecret: keycloak-database
+    urlKey: url            # jdbc:postgresql://host:5432/keycloak
+    usernameKey: username
+    passwordKey: password
+  # Existing Secret with the one-time bootstrap administrator (rotate after first login).
+  bootstrapAdmin:
+    existingSecret: keycloak-bootstrap-admin
+    usernameKey: username
+    passwordKey: password
+  resources:
+    requests:
+      cpu: 500m
+      memory: 1Gi
+    limits:
+      cpu: "2"
+      memory: 2Gi
+  extraEnv: []
+
+# Realm imported on first start (existing realms are never overwritten).
+realm:
+  name: iris
+  displayName: Iris
+  # Public web origin of the Iris app, e.g. https://iris.example
+  webOrigin: ""
+  nativeRedirectUri: "iris://auth/callback"
+  apiAudience: iris-api
+  verifyEmail: true
+  # development | test | staging | production. Gates staffSecondFactor=optional.
+  environment: production
+  # required: staff always enter an authenticator or recovery code. optional adds a "skip"
+  # choice to the staff second factor; refused unless environment is development or test.
+  staffSecondFactor: required
+  # Brevo SMTP relay for verification and password-reset emails (FR-009 owner support
+  # recovery stays a manual, verified process). Credentials come from a Secret.
+  smtp:
+    host: smtp-relay.brevo.com
+    port: "587"
+    from: ""
+    existingSecret: keycloak-smtp
+    userKey: username
+    passwordKey: password

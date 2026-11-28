@@ -1,0 +1,15 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["services/*/src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["services"]
+python_files = ["test_*.py"]
+addopts = "-ra"
+markers = [
+    "list_performance: 10,000-row admin list timing (PostgreSQL only; needs the service's *_TEST_POSTGRES_URL)",
+]

@@ -1,0 +1,6 @@
+apiVersion: v2
+name: postgres
+description: CloudNativePG cluster for the Iris service databases and Keycloak, with point-in-time recovery (SC-028)
+type: application
+version: 0.2.2
+appVersion: "17"

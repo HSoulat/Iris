@@ -1,0 +1,78 @@
+replicaCount: 2
+
+image:
+  repository: iris/studio
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+
+service:
+  port: 8000
+
+database:
+  existingSecret: studio-secrets
+  secretKey: database-url
+
+identityApiBaseUrl: http://iris-identity:8000
+
+logLevel: INFO
+otelEndpoint: ""
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+# Image upload limit (feature 007, FR-027c), rendered as STUDIO_MEDIA_MAX_BYTES on the API
+# pods only (the worker does not upload). Default 5 MiB. The ingress must allow this size
+# plus about 64 KiB of form overhead (docs/operations/configuration.md).
+media:
+  maxUploadBytes: 5242880
+
+# Minimum seconds between two geocoder calls of one API pod (feature 011, research R12),
+# rendered as GEOCODER_MIN_INTERVAL_SECONDS on the API pods. Set it to the replica count in
+# infra/environments/*.yaml so the cluster stays within Nominatim's 1 request per second.
+geocoder:
+  minIntervalSeconds: 1
+
+# Non-secret runtime configuration rendered as environment variables (see
+# docs/operations/configuration.md). Never place credentials here.
+config:
+  # Address search for the map block (feature 011). Both empty: the feature is disabled and
+  # GET /api/v1/admin/geocode answers 503 geocode.unavailable. Example:
+  # https://nominatim.openstreetmap.org and a contact email for the User-Agent.
+  GEOCODER_BASE_URL: ""
+  GEOCODER_CONTACT: ""
+#  IRIS_STUDIO_ID: "<studio uuid>"
+#  IDENTITY_INTERNAL_URL: "https://iris-identity-internal"
+
+# Secret-backed environment variables; values come from an external secret manager.
+secretEnv: []
+#  - name: WORKLOAD_CLIENT_SECRET
+#    secret: studio-workload
+#    key: client-secret
+
+# Background worker: reservation expiry/settlement retries/outbox delivery.
+worker:
+  enabled: true
+  replicaCount: 1
+  resources:
+    requests:
+      cpu: 50m
+      memory: 96Mi
+    limits:
+      cpu: 250m
+      memory: 256Mi
+
+# Serve HTTPS inside the pod when set (Secret with tls.crt/tls.key, e.g. from cert-manager).
+tls:
+  secretName: ""
+
+# Trust an additional CA (ConfigMap key ca.crt) for internal calls and OIDC key fetching.
+caBundle:
+  configMap: ""

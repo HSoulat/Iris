@@ -1,0 +1,53 @@
+{
+  "capturedAt": "2026-10-24T18:02:46.466Z",
+  "webImage": "localhost:30500/iris/web:007-us6-1",
+  "url": "https://localhost:30856/ (via node IP 10.41.0.100 from node-workbench)",
+  "lighthouseVersion": "12.2.1",
+  "settingsSource": "apps/client/tests/lighthouse/lighthouserc.json",
+  "runs": [
+    {
+      "run": 1,
+      "performanceScore": 0.39,
+      "lcpMs": 24412.5,
+      "cls": 0.21951549029241604,
+      "fcpMs": 1230,
+      "tbtMs": 902.5,
+      "speedIndexMs": 5698.631276855945,
+      "finalDisplayedUrl": "https://10.41.0.100:30856/",
+      "lighthouseVersion": "12.2.1",
+      "fetchTime": "2026-10-24T18:01:56.491Z"
+    },
+    {
+      "run": 2,
+      "performanceScore": 0.44,
+      "lcpMs": 24308.292,
+      "cls": 0.21951549029241604,
+      "fcpMs": 1200.292,
+      "tbtMs": 869,
+      "speedIndexMs": 1200.292,
+      "finalDisplayedUrl": "https://10.41.0.100:30856/",
+      "lighthouseVersion": "12.2.1",
+      "fetchTime": "2026-10-24T18:02:09.607Z"
+    },
+    {
+      "run": 3,
+      "performanceScore": 0.44,
+      "lcpMs": 24295,
+      "cls": 0.21951549029241604,
+      "fcpMs": 1230,
+      "tbtMs": 849,
+      "speedIndexMs": 1230,
+      "finalDisplayedUrl": "https://10.41.0.100:30856/",
+      "lighthouseVersion": "12.2.1",
+      "fetchTime": "2026-10-24T18:02:22.523Z"
+    }
+  ],
+  "median": {
+    "performanceScore": 0.44,
+    "lcpMs": 24308.292,
+    "cls": 0.21951549029241604,
+    "fcpMs": 1230,
+    "tbtMs": 869,
+    "speedIndexMs": 1230
+  }
+}

@@ -1,0 +1,9 @@
+# Keycloak overrides for production. Replace the placeholder domain before the first deploy.
+keycloak:
+  replicaCount: 2
+  hostname: https://auth.iris.invalid
+realm:
+  name: iris
+  displayName: Iris
+  environment: production
+  webOrigin: https://iris.invalid

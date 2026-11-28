@@ -1,0 +1,242 @@
+/*
+ * Iris design tokens: the default visual identity in light and dark (FR-001, FR-040; ui-contract
+ * § Design tokens). Components use the token utilities (`bg-surface`, `text-ink`,
+ * `border-input-border`, …) and never raw colours.
+ * `tests/unit/tokens-contrast.test.ts` recomputes every contrast ratio from this file, and the
+ * studio service's Iris preset is a literal copy of these values (feature 005).
+ *
+ * A published studio appearance (feature 005) overrides the 13 `--color-*` variables on screen
+ * only, through the render-blocking `/api/v1/appearance.css` (web) or
+ * `Uniwind.updateCSSVariables` (native). Print and forced colours below are unchanged.
+ */
+@import 'tailwindcss';
+@import 'uniwind';
+
+@layer theme {
+  :root {
+    @variant light {
+      --color-surface: #f7f5f0;
+      --color-card: #ffffff;
+      --color-ink: #243329;
+      --color-muted: #526356;
+      --color-primary: #243329;
+      --color-on-primary: #ffffff;
+      --color-accent: #9c5b42;
+      --color-success: #2f6b3f;
+      --color-warning: #8a5a00;
+      --color-danger: #a63a32;
+      --color-divider: #ded8cb;
+      --color-input-border: #8f8576;
+      --color-ring: #243329;
+      /* Feature 007 colour roles; literal Iris roles (feature 010, R11). */
+      --color-secondary: #d4a373;
+      --color-on-secondary: #243329;
+      --color-primary-soft: #ffffff;
+      --color-accent-soft: #ffffff;
+      --color-secondary-soft: #efece4;
+      --color-header-bg: #f7f5f0;
+      --color-header-ink: #243329;
+      --color-footer-bg: #243329;
+      --color-footer-ink: #f7f5f0;
+      --color-page-header-bg: #efece4;
+      --color-section-bg: #efece4;
+      --color-card-highlight: #ffffff;
+      --color-menu-icon: #243329;
+      --color-badge-info-bg: #ffffff;
+      --color-badge-info-ink: #243329;
+      --color-badge-success-bg: #ffffff;
+      --color-badge-success-ink: #2f6b3f;
+      --color-badge-warning-bg: #ffffff;
+      --color-badge-warning-ink: #8a5a00;
+      --color-badge-danger-bg: #ffffff;
+      --color-badge-danger-ink: #a63a32;
+    }
+
+    @variant dark {
+      --color-surface: #161d18;
+      --color-card: #1f2822;
+      --color-ink: #ede9e1;
+      --color-muted: #b3bdb5;
+      --color-primary: #a9c7b2;
+      --color-on-primary: #161d18;
+      --color-accent: #e0a487;
+      --color-success: #7fc48f;
+      --color-warning: #e0b45c;
+      --color-danger: #f08a80;
+      --color-divider: #2f3a33;
+      --color-input-border: #7a867d;
+      --color-ring: #a9c7b2;
+      /* Feature 007 colour roles; literal Iris roles (feature 010, R11). */
+      --color-secondary: #d4a373;
+      --color-on-secondary: #161d18;
+      --color-primary-soft: #1f2822;
+      --color-accent-soft: #1f2822;
+      --color-secondary-soft: #26302a;
+      --color-header-bg: #161d18;
+      --color-header-ink: #ede9e1;
+      --color-footer-bg: #0f1511;
+      --color-footer-ink: #ede9e1;
+      --color-page-header-bg: #26302a;
+      --color-section-bg: #26302a;
+      --color-card-highlight: #1f2822;
+      --color-menu-icon: #ede9e1;
+      --color-badge-info-bg: #1f2822;
+      --color-badge-info-ink: #a9c7b2;
+      --color-badge-success-bg: #1f2822;
+      --color-badge-success-ink: #7fc48f;
+      --color-badge-warning-bg: #1f2822;
+      --color-badge-warning-ink: #e0b45c;
+      --color-badge-danger-bg: #1f2822;
+      --color-badge-danger-ink: #f08a80;
+    }
+  }
+}
+
+/* Stream G (T058): bundled fonts. font-display: block keeps invisible text until the file is
+   there; public/index.html preloads the hashed files and the root gate waits for them, with a
+   3 s fallback to html.iris-system-font (FR-075). */
+@font-face {
+  font-family: 'CormorantGaramond-SemiBold';
+  src: url('./assets/fonts/CormorantGaramond-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: block;
+}
+@font-face {
+  font-family: 'SourceSans3-Regular';
+  src: url('./assets/fonts/SourceSans3-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: 'SourceSans3-SemiBold';
+  src: url('./assets/fonts/SourceSans3-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: block;
+}
+html.iris-system-font {
+  --font-display: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans-semibold: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+
+@theme {
+  /* Humanist display serif for headings, humanist sans for text (bundled, T009). */
+  --font-display: 'CormorantGaramond-SemiBold', Georgia, serif;
+  --font-sans: 'SourceSans3-Regular', system-ui, sans-serif;
+  --font-sans-semibold: 'SourceSans3-SemiBold', system-ui, sans-serif;
+
+  /* Type scale: base 16 px, ratio 1.25, line height 1.5. */
+  --text-sm: 0.8rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.5;
+  --text-xl: 1.5625rem;
+  --text-xl--line-height: 1.4;
+  --text-2xl: 1.953rem;
+  --text-2xl--line-height: 1.3;
+  --text-3xl: 2.441rem;
+  --text-3xl--line-height: 1.2;
+
+  /* 4 px spacing base, 8-point rhythm. */
+  --spacing: 0.25rem;
+
+  --radius-card: 12px;
+  --radius-badge: 999px;
+
+  --default-transition-duration: 200ms;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+}
+
+/* Reduced motion (FR-005). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Printing always uses the light, ink-friendly presentation (FR-043). */
+@media print {
+  :root,
+  :root.dark,
+  :root.light {
+    --color-surface: #f7f5f0;
+    --color-card: #ffffff;
+    --color-ink: #243329;
+    --color-muted: #526356;
+    --color-primary: #243329;
+    --color-on-primary: #ffffff;
+    --color-accent: #9c5b42;
+    --color-success: #2f6b3f;
+    --color-warning: #8a5a00;
+    --color-danger: #a63a32;
+    --color-divider: #ded8cb;
+    --color-input-border: #8f8576;
+    --color-ring: #243329;
+    /* Feature 007 colour roles; literal Iris roles (feature 010, R11). */
+    --color-secondary: #d4a373;
+    --color-on-secondary: #243329;
+    --color-primary-soft: #ffffff;
+    --color-accent-soft: #ffffff;
+    --color-secondary-soft: #efece4;
+    --color-header-bg: #f7f5f0;
+    --color-header-ink: #243329;
+    --color-footer-bg: #243329;
+    --color-footer-ink: #f7f5f0;
+    --color-page-header-bg: #efece4;
+    --color-section-bg: #efece4;
+    --color-card-highlight: #ffffff;
+    --color-menu-icon: #243329;
+    --color-badge-info-bg: #ffffff;
+    --color-badge-info-ink: #243329;
+    --color-badge-success-bg: #ffffff;
+    --color-badge-success-ink: #2f6b3f;
+    --color-badge-warning-bg: #ffffff;
+    --color-badge-warning-ink: #8a5a00;
+    --color-badge-danger-bg: #ffffff;
+    --color-badge-danger-ink: #a63a32;
+    color-scheme: light;
+  }
+}
+
+/* Operating-system forced colours override both themes (FR-044). */
+@media (forced-colors: active) {
+  * {
+    box-shadow: none !important;
+    background-image: none !important;
+  }
+
+  :focus-visible {
+    outline: 2px solid CanvasText;
+    outline-offset: 2px;
+  }
+}
+
+/*
+ * Radix positions the Select listbox in a fixed wrapper whose z-index it copies from its own
+ * content element, which the app cannot style (the web primitive renders our content inside it).
+ * Left at `auto`, the wrapper sits below a modal Dialog overlay (z-50) and the overlay swallows
+ * the press on an option in the phone filter sheet (T191). Keep in step with
+ * SELECT_CONTENT_Z_INDEX in src/ui/select.tsx.
+ */
+[data-radix-popper-content-wrapper] {
+  z-index: 60 !important;
+}

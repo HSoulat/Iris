@@ -1,0 +1,34 @@
+{{- if .Values.monitoring.prometheusRule }}
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: {{ include "postgres.name" . }}-sc028
+spec:
+  groups:
+    - name: iris-sc028
+      rules:
+        # RPO: archived WAL must never be more than 1 hour behind (alert well before).
+        - alert: IrisWalArchivingStale
+          expr: max(cnpg_pg_stat_archiver_seconds_since_last_archival{cluster="{{ include "postgres.name" . }}"}) > 1800
+          for: 5m
+          labels: {severity: critical}
+          annotations:
+            summary: WAL archiving is more than 30 minutes behind; the 1-hour RPO is at risk.
+        - alert: IrisWalArchivingFailing
+          expr: increase(cnpg_pg_stat_archiver_failed_count{cluster="{{ include "postgres.name" . }}"}[15m]) > 0
+          labels: {severity: warning}
+          annotations:
+            summary: PostgreSQL failed to archive WAL segments in the last 15 minutes.
+        # Availability: blackbox probes of the public /health endpoints (99.5% monthly).
+        - alert: IrisUnavailable
+          expr: avg_over_time(probe_success{job="{{ .Values.monitoring.probeJob }}"}[5m]) < 0.5
+          for: 5m
+          labels: {severity: critical}
+          annotations:
+            summary: Iris public health checks are failing.
+        - alert: IrisAvailabilityBudgetBurn
+          expr: avg_over_time(probe_success{job="{{ .Values.monitoring.probeJob }}"}[6h]) < 0.995
+          labels: {severity: warning}
+          annotations:
+            summary: Availability over the last 6 hours is below the 99.5% monthly target.
+{{- end }}

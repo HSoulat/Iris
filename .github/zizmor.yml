@@ -1,0 +1,7 @@
+# zizmor configuration.
+rules:
+  # GitHub's `uses: $/...` self-repository syntax is not understood by actionlint 1.7.12
+  # (it rejects it as an invalid format), so local actions keep the `./` form. Revisit
+  # when actionlint supports `$/`.
+  self-repository:
+    disable: true

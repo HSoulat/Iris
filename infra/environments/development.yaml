@@ -1,0 +1,12 @@
+# Non-secret overrides for local/development clusters. Secrets come from the secret manager.
+replicaCount: 1
+logLevel: DEBUG
+media:
+  maxUploadBytes: 5242880
+config:
+  IRIS_ENV: development
+  STUDIO_RESERVATION_MINUTES: "10"
+  PAYMENT_PROVIDER: sandbox
+  IRIS_MFA_OPTIONAL: "true"  # feature 014: staff may skip the second factor (development only)
+worker:
+  replicaCount: 1

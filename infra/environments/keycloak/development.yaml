@@ -1,0 +1,17 @@
+# Keycloak overrides for the development/test cluster (helm -f with infra/helm/keycloak).
+keycloak:
+  replicaCount: 1
+  hostname: https://localhost:30856/auth
+  # Served under /auth on the shared test ingress.
+  extraEnv:
+    - {name: KC_HTTP_RELATIVE_PATH, value: /auth}
+  resources:
+    requests: {cpu: 250m, memory: 768Mi}
+    limits: {cpu: "1", memory: 1536Mi}
+realm:
+  name: iris-development
+  displayName: Iris (development)
+  webOrigin: https://localhost:30856
+  verifyEmail: false
+  environment: development
+  staffSecondFactor: optional

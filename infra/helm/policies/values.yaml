@@ -1,0 +1,26 @@
+# Release name prefix used by the service charts (e.g. "iris" -> iris-studio).
+releasePrefix: iris
+
+# Pods allowed to reach the public API ports (normally the ingress controller).
+ingressController:
+  namespaceSelector:
+    matchLabels:
+      kubernetes.io/metadata.name: ingress-nginx
+  podSelector: {}
+
+# Internal callers per service (label app.kubernetes.io/name), derived from the
+# internal REST operations in contracts/openapi.yaml.
+# Feature 002 operations: identity.audit.write and identity.profiles.read (commerce, studio
+# -> identity); personal-data slices and erase (identity -> studio, commerce, notifications);
+# commerce payment facts for the currency lock (studio -> commerce); commerce.refund.read
+# (notifications -> commerce) so the refund email follows the authoritative refund status.
+# Feature 007: studio.language_settings.read (notifications -> studio) so mail follows the
+# studio's English on/off setting. Feature 007 US11: the web pod (nginx server-side include)
+# reads the public boot fragment from studio before the page is served.
+internalCallers:
+  identity: [studio, commerce, notifications]
+  studio: [commerce, identity, notifications, web]
+  commerce: [studio, identity, notifications]
+  notifications: [identity, studio, commerce]
+
+apiPort: 8000

@@ -1,0 +1,9 @@
+# Keycloak overrides for staging. Hostnames are placeholders until the staging domain exists.
+keycloak:
+  replicaCount: 1
+  hostname: https://auth.staging.iris.invalid
+realm:
+  name: iris-staging
+  displayName: Iris (staging)
+  environment: staging
+  webOrigin: https://staging.iris.invalid

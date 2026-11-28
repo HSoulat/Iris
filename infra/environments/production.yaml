@@ -1,0 +1,20 @@
+# Non-secret production overrides. PAYMENT_PROVIDER must name an approved adapter recorded
+# in the provider decision log; the sandbox adapter refuses to start here.
+replicaCount: 3
+logLevel: INFO
+media:
+  maxUploadBytes: 5242880
+config:
+  IRIS_ENV: production
+  STUDIO_RESERVATION_MINUTES: "10"
+geocoder:
+  minIntervalSeconds: 3
+worker:
+  replicaCount: 1
+resources:
+  requests:
+    cpu: 200m
+    memory: 256Mi
+  limits:
+    cpu: "1"
+    memory: 768Mi

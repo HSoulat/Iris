@@ -1,0 +1,58 @@
+replicaCount: 2
+
+image:
+  repository: iris/notifications
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+
+service:
+  port: 8000
+
+database:
+  existingSecret: notifications-secrets
+  secretKey: database-url
+
+workloadAuth:
+  issuer: ""
+  jwksUrl: ""
+  audience: ""
+  algorithms: RS256
+
+logLevel: INFO
+otelEndpoint: ""
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+# Non-secret runtime configuration rendered as environment variables (see
+# docs/operations/configuration.md). Never place credentials here.
+config: {}
+#  IRIS_STUDIO_ID: "<studio uuid>"
+#  IDENTITY_INTERNAL_URL: "https://iris-identity-internal"
+#  STUDIO_INTERNAL_URL: "https://iris-studio-internal"
+#  STUDIO_INTERNAL_AUDIENCE: "<studio internal audience>"
+
+# Secret-backed environment variables; values come from an external secret manager.
+secretEnv: []
+#  - name: REDIS_URL  # redis://<user>:<password>@host:6379/0; never in `config` (feature 003)
+#    secret: notifications-redis
+#    key: url
+#  - name: WORKLOAD_CLIENT_SECRET
+#    secret: notifications-workload
+#    key: client-secret
+
+# Serve HTTPS inside the pod when set (Secret with tls.crt/tls.key, e.g. from cert-manager).
+tls:
+  secretName: ""
+
+# Trust an additional CA (ConfigMap key ca.crt) for internal calls and OIDC key fetching.
+caBundle:
+  configMap: ""

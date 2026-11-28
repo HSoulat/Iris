@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>%WEB_TITLE%</title>
+    <!-- Server-side include (nginx ssi) of the Studio boot fragment: the published colour tokens
+         as an inline <style> and the boot data as <script type="application/json" id="iris-boot">
+         (never executed, so the CSP stays script-src 'self'). It replaces the render-blocking
+         blocking stylesheet link; an unreachable Studio gives the empty stub (research R9).
+         The stub block is defined first. Served without nginx (dev server) these are comments.
+         It must come before theme-boot.js, which reads #iris-boot synchronously. -->
+    <!--# block name="iris_boot_stub" -->
+    <!--# endblock -->
+    <!--# include virtual="/__iris_boot" stub="iris_boot_stub" -->
+    <!-- Applies the stored theme and language before first paint (FR-039). Must stay the first
+         script. -->
+    <script src="/theme-boot.js"></script>
+    <!-- The published browser-tab icon, or a redirect to the bundled Iris icon (FR-023). -->
+    <link rel="icon" href="/api/v1/appearance/icon" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!-- Neutral start screen (FR-080): no studio name, no preset colours, light or dark from the
+         theme class set by theme-boot.js. A fixed overlay outside #root, because the boot gate
+         renders nothing while it waits; the gate removes it once it opens (start-screen.ts). The
+         spinner only appears after 1 s (animation delay), hidden from assistive technology until
+         then. Its name is boot.loading (g.fr.json). -->
+    <style id="iris-start-style">
+      #iris-start {
+        position: fixed;
+        inset: 0;
+        z-index: 2147483647;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fafafa;
+      }
+      html.dark #iris-start {
+        background: #121212;
+      }
+      @media (prefers-color-scheme: dark) {
+        html:not(.light) #iris-start {
+          background: #121212;
+        }
+      }
+      #iris-start-spinner {
+        width: 28px;
+        height: 28px;
+        border: 3px solid rgba(128, 128, 128, 0.35);
+        border-top-color: rgba(128, 128, 128, 0.9);
+        border-radius: 50%;
+        visibility: hidden;
+        animation:
+          iris-start-show 0s linear 1s forwards,
+          iris-start-spin 0.9s linear infinite;
+        animation-delay: 1s, 0s;
+      }
+      @keyframes iris-start-show {
+        to {
+          visibility: visible;
+        }
+      }
+      @keyframes iris-start-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>
+      Activez JavaScript pour utiliser Iris. / You need to enable JavaScript to use Iris.
+    </noscript>
+    <div id="iris-start">
+      <div id="iris-start-spinner" role="status" aria-label="Chargement"></div>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>

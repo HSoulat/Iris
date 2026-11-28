@@ -1,0 +1,2335 @@
+{
+  "common": {
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "frenchOnly": "Disponible en français uniquement",
+    "opensExternally": "s'ouvre en dehors de l'application"
+  },
+  "states": {
+    "loading": "Chargement…",
+    "error": "Une erreur est survenue. Vérifiez votre connexion puis réessayez.",
+    "updated": "Ces informations viennent d’être mises à jour."
+  },
+  "appearance": {
+    "label": "Apparence",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Automatique"
+  },
+  "language": {
+    "label": "Langue",
+    "fr": "Français",
+    "en": "English"
+  },
+  "availability": {
+    "available": "{{count}} places restantes",
+    "almost_full": "Presque complet",
+    "full": "Complet, liste d’attente",
+    "cancelled": "Annulé"
+  },
+  "nav": {
+    "home": "Accueil",
+    "schedule": "Planning",
+    "teachers": "Professeurs",
+    "news": "Actualités",
+    "pricing": "Tarifs",
+    "mySpace": "Mon espace",
+    "signIn": "Se connecter",
+    "main": "Navigation principale",
+    "skipToContent": "Aller au contenu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "more": "Plus"
+  },
+  "header": {
+    "buyPass": "Acheter une carte",
+    "personalMenu": "Mon espace, {{name}}"
+  },
+  "footer": {
+    "information": "Informations",
+    "terms": "Conditions d’utilisation",
+    "privacy": "Confidentialité",
+    "cancellation": "Politique d’annulation",
+    "sourceCode": "Code source",
+    "about": "À propos d'Iris",
+    "sections": {
+      "explore": "Explorer",
+      "hours": "Horaires et accès",
+      "information": "Informations"
+    },
+    "directions": "Itinéraire",
+    "bottom": "© {{year}} {{studio}}"
+  },
+  "home": {
+    "nextClasses": "Prochains cours",
+    "dayToday": "Aujourd’hui",
+    "dayTomorrow": "Demain",
+    "nextClass": "Votre prochain cours",
+    "nextClassesBooked": "Vos prochains cours",
+    "fullSchedule": "Tout le planning",
+    "teachers": "Nos professeurs",
+    "allTeachers": "Tous les professeurs",
+    "news": "Actualités",
+    "allNews": "Toutes les actualités",
+    "readMore": "Lire la suite",
+    "findClass": "Trouver un cours",
+    "seePrices": "Voir les tarifs",
+    "noClassesTitle": "Aucun cours n’est programmé pour le moment",
+    "noClassesBody": "Revenez bientôt : le prochain planning sera publié ici.",
+    "noClassesBodyContact": "Revenez bientôt : le prochain planning sera publié ici. Vous pouvez aussi nous contacter.",
+    "contactUs": "Nous contacter",
+    "seeNews": "Voir les actualités",
+    "pricing": {
+      "title": "Tarifs",
+      "more": "Voir tous les tarifs"
+    }
+  },
+  "teachers": {
+    "title": "Professeurs",
+    "description": "Les professeurs du studio et leurs cours.",
+    "empty": "Les profils des professeurs seront bientôt publiés.",
+    "seeClasses": "Voir les cours de {{name}}",
+    "showcase": {
+      "group": "Enseignants",
+      "classesThisWeek_one": "{{count}} cours cette semaine",
+      "classesThisWeek_other": "{{count}} cours cette semaine",
+      "viewSessions": "Voir les séances",
+      "showing": "Affichage de {{name}}"
+    }
+  },
+  "news": {
+    "title": "Actualités",
+    "description": "Les actualités et annonces du studio.",
+    "empty": "Aucune actualité pour le moment."
+  },
+  "pages": {
+    "notFound": "Cette page n’existe pas ou n’est plus publiée.",
+    "description": "Informations du studio."
+  },
+  "class": {
+    "row": {
+      "teacher": "Professeur"
+    },
+    "level": "Niveau : {{level}}",
+    "unavailableTitle": "Ce cours n’est plus disponible",
+    "unavailableBody": "Il a peut-être été annulé ou retiré du planning.",
+    "seeSchedule": "Voir le planning",
+    "free": "Gratuit",
+    "passEligible": "réglable avec une carte de cours",
+    "placesLeft_one": "{{count}} place restante sur {{capacity}}",
+    "placesLeft_other": "{{count}} places restantes sur {{capacity}}",
+    "policyTitle": "Annulation",
+    "policyBody": "Annulation gratuite jusqu’à 24 heures avant le cours : remboursement sur le moyen de paiement d’origine, ou séance recréditée sur votre carte. Moins de 24 heures avant, aucun remboursement.",
+    "withTeacher": "Avec",
+    "pendingNote": "Votre réservation attend la confirmation du paiement.",
+    "waitingNote": "Vous êtes sur la liste d’attente ; nous vous préviendrons si une place se libère.",
+    "offeredNote": "Une place vous est proposée : réservez-la avant qu’elle n’expire.",
+    "waitlistNote": "Le cours est complet : rejoignez la liste d’attente, nous vous préviendrons si une place se libère.",
+    "action": {
+      "book": "Réserver",
+      "join_waitlist": "Rejoindre la liste d’attente",
+      "sign_in": "Se connecter pour réserver",
+      "booked": "Réservé",
+      "not_available": "Indisponible",
+      "teaching": "Vous animez ce cours"
+    },
+    "description": "Détails du cours, horaire et réservation."
+  },
+  "schedule": {
+    "title": "Planning",
+    "description": "Les cours de la semaine, par jour, avec les places restantes.",
+    "timeZone": "Horaires affichés à l’heure du studio ({{zone}})",
+    "previousWeek": "Semaine précédente",
+    "nextWeek": "Semaine suivante",
+    "weekOf": "Semaine du {{date}}",
+    "thisWeek": "Cette semaine",
+    "filters": "Filtres",
+    "filtersButton": "Filtres",
+    "filtersButtonShown": "Filtres · {{count}}",
+    "filtersClose": "Terminé",
+    "filtersButtonCount": "Filtres ({{count}})",
+    "time": "Moment",
+    "times": {
+      "morning": "Matin",
+      "afternoon": "Après-midi",
+      "evening": "Soir"
+    },
+    "all": "Tous",
+    "allLevels": "Tous les niveaux",
+    "allTeachers": "Tous les professeurs",
+    "level": "Niveau",
+    "teacher": "Professeur",
+    "clear": "Effacer les filtres",
+    "noMatch": "Aucun cours ne correspond à ces filtres cette semaine.",
+    "emptyWeek": "Aucun cours cette semaine.",
+    "listHeading": "Cours du jour",
+    "emptyDay": "Aucun cours ce jour-là.",
+    "nextDay": "Prochain jour avec des cours",
+    "today": "Aujourd’hui",
+    "strip": {
+      "label": "Jours de la semaine",
+      "today": "aujourd'hui",
+      "selected": "sélectionné",
+      "count_one": "{{count}} cours",
+      "count_other": "{{count}} cours",
+      "status_one": "{{count}} cours le {{date}}",
+      "status_other": "{{count}} cours le {{date}}"
+    },
+    "row": {
+      "book": "Réserver {{title}}, {{day}} à {{time}}",
+      "waitlist": "Rejoindre la liste d'attente pour {{title}}, {{day}} à {{time}}",
+      "spotsLeft": "{{count}} places restantes",
+      "fewSpots_one": "Plus qu'une place",
+      "fewSpots_other": "Plus que {{count}} places",
+      "full": "Complet"
+    },
+    "past": {
+      "show": "Cours précédents ({{count}})",
+      "hide": "Masquer les cours précédents",
+      "none": "Plus de cours à venir ce jour-là."
+    }
+  },
+  "auth": {
+    "signInTitle": "Se connecter",
+    "registerTitle": "Créer un compte",
+    "notConfigured": "La connexion depuis le navigateur n’est pas encore disponible sur ce site.",
+    "back": "Retour",
+    "continueWithProvider": "Vous allez continuer sur la page de connexion sécurisée du studio, puis revenir ici.",
+    "failed": "La connexion n’a pas abouti. Réessayez.",
+    "acceptAgreement": "J'accepte les conditions d'utilisation et la politique de confidentialité",
+    "signInIntro": "Vous allez continuer sur la page de connexion sécurisée du studio, puis revenir ici.",
+    "signInAction": "Se connecter",
+    "createAccountLink": "Créer un compte",
+    "errors": {
+      "sign_in_cancelled": "La connexion a été annulée. Vous pouvez réessayer.",
+      "sign_in_expired": "La connexion a pris trop de temps ou a été interrompue. Veuillez réessayer.",
+      "sign_in_unavailable": "La connexion n'est pas disponible pour le moment. Veuillez réessayer dans un instant.",
+      "account_disabled": "Ce compte est désactivé. Veuillez contacter le studio.",
+      "sign_in_failed": "La connexion n'a pas abouti. Veuillez réessayer."
+    }
+  },
+  "reverify": {
+    "title": "Confirmez que c'est vous",
+    "body": "Pour votre sécurité, reconnectez-vous pour continuer.",
+    "unsaved": "Ce que vous avez saisi sans l'enregistrer sera perdu.",
+    "continue": "Continuer",
+    "cancel": "Annuler"
+  },
+  "book": {
+    "title": "Réserver",
+    "waitlistTitle": "Rejoindre la liste d’attente",
+    "payWith": "Moyen de paiement",
+    "online": "Paiement en ligne",
+    "pass_one": "Ma carte ({{count}} séance restante)",
+    "pass_other": "Ma carte ({{count}} séances restantes)",
+    "passPicker": "Choisissez la carte à utiliser",
+    "passOption_one": "{{count}} séance restante, expire le {{date}}",
+    "passOption_other": "{{count}} séances restantes, expire le {{date}}",
+    "voucher": "Bon de réduction",
+    "voucherCode": "Code du bon",
+    "checkVoucher": "Vérifier",
+    "voucherTotal": "Bon accepté : total {{total}}",
+    "voucherRejected": "Ce bon ne peut pas être utilisé pour ce cours.",
+    "voucherUnavailable": "Le bon n’a pas pu être vérifié. Réessayez.",
+    "confirm": "Confirmer la réservation",
+    "ownClass": "Vous animez ce cours : vous ne pouvez pas le réserver.",
+    "failed": "La réservation n’a pas abouti. Réessayez dans un instant."
+  },
+  "payment": {
+    "pendingBadge": "Paiement en cours de confirmation",
+    "waitingBody": "Nous attendons la confirmation de votre paiement. Cela prend en général quelques secondes.",
+    "slowBody": "Votre paiement est toujours en cours de confirmation. Nous vous préviendrons dès qu’il sera confirmé ; votre place reste réservée jusqu’à l’expiration de la réservation.",
+    "myBookings": "Mes réservations",
+    "confirmedBadge": "Confirmé",
+    "confirmedTitle": "Votre réservation est confirmée",
+    "seeBooking": "Voir ma réservation",
+    "failedBadge": "Paiement non abouti",
+    "failedBody": "Le paiement n’a pas abouti et la place a été libérée. Vous pouvez réserver à nouveau.",
+    "bookAgain": "Réserver à nouveau"
+  },
+  "waitlist": {
+    "title": "Ma liste d’attente",
+    "empty": "Vous n’êtes sur aucune liste d’attente.",
+    "offered": "Une place vous est proposée",
+    "offerUntil": "À réserver avant {{time}}",
+    "waiting": "En attente, position {{position}}",
+    "seeClass": "Voir le cours",
+    "withdraw": "Me retirer"
+  },
+  "legal": {
+    "cancellationTitle": "Politique d’annulation",
+    "cancellationDescription": "Quand et comment annuler une réservation.",
+    "termsDescription": "Les conditions d’utilisation du studio.",
+    "privacyDescription": "Comment le studio traite vos données personnelles.",
+    "termsTitle": "Conditions d’utilisation",
+    "privacyTitle": "Politique de confidentialité",
+    "notPublished": "Le studio n’a pas encore publié ce document.",
+    "version": "Version {{version}}",
+    "maps": {
+      "title": "Cartes",
+      "body": "Quand une carte s’affiche, votre navigateur contacte OpenStreetMap, qui reçoit votre adresse IP et des informations sur votre navigateur. Aucune carte n’est chargée sans votre accord.",
+      "policy": "Politique de confidentialité de la fondation OpenStreetMap",
+      "stateOn": "Les cartes se chargent automatiquement sur cet appareil.",
+      "stateOff": "Les cartes demandent votre accord avant de se charger.",
+      "stop": "Arrêter le chargement automatique des cartes"
+    }
+  },
+  "countdown": {
+    "label": "Temps restant :",
+    "announce_one": "Il reste moins d’une minute",
+    "announce_other": "Il reste {{count}} minutes",
+    "expired": "Votre réservation a expiré et la place a été libérée.",
+    "bookAgain": "Réserver à nouveau"
+  },
+  "bookings": {
+    "title": "Mes réservations",
+    "upcoming": "À venir",
+    "past": "Passées",
+    "emptyUpcoming": "Aucune réservation à venir.",
+    "emptyPast": "Aucune réservation passée.",
+    "findClass": "Trouver un cours",
+    "offerNotice": "Une place s’est libérée pour vous",
+    "offerAction": "Voir l’offre",
+    "classCancelled": "Cours annulé",
+    "status": {
+      "pending_payment": "En attente de paiement",
+      "confirmed": "Confirmée",
+      "cancelled": "Annulée",
+      "expired": "Expirée",
+      "attended": "Présent·e",
+      "absent": "Absent·e"
+    },
+    "pay": "Payer maintenant",
+    "usePass_one": "Utiliser ma carte ({{count}} séance)",
+    "usePass_other": "Utiliser ma carte ({{count}} séances)",
+    "passPending": "Votre carte est en cours d’application ; nous confirmons dans un instant.",
+    "addToCalendar": "Ajouter à mon agenda",
+    "addToCalendarFor": "Ajouter au calendrier : {{title}}, {{date}}",
+    "cancelFor": "Annuler la réservation : {{title}}, {{date}}",
+    "cancel": "Annuler la réservation",
+    "cancelTitle": "Annuler cette réservation ?",
+    "keep": "Garder ma réservation",
+    "confirmCancel": "Confirmer l’annulation",
+    "cancelFailed": "L’annulation n’a pas abouti. Réessayez.",
+    "actionFailed": "L’opération n’a pas abouti. Réessayez.",
+    "outcomeTitle": "Ce qui se passera"
+  },
+  "outcome": {
+    "refund": "Plus de 24 heures avant le cours : vous serez remboursé·e sur votre moyen de paiement d’origine.",
+    "pass": "Plus de 24 heures avant le cours : la séance sera recréditée sur votre carte.",
+    "late": "Moins de 24 heures avant le cours : aucun remboursement ne s’applique.",
+    "free": "Cours gratuit : rien à rembourser.",
+    "release": "Votre réservation en attente sera libérée ; vous ne serez pas débité·e.",
+    "refund_requested": "Un remboursement sur votre moyen de paiement d’origine a été demandé.",
+    "pass_session_restore_requested": "La séance sera recréditée sur votre carte.",
+    "no_refund_within_24_hours": "Annulée moins de 24 heures avant le cours : aucun remboursement.",
+    "no_charge": "Aucun montant n’a été débité.",
+    "reservation_released": "Votre réservation a été libérée."
+  },
+  "menu": {
+    "label": "Mon espace",
+    "bookings": "Mes réservations",
+    "waitlist": "Ma liste d’attente",
+    "passes": "Acheter une carte",
+    "notifications": "Préférences de notification",
+    "profile": "Mon profil",
+    "account": "Mon compte",
+    "signOut": "Se déconnecter",
+    "admin": "Administration"
+  },
+  "account": {
+    "title": "Mon compte",
+    "preferences": "Préférences",
+    "languageNote": "La langue choisie est aussi utilisée pour vos e-mails et notifications.",
+    "about": "À propos d'Iris",
+    "staff": {
+      "notifications": {
+        "title": "Préférences de notification",
+        "intro": "Choisissez comment le studio vous tient informé. Chaque modification est enregistrée immédiatement."
+      }
+    }
+  },
+  "admin": {
+    "menu": {
+      "label": "Menu d’administration",
+      "overview": "Vue d’ensemble",
+      "schedule": "Planning",
+      "rosters": "Cours et présences",
+      "bookings": "Réservations et listes d’attente",
+      "content": "Contenus",
+      "appearance": "Apparence",
+      "offers": "Cartes et bons",
+      "finance": "Finances et rapports",
+      "team": "Équipe",
+      "teacherProfile": "Profil public de professeur",
+      "security": "Journal de sécurité",
+      "settings": "Réglages du studio",
+      "account": "Mon compte",
+      "publicSite": "← Voir le site public",
+      "about": "À propos",
+      "collapse": "Réduire le menu",
+      "expand": "Déplier le menu",
+      "group": {
+        "teaching": "Enseignement",
+        "site": "Site public",
+        "business": "Activité",
+        "administration": "Administration"
+      }
+    },
+    "reserved": {
+      "title": "Section réservée au propriétaire du studio",
+      "body": "Cette partie de l’administration est accessible uniquement au propriétaire du studio.",
+      "back": "Retour à la vue d’ensemble"
+    },
+    "overview": {
+      "title": "Vue d’ensemble",
+      "quick": {
+        "title": "Actions rapides",
+        "schedule": "Programmer un cours",
+        "news": "Publier une actualité",
+        "invite": "Inviter un professeur"
+      },
+      "today": {
+        "title": "Cours du jour",
+        "empty": "Aucun cours aujourd’hui.",
+        "loadError": "Les cours du jour n’ont pas pu être chargés."
+      },
+      "attention": {
+        "title": "À traiter",
+        "empty": "Rien à traiter pour le moment.",
+        "partial": "Certaines alertes n’ont pas pu être chargées. La liste ci-dessous est incomplète.",
+        "loadError": "Les alertes n’ont pas pu être chargées.",
+        "kind": {
+          "change_confirmation_pending_one": "{{count}} modification de cours à confirmer",
+          "change_confirmation_pending_other": "{{count}} modifications de cours à confirmer",
+          "class_cancellation_processing_one": "{{count}} annulation de cours en cours",
+          "class_cancellation_processing_other": "{{count}} annulations de cours en cours",
+          "class_cancellation_failed_one": "{{count}} annulation de cours en échec",
+          "class_cancellation_failed_other": "{{count}} annulations de cours en échec",
+          "pass_restoration_failed_one": "{{count}} restitution de séance en échec",
+          "pass_restoration_failed_other": "{{count}} restitutions de séances en échec",
+          "refund_failed_one": "{{count}} remboursement en échec",
+          "refund_failed_other": "{{count}} remboursements en échec",
+          "invitation_pending_one": "{{count}} invitation en attente",
+          "invitation_pending_other": "{{count}} invitations en attente",
+          "offboarding_in_progress_one": "{{count}} départ en cours",
+          "offboarding_in_progress_other": "{{count}} départs en cours",
+          "account_deletion_stalled_one": "{{count}} suppression de compte bloquée",
+          "account_deletion_stalled_other": "{{count}} suppressions de comptes bloquées"
+        }
+      },
+      "figures": {
+        "title": "Chiffres"
+      },
+      "period": {
+        "label": "Période",
+        "week": "Cette semaine",
+        "month": "Ce mois-ci",
+        "custom": "Personnalisée",
+        "from": "Du",
+        "to": "Au",
+        "apply": "Appliquer",
+        "invalid": "Choisissez une date de début et de fin, le début n’étant pas après la fin, sur 366 jours au plus."
+      },
+      "stats": {
+        "title": "Activité du studio",
+        "bookings": "Réservations",
+        "cancellations": "Annulations",
+        "offersMade": "Propositions de liste d’attente",
+        "offersClaimed": "Propositions acceptées",
+        "fillRate": "Taux de remplissage moyen : {{rate}}",
+        "fillRateLabel": "Taux de remplissage moyen",
+        "loadError": "Les chiffres d’activité n’ont pas pu être chargés."
+      },
+      "finance": {
+        "title": "Résumé financier",
+        "gross": "Brut",
+        "refunds": "Remboursements",
+        "net": "Net",
+        "vat": "TVA collectée",
+        "passesSold": "Cartes vendues",
+        "loadError": "Le résumé financier n’a pas pu être chargé."
+      }
+    },
+    "bookings": {
+      "title": "Réservations et listes d'attente",
+      "searchClass": "Rechercher un cours par titre ou professeur",
+      "searchStudent": "Rechercher un élève par nom ou e-mail",
+      "full": "Complet",
+      "noClasses": "Aucun cours ne correspond sur cette période.",
+      "noBookings": "Aucune réservation ne correspond.",
+      "openAction": "Ouvrir",
+      "open": "Ouvrir {{title}}",
+      "loadError": "Les réservations n'ont pas pu être chargées.",
+      "dismiss": "Fermer",
+      "rowStatus": "Réservation : {{booking}} · Paiement : {{payment}}",
+      "cancelFor": "Annuler la réservation de {{name}}",
+      "field": {
+        "reason": "Motif",
+        "amount": "Montant ({{currency}})",
+        "position": "Nouvelle position (1 = premier)"
+      },
+      "cancellation": {
+        "processing": "Annulation du cours en cours",
+        "completed": "Annulation du cours terminée",
+        "failed": "L'annulation du cours a échoué pour certaines réservations",
+        "counts": "{{bookings}} réservations concernées · {{refunds}} remboursements · {{restorations}} séances de carte restituées"
+      },
+      "cancel": {
+        "action": "Annuler pour l'élève",
+        "title": "Annuler cette réservation pour l'élève ?",
+        "consequence": "La réservation est annulée et l'élève est prévenu de l'annulation et de son résultat. Cette action est irréversible.",
+        "outcomeRefund": "Selon la règle habituelle (plus de 24 heures avant le cours), l'élève est remboursé sur le moyen de paiement d'origine, ou la séance de sa carte est restituée.",
+        "outcomeLate": "Selon la règle habituelle (moins de 24 heures avant le cours), il n'y a ni remboursement ni séance restituée.",
+        "override": "Rembourser quand même",
+        "overrideConsequence": "Rembourse le paiement ou restitue la séance de la carte même si la règle des 24 heures ne le prévoit pas. Cette décision est consignée dans le journal de sécurité.",
+        "confirm": "Annuler la réservation"
+      },
+      "partialEntry": {
+        "title": "Rembourser une partie d'un paiement",
+        "field": "Référence du paiement",
+        "hint": "Collez l'identifiant du paiement depuis la fiche de paiement ou le rapport financier.",
+        "open": "Ouvrir le remboursement partiel",
+        "done": "Le remboursement a été demandé.",
+        "invalid": "Saisissez un identifiant de paiement valide."
+      },
+      "partial": {
+        "title": "Remboursement partiel",
+        "consequence": "Le montant retourne sur le moyen de paiement d'origine et l'élève est prévenu. La réservation ou la carte reste inchangée. Cette action est irréversible.",
+        "remaining": "Encore remboursable : {{remaining}}",
+        "confirm": "Rembourser ce montant"
+      },
+      "retryRefund": {
+        "title": "Relancer le remboursement ?",
+        "consequence": "Le même remboursement est renvoyé avec sa clé d'origine : l'élève n'est jamais remboursé deux fois.",
+        "confirm": "Relancer le remboursement"
+      },
+      "retryRestoration": {
+        "title": "Relancer la restitution de séance ?",
+        "consequence": "La même restitution est renvoyée avec sa clé d'origine : une séance n'est jamais restituée deux fois.",
+        "confirm": "Relancer la restitution"
+      },
+      "offerPlace": {
+        "title": "Proposer la place libre à cet élève ?",
+        "consequence": "L'élève bénéficie du délai de proposition et des règles de paiement habituels. Les autres élèves en attente conservent leur place dans la file.",
+        "confirm": "Proposer la place"
+      },
+      "moveWaitlist": {
+        "title": "Déplacer cette entrée de la liste d'attente",
+        "consequence": "Personne n'est retiré de la liste ; les autres entrées sont décalées.",
+        "confirm": "Déplacer l'entrée"
+      },
+      "error": {
+        "reasonRequired": "Un motif est obligatoire.",
+        "amount": "Saisissez un montant supérieur à zéro, avec les décimales de la devise.",
+        "exceeds": "Le montant dépasse ce qui reste à rembourser. Seuls {{remaining}} peuvent encore être remboursés.",
+        "position": "Saisissez une position d'au moins 1.",
+        "forbidden": "Seul le propriétaire du studio peut faire cela.",
+        "notFound": "Cet élément n'existe plus.",
+        "conflict": "Cette action n'est plus possible. Rechargez et vérifiez l'état actuel.",
+        "unavailable": "L'action n'a pas pu être enregistrée pour le moment. Rien n'a été fait ; réessayez.",
+        "generic": "L'action n'a pas abouti."
+      }
+    },
+    "finance": {
+      "title": "Finances et rapports",
+      "adjustmentsLink": "Ajustements",
+      "totals": "Totaux de la période",
+      "downloads": "Téléchargements",
+      "gross": "Chiffre d’affaires brut",
+      "discounts": "Remises",
+      "refunds": "Remboursements",
+      "adjustments": "Ajustements",
+      "net": "Chiffre d’affaires net",
+      "vat": "TVA collectée",
+      "payments": "Paiements",
+      "refundCount": "Remboursements effectués",
+      "passesSold": "Cartes vendues",
+      "passSessionsUsed": "Séances de carte utilisées",
+      "vouchersRedeemed": "Bons utilisés",
+      "downloadCsv": "Télécharger le tableur (CSV)",
+      "downloadPdf": "Télécharger le récapitulatif (PDF)",
+      "downloadWebOnly": "Les rapports financiers se téléchargent depuis la version web d’Iris.",
+      "downloadError": "Le rapport n’a pas pu être téléchargé. Rien n’a été envoyé ; réessayez.",
+      "loadError": "Les chiffres financiers n’ont pas pu être chargés.",
+      "adjustmentsTitle": "Ajustements",
+      "backToFinance": "Retour aux finances et rapports",
+      "record": "Enregistrer un ajustement",
+      "recordConfirm": "Enregistrer l’ajustement",
+      "cancel": "Annuler",
+      "immutableNotice": "Un ajustement est une correction comptable. Il ne déplace aucun argent, ne prévient personne et ne peut être ni modifié ni supprimé ensuite. Pour corriger une erreur, enregistrez un autre ajustement.",
+      "adjustmentsEmpty": "Aucun ajustement sur cette période.",
+      "adjustmentsLoadError": "Les ajustements n’ont pas pu être chargés.",
+      "adjustmentMeta": "Paiement {{payment}} · {{date}}",
+      "field": {
+        "payment": "Paiement d’origine",
+        "paymentHint": "Identifiant du paiement",
+        "amount": "Montant signé ({{currency}})",
+        "amountHint": "-12,50 ou 5",
+        "reason": "Motif"
+      },
+      "error": {
+        "paymentRequired": "Saisissez l’identifiant du paiement d’origine.",
+        "amount": "Saisissez un montant non nul, positif ou négatif, avec les décimales de la devise.",
+        "reasonRequired": "Un motif est obligatoire.",
+        "paymentNotFound": "Aucun paiement ne correspond à cet identifiant.",
+        "invalid": "L’ajustement a été refusé. Vérifiez le montant et le motif.",
+        "unavailable": "L’ajustement ne peut pas être enregistré pour le moment. Réessayez.",
+        "generic": "L’ajustement n’a pas pu être enregistré."
+      },
+      "searchAdjustments": "Rechercher par référence ou motif"
+    },
+    "form": {
+      "unsavedChanges": "Vous avez des modifications non enregistrées. Quitter sans enregistrer ?",
+      "leave": "Quitter",
+      "stay": "Rester",
+      "saveFailed": "Les modifications n’ont pas pu être enregistrées.",
+      "draftRestored": "Vos modifications non enregistrées ont été rétablies.",
+      "discardDraft": "Abandonner le brouillon",
+      "required": "Ce champ est obligatoire."
+    },
+    "confirm": {
+      "description": "Vérifiez ce que cette action entraîne avant de continuer.",
+      "cancel": "Annuler"
+    },
+    "list": {
+      "statusAll": "Tous",
+      "loadMore": "Afficher plus",
+      "loadingMore": "Chargement…",
+      "loadMoreError": "Les résultats suivants n’ont pas pu être chargés. Réessayez.",
+      "status": {
+        "label": "Statut",
+        "draft": "Brouillon",
+        "published": "Publié",
+        "archived": "Archivé",
+        "active": "Actif",
+        "inactive": "Inactif",
+        "scheduled": "Programmé",
+        "cancelled": "Annulé",
+        "completed": "Terminé",
+        "pending_payment": "En attente de paiement",
+        "confirmed": "Confirmée",
+        "attended": "Présent",
+        "absent": "Absent",
+        "locked": "Verrouillé",
+        "expired": "Expiré",
+        "revoked": "Révoqué",
+        "pending": "En attente",
+        "revoking": "Connexion désactivée"
+      }
+    },
+    "content": {
+      "search": "Rechercher par titre",
+      "emptyNews": "Aucune actualité ne correspond.",
+      "emptyPages": "Aucune page ne correspond.",
+      "loadError": "Le contenu n’a pas pu être chargé.",
+      "removePageTitle": "Retirer la page « {{title}} » ?",
+      "removeNewsTitle": "Retirer l’actualité « {{title}} » ?",
+      "removePageEffect": "La page disparaît du site et de son menu.",
+      "removeNewsEffect": "L’actualité disparaît du site.",
+      "removeKeepsHistory": "Elle est archivée et non supprimée : son historique reste disponible.",
+      "removeConfirm": "Retirer",
+      "slugInvalid": "Utilisez des minuscules, des chiffres et des tirets, par exemple a-propos-du-studio.",
+      "title": "Pages et actualités",
+      "newsHeading": "Actualités",
+      "pagesHeading": "Pages",
+      "kindNews": "Actualité",
+      "writeNews": "Rédiger une actualité",
+      "newsTitle": "Titre de l’actualité",
+      "newsText": "Texte de l’actualité",
+      "saveDraft": "Enregistrer le brouillon",
+      "publish": "Publier",
+      "unpublish": "Dépublier",
+      "remove": "Retirer",
+      "createPage": "Créer une page",
+      "editPage": "Modifier la page",
+      "pageAddress": "Adresse de la page",
+      "pageTitle": "Titre de la page",
+      "pageText": "Texte de la page",
+      "savePageDraft": "Enregistrer la page en brouillon",
+      "publishPage": "Publier la page",
+      "cancelEditing": "Annuler la modification",
+      "edit": "Modifier",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "inFrench": "{{field}} (français)",
+      "inEnglish": "{{field}} (anglais)",
+      "noEnglish": "Pas d’anglais",
+      "englishHint": "L’anglais est optionnel. Tant qu’il manque, les visiteurs qui lisent en anglais voient le texte français.",
+      "navigationLabel": "Libellé dans le menu",
+      "english": "Anglais"
+    },
+    "offers": {
+      "search": "Rechercher une offre par nom",
+      "emptyOffers": "Aucune offre ne correspond.",
+      "emptyVouchers": "Aucun bon ne correspond.",
+      "loadError": "Les offres n’ont pas pu être chargées.",
+      "voucherStatus": "Statut des bons",
+      "archiveTitle": "Archiver l’offre « {{name}} » ?",
+      "archiveEffect": "L’offre n’est plus vendue aux élèves.",
+      "archiveKeeps": "Les cartes déjà vendues restent utilisables jusqu’à leur expiration.",
+      "archiveConfirm": "Archiver",
+      "deactivateTitle": "Archiver le bon {{code}} ?",
+      "deactivateEffect": "Le code est refusé au paiement tant qu’il n’est pas réactivé.",
+      "deactivateKeeps": "Les achats déjà faits avec ce code ne changent pas.",
+      "deactivateConfirm": "Archiver",
+      "deleteOfferTitle": "Supprimer l’offre « {{name}} » ?",
+      "deleteOfferEffect": "L’offre est supprimée définitivement. Cette action est irréversible.",
+      "deleteOfferInUse": "Cette carte a déjà été achetée : archivez-la plutôt.",
+      "deleteVoucherTitle": "Supprimer le bon {{code}} ?",
+      "deleteVoucherEffect": "Le bon est supprimé définitivement. Cette action est irréversible.",
+      "deleteVoucherInUse": "Ce bon a déjà été utilisé : archivez-le plutôt.",
+      "deleteConfirm": "Supprimer",
+      "delete": "Supprimer",
+      "onSale": "En vente",
+      "error": {
+        "count": "Saisissez un nombre entier supérieur à zéro.",
+        "price": "Saisissez un prix, par exemple 120 ou 120,50.",
+        "percentage": "Saisissez un pourcentage entre 0,01 et 100.",
+        "amount": "Saisissez un montant entre 0,01 et 100,00.",
+        "date": "Saisissez la date de fin au format AAAA-MM-JJ, ou laissez vide."
+      },
+      "title": "Cartes et bons",
+      "readOnly": "Les offres sont gérées par la personne propriétaire du studio. État actuel :",
+      "passLine": "Carte {{id}} : {{status}} · {{count}} vendue(s)",
+      "voucherLine": "Bon {{id}} : {{status}} · {{count}} utilisation(s)",
+      "newOffer": "Nouvelle carte (brouillon)",
+      "offerName": "Nom de l’offre",
+      "sessions": "Séances",
+      "validityDays": "Jours de validité",
+      "price": "Prix",
+      "createOffer": "Créer l’offre",
+      "publish": "Publier",
+      "archive": "Archiver",
+      "newVoucher": "Nouveau bon",
+      "voucherCode": "Code du bon",
+      "percentage": "Pourcentage",
+      "fixedAmount": "Montant fixe",
+      "discountPercentage": "Pourcentage de remise",
+      "discountAmount": "Montant de la remise",
+      "validUntil": "Valable jusqu’au (AAAA-MM-JJ, facultatif)",
+      "totalUses": "Nombre total d’utilisations",
+      "usesPerStudent": "Utilisations par élève",
+      "createVoucher": "Créer le bon",
+      "eligibility": {
+        "all": "Tout achat",
+        "class_booking": "Réservations de cours",
+        "session_pass": "Cartes de séances"
+      },
+      "locked": "Verrouillé après des essais erronés ou refusés répétés.",
+      "reenable": "Déverrouiller",
+      "deactivate": "Archiver",
+      "activate": "Réactiver",
+      "saveLimits": "Enregistrer les limites"
+    },
+    "security": {
+      "searchInvitations": "Rechercher une invitation par e-mail",
+      "emptyInvitations": "Aucune invitation ne correspond.",
+      "loadError": "Cette liste n’a pas pu être chargée.",
+      "eventTypePrefix": "Le type d’événement commence par",
+      "emptyAudit": "Aucun événement ne correspond.",
+      "title": "Journal de sécurité",
+      "intro": "Tout ce qui change les accès, l’argent ou les réglages est enregistré ici.",
+      "typeLabel": "Type d’événement",
+      "type": {
+        "finance": "Finances",
+        "support": "Actions de support",
+        "privacy": "Confidentialité",
+        "agreement": "Conditions d’utilisation",
+        "settings": "Réglages"
+      },
+      "from": "Du",
+      "to": "Au",
+      "clearDates": "Effacer les dates",
+      "dateInvalid": "La date de début ne doit pas être après la date de fin.",
+      "occurredAt": "{{date}}"
+    },
+    "roster": {
+      "indexEmpty": "Aucun cours dans les deux prochaines semaines.",
+      "indexLoadError": "Les cours n’ont pas pu être chargés.",
+      "indexIntro": "Les cours des deux prochaines semaines. Ouvrez un cours pour voir les inscrits et marquer les présences.",
+      "openRosterFor": "Participants de {{title}}",
+      "booked": "{{booked}} / {{capacity}} réservées"
+    },
+    "team": {
+      "title": "Équipe",
+      "loadError": "L’équipe n’a pas pu être chargée.",
+      "inviteTitle": "Inviter un·e professeur·e",
+      "emailLabel": "E-mail du professeur",
+      "sendInvitation": "Envoyer l’invitation",
+      "emailInvalid": "Saisissez une adresse e-mail valide.",
+      "emailed": "Invitation envoyée par e-mail à {{email}}.",
+      "notEmailed": "L’e-mail d’invitation à {{email}} n’a pas pu être envoyé.",
+      "link": "Lien à usage unique pour {{email}} (valable une fois, 7 jours, à transmettre en privé) :",
+      "invitations": "Invitations",
+      "searchInvitations": "Rechercher une invitation par e-mail",
+      "emptyInvitations": "Aucune invitation ne correspond.",
+      "invitationLoadError": "Les invitations n’ont pas pu être chargées.",
+      "invitationLine": "{{status}} · expire le {{date}}",
+      "lockedNote": "Verrouillée après des essais refusés répétés avec son lien.",
+      "reenable": "Réactiver l’invitation",
+      "professors": "Professeurs",
+      "emptyProfessors": "Aucun professeur pour l’instant. Invitez-en un ci-dessus.",
+      "mfaTitle": "Réinitialiser la connexion multifacteur",
+      "verifiedLabel": "J’ai vérifié l’identité de {{name}}",
+      "verifiedHelp": "J’ai vérifié son identité en personne ou par un canal de confiance.",
+      "resetMfa": "Réinitialiser l’authentification",
+      "resetRequested": "Réinitialisation demandée. La personne configurera un nouvel authentificateur à sa prochaine connexion.",
+      "resetTitle": "Réinitialiser l’authentification multifacteur de {{name}} ?",
+      "resetEffect": "Son authentificateur actuel cesse de fonctionner immédiatement.",
+      "resetEffect2": "Elle configure un nouvel authentificateur à sa prochaine connexion.",
+      "offboardTitle": "Départ",
+      "disableSignIn": "Désactiver la connexion maintenant",
+      "showClasses": "Voir les cours à régler",
+      "offboardConfirmTitle": "Désactiver la connexion de {{name}} ?",
+      "offboardEffect": "Elle ne peut plus se connecter, dès maintenant.",
+      "offboardEffect2": "Ses cours à venir avec réservations doivent être réattribués ou annulés avant de finaliser le départ.",
+      "offboardConfirm": "Désactiver la connexion",
+      "noneLeft": "Plus aucun cours réservé. Finaliser la révocation annule ses cours à venir sans réservation.",
+      "someLeft_one": "{{count}} cours à venir réservé doit d’abord être réattribué ou annulé.",
+      "someLeft_other": "{{count}} cours à venir réservés doivent d’abord être réattribués ou annulés.",
+      "complete": "Finaliser la révocation",
+      "completeTitle": "Finaliser le départ de {{name}} ?",
+      "completeEffect": "Ses cours à venir sans réservation sont annulés.",
+      "completeEffect2": "Son accès prend fin définitivement.",
+      "classLine": "{{date}} · {{count}} réservation(s)",
+      "reassign": "Réattribuer à {{name}}",
+      "reasonLabel": "Motif d’annulation communiqué aux élèves",
+      "cancelNotify_one": "Annuler et prévenir {{count}} élève, avec remboursement",
+      "cancelNotify_other": "Annuler et prévenir {{count}} élèves, avec remboursement",
+      "cancelClass": "Annuler le cours",
+      "cancelTitle": "Annuler « {{title}} » ?",
+      "cancelEffect": "Le cours est annulé pour tout le monde.",
+      "cancelEffect2": "Les élèves inscrits sont prévenus avec votre motif et remboursés.",
+      "cancelConfirm": "Annuler le cours"
+    },
+    "account": {
+      "profile": "Profil",
+      "owner": "Propriétaire du studio",
+      "professor": "Professeur",
+      "notifications": "Préférences de notification",
+      "notificationsBody": "Choisissez les e-mails et notifications que vous recevez.",
+      "openNotifications": "Ouvrir les préférences de notification",
+      "roleLine": "Rôle : {{role}}"
+    },
+    "access": {
+      "endedTitle": "Votre accès a pris fin",
+      "endedBody": "Votre accès à l’administration a pris fin, ou votre session a expiré. Vous avez été déconnecté·e. Si vous avez encore besoin d’un accès, contactez la personne propriétaire du studio.",
+      "endedHome": "Retour au site",
+      "signInAgain": "Se reconnecter"
+    },
+    "rosterClass": {
+      "back": "Retour aux listes d'élèves",
+      "loadError": "Le cours n'a pas pu être chargé.",
+      "notFound": {
+        "title": "Cours introuvable",
+        "description": "Ce cours n'existe pas ou vous ne pouvez pas le voir."
+      },
+      "formerStudent": "Ancien élève",
+      "booking": {
+        "pending_payment": "En attente de paiement",
+        "confirmed": "Confirmée",
+        "attended": "Présent",
+        "absent": "Absent",
+        "cancelled": "Annulée",
+        "expired": "Expirée",
+        "other": "Autre"
+      },
+      "payment": {
+        "pending": "Paiement en attente",
+        "paid": "Payé",
+        "pass": "Payé avec un forfait",
+        "not_required": "Aucun paiement requis",
+        "other": "Autre"
+      }
+    },
+    "attendance": {
+      "reload": "Actualiser",
+      "state": {
+        "attended": "Présent",
+        "absent": "Absent",
+        "notMarked": "Non marqué"
+      },
+      "changed": "Modifié",
+      "rowLabel": "{{name}}, {{state}}",
+      "rowLabelChanged": "{{name}}, {{state}}, modifié",
+      "counter": "{{present}} présent(s) sur {{total}}",
+      "tickAll": "Tout cocher",
+      "clearAll": "Tout décocher",
+      "undo": "Annuler",
+      "save": "Enregistrer",
+      "saving": "Enregistrement…",
+      "search": "Rechercher par nom",
+      "noMatch": "Aucune réservation ne correspond à cette recherche.",
+      "empty": "Aucune réservation à marquer pour ce cours.",
+      "loadError": "La liste de présence n'a pas pu être chargée.",
+      "nothingToSave": "Aucune modification à enregistrer.",
+      "readOnly": {
+        "cancelled": "Cours annulé",
+        "notStarted": "La présence ouvre à {{start}}",
+        "windowClosed": "Fermée le {{end}} ; seul le propriétaire peut la modifier maintenant"
+      },
+      "saved": {
+        "title": "Présence enregistrée",
+        "description": "{{present}} présent(s), {{absent}} absent(s)."
+      },
+      "partialFailure": "{{recorded}} enregistré(s), {{remaining}} non enregistré(s). Appuyez sur Enregistrer pour envoyer le reste.",
+      "saveError": "La présence n'a pas pu être enregistrée.",
+      "skipped": {
+        "title": "{{recorded}} enregistré(s), {{skipped}} ignoré(s)",
+        "row": "{{name}} : {{reason}}",
+        "dismiss": "Fermer ce message",
+        "reason": {
+          "cancelled": "annulée",
+          "pending_payment": "en attente de paiement",
+          "unknown": "non enregistré"
+        }
+      },
+      "conflict": {
+        "message": "Quelqu'un d'autre a modifié la présence de ce cours. Vos coches sont conservées ; rechargez la liste pour voir les marques actuelles.",
+        "reload": "Recharger la liste"
+      },
+      "clearMark": "Effacer la marque",
+      "clearedToast": "Marque effacée.",
+      "rowMenu": "Actions pour {{name}}",
+      "notEligible": {
+        "cancelled": "Annulée",
+        "pending_payment": "En attente de paiement",
+        "unknown": "Ne peut pas être marquée"
+      },
+      "errors": {
+        "attendance_window_closed": "La période de présence de ce cours est close.",
+        "attendance_not_started": "La présence n'est pas encore ouverte.",
+        "attendance_class_not_markable": "Ce cours ne peut pas être marqué.",
+        "attendance_clear_owner_only": "Seul le propriétaire peut effacer une marque.",
+        "attendance_booking_not_in_class": "Une réservation n'appartient pas à ce cours."
+      }
+    },
+    "classList": {
+      "title": "Cours et présences",
+      "rowLabel": "{{name}}, {{booking}}, {{payment}}, {{presence}}"
+    },
+    "offersTabs": {
+      "label": "Offres",
+      "pass": "Cartes",
+      "vouchers": "Bons",
+      "newPass": "Nouvelle carte",
+      "newVoucher": "Nouveau bon",
+      "cancel": "Annuler",
+      "passSessions_one": "{{count}} cours",
+      "passSessions_other": "{{count}} cours",
+      "passValidity_one": "valable {{count}} jour",
+      "passValidity_other": "valable {{count}} jours",
+      "publishAria": "Publier {{name}}",
+      "archiveAria": "Archiver {{name}}",
+      "deleteAria": "Supprimer {{name}}",
+      "onSaleAria": "En vente : {{name}}",
+      "passSales": "Ventes des cartes"
+    },
+    "vouchers007": {
+      "searchLabel": "Rechercher un bon par code",
+      "statusLabel": "Statut",
+      "listLabel": "Bons",
+      "columns": {
+        "code": "Code",
+        "discount": "Remise",
+        "eligibility": "S’applique à",
+        "validity": "Validité",
+        "uses": "Utilisations",
+        "status": "Statut",
+        "actions": "Actions"
+      },
+      "uses": "{{used}} / {{limit}}",
+      "usesNoLimit": "{{used}} (sans limite)",
+      "status": {
+        "active": "Actif",
+        "not_yet_valid": "Pas encore valide",
+        "expired": "Expiré",
+        "used_up": "Épuisé",
+        "deactivated": "Archivé",
+        "locked": "Verrouillé"
+      },
+      "deactivateAria": "Archiver {{code}}",
+      "activateAria": "Réactiver {{code}}",
+      "reenableAria": "Déverrouiller {{code}}",
+      "deleteAria": "Supprimer {{code}}",
+      "onSaleAria": "En vente : {{code}}",
+      "editLimitsAria": "Modifier les limites de {{code}}",
+      "editLimits": "Modifier les limites",
+      "limitsTitle": "Limites de {{code}}",
+      "limitsPerStudent": "Utilisations par élève",
+      "saveLimits": "Enregistrer les limites",
+      "validFrom": "Valable à partir du (AAAA-MM-JJ, facultatif)",
+      "validUntil": "Valable jusqu’au (AAAA-MM-JJ, facultatif)",
+      "perStudentLabel": "Utilisations par élève (facultatif)",
+      "previewLabel": "Aperçu",
+      "preview": {
+        "discountPercentage": "{{value}} de réduction",
+        "discountFixed": "{{value}} de réduction",
+        "eligibility": {
+          "all": "sur tout",
+          "class_booking": "sur les cours",
+          "session_pass": "sur les cartes"
+        },
+        "validityRange": "du {{from}} au {{to}}",
+        "validityFrom": "à partir du {{date}}",
+        "validityUntil": "jusqu’au {{date}}",
+        "limit_one": "{{count}} utilisation",
+        "limit_other": "{{count}} utilisations",
+        "perStudent_one": "{{count}} par élève",
+        "perStudent_other": "{{count}} par élève"
+      },
+      "error": {
+        "dateInvalid": "Saisissez une date au format AAAA-MM-JJ.",
+        "percentageTooHigh": "Un pourcentage ne peut pas dépasser 100.",
+        "datesInvalid": "La date de fin ne peut pas précéder la date de début.",
+        "codeTaken": "Ce code est déjà utilisé par un autre bon.",
+        "currencyMismatch": "La devise ne correspond pas à celle du studio.",
+        "limit": "Saisissez un nombre entier d’au moins 1.",
+        "perStudent": "Saisissez un nombre entier de 1 jusqu’au nombre total d’utilisations."
+      }
+    },
+    "contentEditor": {
+      "newPage": "Nouvelle page",
+      "newNews": "Nouvelle actualité",
+      "editNews": "Modifier l’actualité",
+      "back": "Retour aux pages et actualités",
+      "missing": "Ce contenu est introuvable, ou vous n’avez pas le droit de l’ouvrir.",
+      "readOnly": "Ce contenu est en lecture seule : son auteur n’a plus accès. Seul le propriétaire peut le modifier.",
+      "forbidden": "Vous n’avez pas le droit de modifier ce contenu.",
+      "linkRefused": "Un lien du texte n’est pas autorisé. Utilisez https://, mailto:, tel: ou une page de ce site.",
+      "saved": "Enregistré.",
+      "saveChanges": "Enregistrer les modifications",
+      "editItem": "Modifier {{title}}",
+      "columns": {
+        "title": "Titre",
+        "edit": "Modifier"
+      }
+    },
+    "media": {
+      "link": "Images inutilisées",
+      "title": "Images inutilisées",
+      "intro": "Les images qu’aucune page, actualité ou fiche n’utilise plus. En supprimer une libère son espace et ne peut pas être annulé.",
+      "empty": "Aucune image inutilisée.",
+      "loadError": "Les images n’ont pas pu être chargées.",
+      "thumbnail": "Image",
+      "columns": {
+        "image": "Image",
+        "size": "Taille",
+        "date": "Ajoutée"
+      },
+      "delete": "Supprimer",
+      "confirmTitle": "Supprimer cette image ?",
+      "confirmEffect": "L’image et toutes ses tailles sont retirées du studio.",
+      "confirmIrreversible": "Cette action ne peut pas être annulée.",
+      "confirm": "Supprimer l’image",
+      "inUse_one": "Utilisée par {{count}} élément",
+      "inUse_other": "Utilisée par {{count}} éléments",
+      "forbidden": "Vous n’avez pas le droit de supprimer des images. Reconnectez-vous avec votre second facteur puis réessayez.",
+      "deleteFailed": "L’image n’a pas pu être supprimée."
+    }
+  },
+  "planning": {
+    "errors": {
+      "generic": "Une erreur est survenue. Réessayez.",
+      "class": {
+        "title_required": "Indiquez un titre.",
+        "start_in_past": "Choisissez un début dans le futur.",
+        "end_before_start": "La fin doit être après le début.",
+        "duration_too_long": "Un cours dure au plus 12 heures.",
+        "capacity_too_low": "Prévoyez au moins 1 place.",
+        "capacity_below_reservations": "La capacité ne peut pas être inférieure aux réservations en cours.",
+        "price_negative": "Le prix ne peut pas être négatif.",
+        "level_inactive": "Ce niveau n’est plus proposé. Choisissez-en un autre.",
+        "location_inactive": "Ce lieu n’est plus actif. Choisissez-en un autre.",
+        "teacher_inactive": "Ce professeur n’est plus actif. Choisissez-en un autre.",
+        "teacher_not_allowed": "Seul le propriétaire du studio peut attribuer un cours à un autre professeur.",
+        "stale_version": "Ce cours a été modifié ailleurs. Rechargez puis réessayez.",
+        "not_scheduled": "Ce cours n’est plus programmé et ne peut pas être modifié."
+      },
+      "series": {
+        "count_out_of_range": "Choisissez entre 2 et 52 cours.",
+        "nonexistent_local_time": "Cette heure n’existe pas ce jour-là (changement d’heure).",
+        "changed_since_proposal": "Ce cours a été modifié ailleurs. Rechargez puis réessayez.",
+        "scope_not_allowed": "Certains cours de la série ne vous sont pas attribués."
+      },
+      "location": {
+        "name_required": "Indiquez un nom de lieu.",
+        "name_taken": "Un lieu porte déjà ce nom."
+      }
+    },
+    "title": "Planning",
+    "schedule": "Programmer un cours",
+    "scheduled": "Cours programmé",
+    "form": {
+      "heading": "Programmer un cours",
+      "title": "Titre",
+      "titleEn": "Titre en anglais (optionnel)",
+      "description": "Description (optionnel)",
+      "date": "Date",
+      "start": "Début",
+      "duration": "Durée",
+      "minutes": "{{count}} min",
+      "other": "Autre",
+      "otherMinutes": "Durée en minutes",
+      "end": "Fin : {{time}}",
+      "endNextDay": "Fin : {{time}} (le lendemain)",
+      "timeZone": "Heure du studio : {{name}} ({{zone}})",
+      "teacher": "Professeur",
+      "level": "Niveau",
+      "location": "Lieu",
+      "noLocation": "Aucun lieu",
+      "capacity": "Capacité",
+      "price": "Prix ({{currency}})",
+      "free": "Gratuit",
+      "required": "obligatoire",
+      "submit": "Programmer le cours",
+      "saving": "Enregistrement…",
+      "cancel": "Annuler",
+      "failed": "Le cours n’a pas pu être enregistré. Vos saisies sont conservées.",
+      "loadFailed": "Les listes du formulaire n’ont pas pu être chargées.",
+      "repeat": "Répéter chaque semaine",
+      "count": "Nombre de cours",
+      "seriesDates_one": "{{count}} date",
+      "seriesDates_other": "{{count}} dates",
+      "seriesDate": "{{position}}. {{date}}, {{time}}",
+      "seriesConflict_one": "{{count}} chevauchement",
+      "seriesConflict_other": "{{count}} chevauchements",
+      "descriptionEn": "Description en anglais (optionnel)"
+    },
+    "validation": {
+      "dateRequired": "Choisissez une date.",
+      "startRequired": "Choisissez une heure de début.",
+      "durationInvalid": "Indiquez une durée entre 5 et 720 minutes.",
+      "capacityInvalid": "Indiquez un nombre entier de places, au moins 1.",
+      "priceInvalid": "Indiquez un prix positif ou nul."
+    },
+    "picker": {
+      "openCalendar": "Ouvrir le calendrier",
+      "typedDate": "Date au format jj/mm/aaaa",
+      "invalidDate": "Date non reconnue. Utilisez jj/mm/aaaa.",
+      "previousMonth": "Mois précédent",
+      "nextMonth": "Mois suivant",
+      "today": "Aujourd’hui",
+      "chooseTime": "Choisir une heure",
+      "typedTime": "Heure au format 18:30",
+      "invalidTime": "Heure non reconnue. Utilisez par exemple 18:30 (par pas de 5 minutes)."
+    },
+    "conflicts": {
+      "title": "Chevauchement",
+      "own": "Chevauche « {{title}} » ({{teacher}}, {{start}} – {{end}}{{place}})",
+      "hidden": "{{location}} est déjà utilisée de {{start}} à {{end}} par un autre cours.",
+      "note": "Vous pouvez quand même programmer ce cours.",
+      "onDate": "{{date}} : {{text}}"
+    },
+    "mine": "Mes cours",
+    "scope": {
+      "label": "Cours affichés",
+      "all": "Tous les cours",
+      "mine": "Mes cours"
+    },
+    "header": {
+      "previous": "Semaine précédente",
+      "next": "Semaine suivante",
+      "today": "Aujourd’hui",
+      "range": "Semaine du {{range}}",
+      "timeZone": "Heure du studio : {{name}}"
+    },
+    "filters": {
+      "teacher": "Professeur",
+      "level": "Niveau",
+      "all": "Tous",
+      "archived": "Afficher les cours archivés",
+      "search": "Rechercher par titre"
+    },
+    "layout": {
+      "label": "Affichage",
+      "week": "Semaine",
+      "list": "Liste"
+    },
+    "empty": "Aucun cours cette semaine.",
+    "loadError": "Le planning n’a pas pu être chargé.",
+    "status": {
+      "scheduled": "Programmé",
+      "cancelled": "Annulé",
+      "completed": "Terminé",
+      "archived": "Archivé"
+    },
+    "fill": "{{booked}}/{{capacity}}",
+    "fillLabel": "{{booked}} réservé(s) sur {{capacity}} places",
+    "series": "{{position}}/{{size}}",
+    "seriesLabel": "Cours {{position}} sur {{size}} d’une série",
+    "teacherInactive": "Professeur inactif",
+    "classLabel": "{{title}}, {{start}} – {{end}}, {{teacher}}",
+    "week": {
+      "grid": "Semaine du planning",
+      "slot": "Programmer un cours le {{date}} à {{time}}",
+      "more": "+{{count}}",
+      "moreLabel": "{{count}} autre(s) cours le {{date}}, voir la liste",
+      "before": "Avant 6 h · {{count}}",
+      "after": "Après 23 h · {{count}}",
+      "edgeLabel": "{{count}} cours en dehors de 6 h – 23 h le {{date}}, voir la liste",
+      "hour": "{{hour}} h",
+      "today": "aujourd’hui"
+    },
+    "detail": {
+      "loadError": "Ce cours n’a pas pu être chargé.",
+      "notFound": "Cours introuvable",
+      "notFoundBody": "Ce cours n’existe pas ou ne vous est pas attribué.",
+      "back": "← Retour au planning",
+      "when": "{{date}}, {{start}} – {{end}}",
+      "roster": "Liste des élèves",
+      "attendance": "Présences",
+      "edit": "Modifier ou reprogrammer",
+      "editHeading": "Modifier le cours",
+      "save": "Enregistrer les modifications",
+      "updated": "Cours modifié",
+      "proposal_one": "Ce changement concerne {{count}} élève inscrit. Il sera prévenu après votre confirmation.",
+      "proposal_other": "Ce changement concerne {{count}} élèves inscrits. Ils seront prévenus après votre confirmation.",
+      "confirmNotify": "Confirmer et prévenir les élèves",
+      "discard": "Annuler la modification",
+      "stale": "Ce cours a été modifié ailleurs.",
+      "reload": "Recharger",
+      "cancelHeading": "Annuler le cours",
+      "cancelBody": "Chaque élève inscrit est prévenu. Les réservations payées sont remboursées et les séances de carte restituées, quel que soit le délai de 24 heures.",
+      "reason": "Motif de l’annulation",
+      "cancelConfirm": "Je comprends — annuler ce cours",
+      "cancelled": "Cours annulé",
+      "seriesBadge": "Cours {{position}} sur {{size}} · chaque {{weekday}} à {{time}}",
+      "editSeriesHeading_one": "Modifier ce cours et les suivants ({{count}} cours)",
+      "editSeriesHeading_other": "Modifier ce cours et les suivants ({{count}} cours)",
+      "cancelConfirmTitle": "Annuler le cours « {{title}} » ?",
+      "cancelEffectBooked_one": "{{count}} élève inscrit est prévenu et remboursé.",
+      "cancelEffectBooked_other": "{{count}} élèves inscrits sont prévenus et remboursés.",
+      "cancelEffectNone": "Personne n’est inscrit à ce cours.",
+      "cancelEffectFinal": "Un cours annulé ne peut pas être reprogrammé.",
+      "cancelDialogConfirm": "Annuler le cours"
+    },
+    "seriesScheduled_one": "{{count}} cours programmé",
+    "seriesScheduled_other": "{{count}} cours programmés",
+    "duplicate": {
+      "action": "Dupliquer",
+      "actionLabel": "Dupliquer « {{title}} »",
+      "heading": "Dupliquer un cours",
+      "levelRetired": "Le niveau du cours d’origine n’est plus proposé : « Tous niveaux » est choisi.",
+      "locationInactive": "Le lieu du cours d’origine n’est plus actif : choisissez un autre lieu."
+    },
+    "seriesScope": {
+      "title": "Ce cours fait partie d’une série",
+      "description": "Choisissez les cours concernés.",
+      "only": "Ce cours uniquement",
+      "following_one": "Ce cours et les suivants ({{count}} cours)",
+      "following_other": "Ce cours et les suivants ({{count}} cours)",
+      "continue": "Continuer"
+    },
+    "seriesReview": {
+      "heading_one": "Vérifiez le cours concerné",
+      "heading_other": "Vérifiez les {{count}} cours concernés",
+      "cancelHeading_one": "Vérifiez le cours à annuler",
+      "cancelHeading_other": "Vérifiez les {{count}} cours à annuler",
+      "date": "{{date}}, {{start}} – {{end}}",
+      "booked_one": "{{count}} réservé",
+      "booked_other": "{{count}} réservés",
+      "customized": "modifié individuellement — sera remplacé",
+      "confirm": "Confirmer",
+      "applied": "Série modifiée",
+      "cancelled": "Cours de la série annulés"
+    },
+    "levelsLink": "Niveaux de cours"
+  },
+  "settings": {
+    "locations": {
+      "title": "Lieux",
+      "description": "Les salles proposées lors de la programmation d’un cours. Un lieu désactivé n’est plus proposé mais reste affiché sur les cours existants.",
+      "add": "Ajouter un lieu",
+      "name": "Nom du lieu",
+      "save": "Enregistrer",
+      "cancel": "Annuler",
+      "rename": "Renommer {{name}}",
+      "deactivate": "Désactiver {{name}}",
+      "reactivate": "Réactiver {{name}}",
+      "active": "Actif",
+      "inactive": "Inactif",
+      "moveUp": "Monter {{name}}",
+      "moveDown": "Descendre {{name}}",
+      "empty": "Aucun lieu pour l’instant.",
+      "loadFailed": "Les lieux n’ont pas pu être chargés.",
+      "stepUp": "Pour modifier les lieux, reconnectez-vous avec la double authentification puis réessayez.",
+      "saved": "Lieux enregistrés",
+      "renameAction": "Renommer",
+      "deactivateAction": "Désactiver",
+      "reactivateAction": "Réactiver"
+    },
+    "currencyLocked": "La devise est verrouillée car des paiements existent.",
+    "vat": {
+      "title": "TVA",
+      "hint": "Un changement s’applique à partir de maintenant. Les paiements passés gardent le statut et le taux de TVA avec lesquels ils ont été faits.",
+      "status": "Statut de TVA",
+      "exempt": "Exonéré",
+      "registered": "Assujetti",
+      "rate": "Taux de TVA (%)",
+      "rateInvalid": "Saisissez un taux entre 0 et 100, avec au plus deux décimales.",
+      "save": "Enregistrer la TVA",
+      "saved": "Réglage de TVA enregistré.",
+      "saveError": "Le réglage de TVA n’a pas pu être enregistré.",
+      "loadError": "Le réglage de TVA n’a pas pu être chargé."
+    },
+    "error": {
+      "name": "Saisissez le nom du studio.",
+      "timezone": "Saisissez un fuseau horaire valide, par exemple Europe/Paris.",
+      "currency": "Saisissez un code de devise à trois lettres, par exemple EUR."
+    },
+    "unavailable": "Réglages indisponibles",
+    "loading": "Chargement des réglages",
+    "loadingBody": "Récupération des réglages du studio…",
+    "heading": "Réglages du studio",
+    "identityHeading": "Identité publique",
+    "name": "Nom du studio",
+    "description": "Description",
+    "address": "Adresse postale",
+    "postalCode": "Code postal",
+    "city": "Ville",
+    "timezone": "Fuseau horaire (par exemple Europe/Paris)",
+    "currency": "Devise (trois lettres, par exemple EUR)",
+    "save": "Enregistrer les modifications",
+    "saved": "Enregistré. Le site public affiche les nouvelles informations.",
+    "languages": {
+      "title": "Langues",
+      "french": "Français (langue principale)",
+      "english": "Anglais",
+      "hint": "Le changement s’applique à l’enregistrement.",
+      "confirm": {
+        "title": "Désactiver l’anglais ?",
+        "site": "Le site public, l’espace élève et l’espace d’administration seront uniquement en français, sans sélecteur de langue.",
+        "choosers": "Les personnes qui avaient choisi l’anglais verront le français ; leur choix revient si l’anglais est réactivé.",
+        "text": "Les textes anglais déjà saisis sont conservés, masqués, et réapparaissent si l’anglais est réactivé.",
+        "editors": "Les éditeurs n’afficheront que les champs en français.",
+        "mail": "Les e-mails et notifications passent en français en moins d’une minute ; les pages déjà ouvertes au prochain chargement.",
+        "turnOff": "Désactiver l’anglais",
+        "cancel": "Annuler"
+      }
+    },
+    "locationDelete": {
+      "action": "Supprimer",
+      "actionLabel": "Supprimer {{name}}",
+      "confirm": {
+        "title": "Supprimer « {{name}} » ?",
+        "body": "Le lieu disparaît de la liste et du formulaire de planification. Aucun cours ne l’a utilisé.",
+        "order": "Les autres lieux gardent leur ordre, et le nom peut être réutilisé.",
+        "confirm": "Supprimer le lieu",
+        "cancel": "Annuler"
+      },
+      "inUse": {
+        "title": "Ce lieu ne peut pas être supprimé",
+        "classes_one": "{{count}} cours",
+        "classes_other": "{{count}} cours",
+        "series_one": "{{count}} série",
+        "series_other": "{{count}} séries",
+        "used": "Utilisé par {{classes}} et {{series}}",
+        "hint": "Un lieu utilisé par un cours garde son nom sur ce cours. Vous pouvez le désactiver pour ne plus le proposer.",
+        "deactivate": "Désactiver plutôt",
+        "close": "Fermer"
+      }
+    }
+  },
+  "branding": {
+    "title": "Apparence",
+    "tabs": {
+      "colours": "Couleurs",
+      "header": "En-tête",
+      "home": "Page d'accueil",
+      "brand": "Logo et icône",
+      "footer": "Pied de page"
+    },
+    "errors": {
+      "generic": "Une erreur est survenue. Réessayez.",
+      "version_conflict": "L'apparence a été modifiée par quelqu'un d'autre.",
+      "color_invalid": "Saisissez un code couleur, par exemple #3f6b55.",
+      "preset_unknown": "Cette palette n'existe pas.",
+      "contrast_failed": "Corrigez les contrastes signalés avant de publier.",
+      "menu_invalid": "Le menu n'a pas pu être enregistré. Rechargez la page.",
+      "locked_entry": "Accueil et Planning doivent rester visibles, et leurs liens ne peuvent pas être retirés.",
+      "link_scheme_not_allowed": "Utilisez une adresse en https:// (mailto: et tel: seulement pour les liens de contact).",
+      "label_too_long": "Ce texte est trop long.",
+      "too_many_items": "Trop d'éléments. Retirez-en et réessayez.",
+      "announcement_dates_invalid": "La date de fin ne peut pas précéder la date de début.",
+      "home_sections_invalid": "Les sections de l'accueil n'ont pas pu être enregistrées. Rechargez la page.",
+      "no_previous": "Aucune version précédente n'a encore été publiée.",
+      "image_too_large": "Ce fichier est trop lourd.",
+      "image_type": "Ce format d'image n'est pas accepté.",
+      "image_dimensions": "Les dimensions de l'image ne conviennent pas.",
+      "audit_unavailable": "La publication n'a pas pu être enregistrée ; rien n'a changé."
+    },
+    "stepUp": "Pour modifier l'apparence, reconnectez-vous avec votre second facteur.",
+    "unpublished": "Vous avez des modifications non publiées.",
+    "status": {
+      "published": "Publiée le {{date}}",
+      "default": "Apparence Iris par défaut"
+    },
+    "save": {
+      "idle": "Brouillon à jour",
+      "saving": "Enregistrement…",
+      "saved": "Brouillon enregistré",
+      "error": "Le brouillon n'a pas pu être enregistré."
+    },
+    "actions": {
+      "publish": "Publier",
+      "discard": "Annuler les modifications",
+      "more": "Plus",
+      "restorePrevious": "Restaurer la version précédente",
+      "restoreDefault": "Restaurer l'apparence Iris",
+      "published": "L'apparence est publiée.",
+      "discarded": "Les modifications ont été annulées.",
+      "defaultRestored": "L'apparence Iris est prête à être publiée.",
+      "previousRestored": "La version précédente est prête à être publiée."
+    },
+    "confirm": {
+      "discard": {
+        "title": "Annuler les modifications ?",
+        "body": "Le brouillon redeviendra identique à l'apparence publiée."
+      },
+      "default": {
+        "title": "Restaurer l'apparence Iris ?",
+        "body": "Les couleurs, le menu, les sections de l'accueil, le logo et l'icône du brouillon seront remplacés par l'apparence Iris d'origine. Rien ne change sur le site avant la publication."
+      },
+      "previous": {
+        "title": "Restaurer la version précédente ?",
+        "body": "Le brouillon sera remplacé par l'apparence publiée précédemment. Rien ne change sur le site avant la publication."
+      },
+      "cancel": "Retour",
+      "ok": "Confirmer"
+    },
+    "conflict": {
+      "title": "L'apparence a été modifiée par quelqu'un d'autre.",
+      "body": "Rien n'a été enregistré et vos modifications restent à l'écran. Copiez ce dont vous avez besoin, puis rechargez pour voir la dernière version, qui remplace ce que vous avez saisi.",
+      "reload": "Recharger"
+    },
+    "preview": {
+      "title": "Aperçu",
+      "label": "Aperçu de l'apparence ({{theme}}, {{width}})",
+      "phone": "Téléphone",
+      "desktop": "Ordinateur",
+      "size": "Taille de l'aperçu",
+      "introduction": "Respirer, bouger, se retrouver.",
+      "pageTitle": "Titre de page",
+      "sectionBand": "Bande de section",
+      "sectionBandHint": "Section sable ou teintée",
+      "highlightCard": "Carte mise en avant",
+      "highlightCardHint": "Prochain cours, forfait phare, actualités",
+      "classTitle": "Vinyasa du soir",
+      "classTime": "mar. 18:30 · 1 h",
+      "primary": "Réserver",
+      "secondary": "Détails",
+      "destructive": "Annuler",
+      "field": "Adresse e-mail",
+      "fieldError": "Saisissez une adresse e-mail complète.",
+      "success": "Confirmée",
+      "warning": "Presque complet",
+      "danger": "Annulé"
+    },
+    "colour": {
+      "openPicker": "Choisir la {{label}}",
+      "pickerTitle": "Nuancier",
+      "swatch": "{{hue}}, {{shade}}",
+      "invalid": "Saisissez un code couleur, par exemple #3f6b55.",
+      "hues": {
+        "red": "Rouge",
+        "orange": "Orange",
+        "amber": "Ambre",
+        "yellow": "Jaune",
+        "lime": "Vert anis",
+        "green": "Vert",
+        "teal": "Sarcelle",
+        "cyan": "Cyan",
+        "blue": "Bleu",
+        "indigo": "Indigo",
+        "violet": "Violet",
+        "pink": "Rose"
+      },
+      "shades": {
+        "darkest": "très foncé",
+        "dark": "foncé",
+        "mediumDark": "moyen foncé",
+        "medium": "moyen",
+        "light": "clair",
+        "lightest": "très clair"
+      }
+    },
+    "colours": {
+      "presetsTitle": "Palette",
+      "custom": "Couleurs personnalisées",
+      "main": "Couleur principale",
+      "accent": "Couleur d'accent",
+      "mainSwatch": "Couleur principale {{colour}}",
+      "accentSwatch": "Couleur d'accent {{colour}}",
+      "secondary": "Couleur secondaire",
+      "secondaryHint": "Facultative. Si elle est vide, elle est déduite des couleurs principale et d'accent.",
+      "secondaryDerived": "Déduite des couleurs principale et d'accent",
+      "secondaryChoose": "Choisir une couleur secondaire",
+      "secondaryClear": "La déduire à nouveau",
+      "secondarySwatch": "Couleur secondaire {{colour}}",
+      "intensity": {
+        "title": "Intensité des couleurs",
+        "subtle": "Discrète",
+        "balanced": "Équilibrée",
+        "vivid": "Vive",
+        "subtleHint": "Couleur sur les boutons, les liens et le focus uniquement, comme avant.",
+        "balancedHint": "Ajoute un bandeau de page coloré, des icônes de menu, des pastilles de statut et des mises en avant d'accent.",
+        "vividHint": "Ajoute des fonds de section colorés et des cartes mises en avant, en plus d'Équilibrée."
+      },
+      "header": "Couleur de l'en-tête",
+      "footer": "Couleur du pied de page",
+      "choice": {
+        "neutral": "Neutre",
+        "main": "Couleur principale",
+        "accent": "Couleur d'accent",
+        "secondary": "Couleur secondaire"
+      }
+    },
+    "contrast": {
+      "title": "Contraste",
+      "allPass": "Toutes les combinaisons sont lisibles en mode clair et sombre.",
+      "blocked": "Corrigez les contrastes signalés avant de publier.",
+      "generic": "Une combinaison de couleurs est difficile à lire {{theme}}.",
+      "buttonText": "Le texte des boutons est difficile à lire sur cette couleur {{theme}}.",
+      "focusRing": "L'indicateur de focus est trop peu visible sur {{background}} {{theme}}.",
+      "inputBorder": "Le contour des champs est trop peu visible sur {{background}} {{theme}}.",
+      "primaryText": "Les liens et titres sont difficiles à lire sur {{background}} {{theme}}.",
+      "primaryBoundary": "Les boutons se distinguent mal de {{background}} {{theme}}.",
+      "accentText": "L'accent est difficile à lire sur {{background}} {{theme}}.",
+      "text": "Le texte est difficile à lire sur {{background}} {{theme}}.",
+      "status": "Les couleurs d'état sont difficiles à lire sur {{background}} {{theme}}.",
+      "theme": {
+        "light": "en mode clair",
+        "dark": "en mode sombre"
+      },
+      "background": {
+        "surface": "le fond",
+        "card": "les cartes",
+        "primary": "la couleur principale",
+        "header_bg": "la couleur de l'en-tête",
+        "footer_bg": "la couleur du pied de page",
+        "primary_soft": "la teinte douce de la couleur principale",
+        "accent_soft": "la teinte douce de la couleur d'accent",
+        "secondary_soft": "la teinte douce de la couleur secondaire",
+        "page_header_bg": "le bandeau de page",
+        "section_bg": "les fonds de section",
+        "card_highlight": "les cartes mises en avant",
+        "badge_info_bg": "la pastille d'information",
+        "badge_success_bg": "la pastille de réussite",
+        "badge_warning_bg": "la pastille d'avertissement",
+        "badge_danger_bg": "la pastille d'erreur"
+      },
+      "use": {
+        "main": "Utiliser {{hex}} comme couleur principale",
+        "accent": "Utiliser {{hex}} comme couleur d'accent",
+        "secondary": "Utiliser {{hex}} comme couleur secondaire"
+      },
+      "failedLabel": "À corriger",
+      "headerText": "Le texte de l'en-tête est difficile à lire sur {{background}} {{theme}}.",
+      "footerText": "Le texte du pied de page est difficile à lire sur {{background}} {{theme}}.",
+      "badgeText": "Le texte des pastilles de statut est difficile à lire sur leur fond {{theme}}.",
+      "menuIcon": "Les icônes de menu sont difficiles à voir sur {{background}} {{theme}}."
+    },
+    "announce": {
+      "moved": "{{label}} déplacé en position {{position}} sur {{total}}",
+      "shown": "{{label}} affiché",
+      "hidden": "{{label}} masqué",
+      "failures_one": "{{count}} problème de contraste",
+      "failures_other": "{{count}} problèmes de contraste",
+      "previewUpdated": "Aperçu mis à jour"
+    },
+    "reorder": {
+      "up": "Monter {{label}}",
+      "down": "Descendre {{label}}",
+      "upColumn": "Monter la colonne {{label}}",
+      "downColumn": "Descendre la colonne {{label}}",
+      "upLink": "Monter le lien {{label}}",
+      "downLink": "Descendre le lien {{label}}",
+      "visible": "Afficher {{label}}"
+    },
+    "menu": {
+      "help": "Ordre et visibilité du menu principal du site. Une page masquée reste accessible par son lien.",
+      "listLabel": "Entrées du menu",
+      "alwaysVisible": "Toujours visible : les visiteurs en ont besoin pour réserver.",
+      "pageLabel": "{{label}} (page d'information)"
+    },
+    "home": {
+      "independent": "La visibilité des sections est indépendante de celle du menu.",
+      "introduction": "Introduction",
+      "introductionNote": "Toujours en premier : elle contient le lien principal vers le planning.",
+      "classCount": "Nombre de cours",
+      "listLabel": "Sections de la page d'accueil",
+      "sections": {
+        "next_class": "Votre prochain cours",
+        "upcoming_classes": "Prochains cours",
+        "teachers": "Professeurs",
+        "news": "Actualités",
+        "pricing": "Tarifs"
+      }
+    },
+    "brand": {
+      "choose": "Choisir une image",
+      "remove": "Retirer",
+      "webOnly": "Ajoutez une image depuis la version web.",
+      "logo": {
+        "title": "Logo",
+        "help": "PNG, JPEG ou WebP, 2 Mo maximum. Le même logo est utilisé en clair et en sombre : vérifiez-le dans l'aperçu.",
+        "current": "Logo actuel",
+        "none": "Aucun logo : le nom du studio est affiché."
+      },
+      "icon": {
+        "title": "Icône de l'onglet",
+        "help": "PNG, JPEG ou WebP, 1 Mo maximum, au moins 32 × 32 px.",
+        "current": "Icône actuelle",
+        "none": "Aucune icône : l'icône Iris est utilisée."
+      }
+    },
+    "header": {
+      "lang": {
+        "fr": "{{label}} (français)",
+        "en": "{{label}} (anglais)"
+      },
+      "menuTitle": "Entrées du menu",
+      "labelsTitle": "Libellés du menu",
+      "labelsHelp": "Renommez une entrée pour vos visiteurs. Laissez un libellé vide pour garder le nom habituel dans chaque langue. 24 caractères au plus.",
+      "labelFor": "Libellé de {{entry}}",
+      "remove": "Retirer {{label}}",
+      "externalTitle": "Liens externes",
+      "externalHelp": "Ajoutez au menu principal un lien vers un autre site. Il s'ouvre dans un nouvel onglet.",
+      "newLabel": "Libellé du nouveau lien",
+      "newUrl": "Adresse du nouveau lien",
+      "urlHint": "Commence par https://, mailto: ou tel:. 500 caractères au plus.",
+      "externalFull": "6 liens externes au plus.",
+      "add": "Ajouter le lien",
+      "announcement": {
+        "title": "Annonce",
+        "help": "Une ligne affichée au-dessus de l'en-tête. Les visiteurs peuvent la fermer pour leur visite ; elle réapparaît quand vous la modifiez.",
+        "text": "Annonce",
+        "textHint": "140 caractères au plus. Laissez vide pour ne pas afficher d'annonce.",
+        "link": "Lien de l'annonce",
+        "linkHint": "Facultatif. Une adresse en https:// ou une page du site, comme /news.",
+        "startsOn": "Afficher à partir du (AAAA-MM-JJ)",
+        "endsOn": "Afficher jusqu'au (AAAA-MM-JJ)",
+        "datesHint": "Dates facultatives, dans le fuseau horaire du studio. Laissez vide pour afficher tout de suite et sans fin."
+      }
+    },
+    "footer": {
+      "textTitle": "Texte du pied de page",
+      "textHelp": "Affiché en haut du pied de page, avec la même mise en forme que les pages et les actualités.",
+      "columnsTitle": "Colonnes",
+      "columnsHelp": "Jusqu'à 3 colonnes de 8 liens chacune, avec un titre.",
+      "columnsList": "Colonnes du pied de page",
+      "untitledColumn": "Colonne {{n}}",
+      "removeColumn": "Retirer la colonne {{label}}",
+      "newColumnTitle": "Titre de la nouvelle colonne",
+      "columnsFull": "3 colonnes au plus.",
+      "addColumn": "Ajouter la colonne",
+      "columnTitleFor": "Titre de la colonne {{column}}",
+      "linksList": "Liens de la colonne {{column}}",
+      "removeLink": "Retirer le lien {{label}}",
+      "pageLink": "Page d'information",
+      "linkError": "{{label}} : {{message}}",
+      "newLinkLabelIn": "Libellé du nouveau lien dans {{column}}",
+      "newLinkUrlIn": "Adresse du nouveau lien dans {{column}}",
+      "linksFull": "8 liens au plus par colonne.",
+      "addLinkTo": "Ajouter le lien à {{column}}",
+      "addLink": "Ajouter le lien",
+      "socialTitle": "Réseaux sociaux",
+      "socialHelp": "Jusqu'à 8 liens vers vos profils.",
+      "removeSocial": "Retirer {{label}}",
+      "network": "Réseau",
+      "socialUrl": "Adresse du lien social",
+      "socialUrlHint": "Une adresse en https://.",
+      "socialFull": "8 liens sociaux au plus.",
+      "addSocial": "Ajouter le lien social",
+      "socialShow": "Afficher",
+      "socialShowFor": "Afficher {{label}}",
+      "socialEdit": "Modifier",
+      "editSocial": "Modifier {{label}}",
+      "socialSave": "Enregistrer",
+      "socialCancel": "Annuler",
+      "socialUrlFor": "Adresse du lien {{label}}",
+      "socialUrlInvalid": "Saisissez une adresse en https://.",
+      "profileTitle": "Informations du studio",
+      "showAddress": "Afficher l'adresse",
+      "showContact": "Afficher les coordonnées",
+      "showHours": "Afficher les horaires",
+      "lockedTitle": "Toujours affichés",
+      "lockedHelp": "Ces liens figurent au pied de chaque page. Ils ne peuvent être ni retirés ni renommés.",
+      "lockedRefused": "Ces liens sont toujours affichés et ne peuvent être ni modifiés ni retirés.",
+      "preview": {
+        "footer": "Pied de page",
+        "student": "Écran élève",
+        "studentHeading": "Mes réservations",
+        "studentClass": "Flow du matin",
+        "studentTime": "Mardi, 9 h 00",
+        "admin": "Écran d'administration",
+        "adminHeading": "Présences",
+        "adminRow": "Marie D.",
+        "adminStatus": "Présente"
+      },
+      "targetOf": "Cible du lien {{n}} dans {{column}} : {{target}}",
+      "targetGroup": "Cible du lien {{n}} dans {{column}}",
+      "linkLabelOf": "Libellé du lien {{n}} dans {{column}}",
+      "linkUrlOf": "Adresse du lien {{n}} dans {{column}}",
+      "addTitle": "Ajouter un lien à {{column}} : une page du site, une page intégrée ou un autre site",
+      "addPageTo": "Ajouter la page {{page}} à {{column}}",
+      "addRouteTo": "Ajouter la page {{route}} à {{column}}"
+    }
+  },
+  "security": {
+    "events": {
+      "appearance": {
+        "published": "Apparence du site publiée"
+      }
+    }
+  },
+  "passes": {
+    "title": "Acheter une carte",
+    "myTitle": "Mes cartes",
+    "detailTitle": "Carte",
+    "empty": "Vous n’avez pas encore de carte.",
+    "sessionsLeft_one": "{{count}} séance restante",
+    "sessionsLeft_other": "{{count}} séances restantes",
+    "expires": "Valable jusqu’au {{date}}",
+    "details": "Voir le détail",
+    "buyTitle": "Cartes disponibles",
+    "noOffers": "Aucune carte n’est en vente pour le moment.",
+    "offer_one": "{{count}} cours · valable {{days}} jours · {{price}}",
+    "offer_other": "{{count}} cours · valable {{days}} jours · {{price}}",
+    "buy": "Acheter",
+    "haveVoucher": "Vous avez un bon ?",
+    "checkoutFailed": "Le paiement n’a pas pu démarrer. Réessayez dans un instant.",
+    "freeConfirmed": "C’est fait : rien à payer, votre commande est confirmée.",
+    "notFound": "Cette carte est introuvable.",
+    "backToList": "Retour à mes cartes",
+    "refundRule": "Une carte non utilisée peut être remboursée sur votre moyen de paiement d’origine. Dès qu’une séance a été utilisée, elle ne peut plus être remboursée.",
+    "refund": "Rembourser la carte non utilisée",
+    "refundConfirmTitle": "Rembourser cette carte ?",
+    "refundConfirmBody": "Le prix total revient sur votre moyen de paiement d’origine et la carte ne peut plus être utilisée.",
+    "keep": "Garder ma carte",
+    "refundRequested": "Remboursement demandé. Il peut mettre quelques jours à arriver sur votre compte.",
+    "refundFailed": "Le remboursement n’a pas pu être demandé. Réessayez dans un instant.",
+    "status": {
+      "active": "Active",
+      "exhausted": "Toutes les séances utilisées",
+      "expired": "Expirée",
+      "refunded": "Remboursée",
+      "revoked": "Retirée"
+    }
+  },
+  "voucher": {
+    "title": "Utiliser un bon",
+    "original": "Prix : {{amount}}",
+    "discount": "Réduction : −{{amount}}",
+    "total": "Total : {{amount}}",
+    "confirm": "Confirmer",
+    "pay": "Payer avec ce bon",
+    "rejected": "Ce bon ne peut pas être utilisé pour cet achat."
+  },
+  "notificationPrefs": {
+    "title": "Préférences de notification",
+    "intro": "Choisissez comment le studio vous tient informé. Chaque changement est enregistré aussitôt.",
+    "failed": "Votre choix n’a pas pu être enregistré. Réessayez.",
+    "mandatory": "Toujours activé : les professeurs sont prévenus de chaque réservation et annulation.",
+    "switchLabel": "{{category}} : {{channel}}",
+    "category": {
+      "bookings": "Mes réservations",
+      "waitlist": "Places en liste d’attente",
+      "payments": "Paiements et remboursements",
+      "teaching": "Mes cours (en tant que professeur)"
+    },
+    "channel": {
+      "email": "E-mail",
+      "push": "Notification sur le téléphone"
+    }
+  },
+  "levels": {
+    "title": "Niveaux de cours",
+    "back": "← Retour au planning",
+    "description": "Les niveaux apparaissent sur les cours et dans les filtres du planning. Retirer un niveau le conserve sur les cours passés mais ne le propose plus pour de nouveaux cours. Un niveau n’est jamais supprimé.",
+    "listLabel": "Niveaux de cours, dans l’ordre d’affichage",
+    "empty": "Aucun niveau pour le moment.",
+    "loadFailed": "Les niveaux n’ont pas pu être chargés.",
+    "add": "Ajouter un niveau",
+    "addHeading": "Nouveau niveau",
+    "renameHeading": "Renommer le niveau",
+    "nameFr": "Nom en français (obligatoire)",
+    "nameEn": "Nom en anglais (facultatif)",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "rename": "Renommer",
+    "renameLabel": "Renommer {{name}}",
+    "retire": "Retirer",
+    "retireLabel": "Retirer {{name}}",
+    "reactivate": "Réactiver",
+    "reactivateLabel": "Réactiver {{name}}",
+    "retired": "Retiré",
+    "frenchRequired": "Indiquez le nom en français.",
+    "invalid": "Ce nom est inutilisable : le nom français est obligatoire et doit différer des autres niveaux actifs.",
+    "stepUp": "Pour modifier les niveaux, reconnectez-vous avec la double authentification, puis réessayez.",
+    "failed": "La modification n’a pas pu être enregistrée. Veuillez réessayer.",
+    "problems": {
+      "nameRequired": "Saisissez le nom en français.",
+      "nameTooLong": "Le nom d’un niveau ne peut pas dépasser 60 caractères.",
+      "nameTaken": "Un autre niveau actif porte déjà ce nom.",
+      "noChange": "Il n’y a rien à modifier.",
+      "reorderMismatch": "L’ordre n’est plus à jour. La liste a été rechargée ; réessayez.",
+      "levelInactive": "Ce niveau est retiré et ne peut pas être attribué à un cours."
+    }
+  },
+  "studioProfile": {
+    "french": "Français",
+    "english": "Anglais",
+    "sections": {
+      "presentation": "Présentation de la page d'accueil",
+      "teachers": "Profils des professeurs"
+    },
+    "presentation": {
+      "tagline": "Accroche",
+      "introduction": "Introduction",
+      "hero": "Image principale",
+      "practical": "Informations pratiques",
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "directions": "Accès",
+      "openingNotes": "Horaires d'ouverture",
+      "saveDraft": "Enregistrer le brouillon",
+      "preview": "Aperçu",
+      "hidePreview": "Masquer l'aperçu",
+      "publish": "Publier",
+      "saved": "Brouillon enregistré. Les visiteurs ne le voient qu'après publication.",
+      "published": "Publié. Les visiteurs voient maintenant ces changements.",
+      "previewLabel": "Aperçu de la page d'accueil",
+      "previewNote": "Voici la page d'accueil avec votre brouillon. Les visiteurs ne la voient qu'après publication."
+    },
+    "image": {
+      "choose": "Choisir une image",
+      "upload": "Téléverser l'image",
+      "remove": "Retirer l'image",
+      "none": "Pas encore d'image.",
+      "help": "JPEG, PNG ou WebP, 5 Mo au maximum. Le texte alternatif décrit l'image pour les personnes qui ne peuvent pas la voir.",
+      "altFr": "Texte alternatif (français)",
+      "altEn": "Texte alternatif (anglais)"
+    },
+    "teachers": {
+      "bio": "Biographie",
+      "photo": "Photo",
+      "showPublicly": "Afficher ce profil sur le site public",
+      "published": "Afficher {{name}} sur le site public",
+      "save": "Enregistrer le profil",
+      "saved": "Profil enregistré."
+    },
+    "conflict": {
+      "title": "Quelqu'un d'autre a modifié cette page",
+      "body": "La présentation a été enregistrée ou publiée depuis une autre session. Rechargez pour voir la dernière version. Vos modifications non enregistrées seront perdues.",
+      "reload": "Recharger"
+    },
+    "errors": {
+      "generic": "Une erreur s'est produite. Veuillez réessayer.",
+      "frenchRequired": "Le texte en français est obligatoire.",
+      "presentation_version_conflict": "La présentation a été modifiée par quelqu'un d'autre. Rechargez la page.",
+      "presentation_hero_alt_required": "L'image principale a besoin d'un texte alternatif en français avant la publication.",
+      "presentation_hero_unknown": "Cette image principale n'existe plus. Téléversez-la à nouveau.",
+      "presentation_tagline_invalid": "L'accroche doit contenir de 1 à 140 caractères.",
+      "presentation_introduction_invalid": "L'introduction doit contenir de 1 à 2000 caractères.",
+      "presentation_practical_info_invalid": "Vérifiez les informations pratiques : les textes sont limités à 500 caractères et l'e-mail doit contenir un @.",
+      "presentation_empty": "Il n'y a rien à enregistrer.",
+      "profile_photo_unknown": "Cette photo n'existe plus. Téléversez-la à nouveau.",
+      "media_too_large": "Cette image est trop volumineuse. Formats acceptés : JPEG, PNG et WebP, jusqu'à 5 Mo.",
+      "media_type": "Ce fichier n'est pas une image acceptée. Formats acceptés : JPEG, PNG et WebP, jusqu'à 5 Mo.",
+      "media_dimensions": "Cette image est trop grande en pixels (8 000 × 8 000 au maximum). Formats acceptés : JPEG, PNG et WebP, jusqu'à 5 Mo.",
+      "media_alt_text_required": "Saisissez le texte alternatif de l'image en français.",
+      "media_alt_text_too_long": "Le texte alternatif est limité à 250 caractères.",
+      "media_file_required": "Choisissez un fichier image (JPEG, PNG ou WebP, jusqu'à 5 Mo).",
+      "content_version_conflict": "Le contenu a été modifié par quelqu'un d'autre. Rechargez la page puis réessayez.",
+      "media_not_allowed": "Cette image ne peut pas être utilisée ici."
+    },
+    "homeTitle": {
+      "label": "Titre principal",
+      "hint": "Sans titre, la page d'accueil affiche le nom du studio. Un titre court dit ce qu'on vient y faire.",
+      "tooLong": "Le titre principal peut compter 80 caractères au plus.",
+      "changedByAt": "Modifié par {{name}} le {{date}}.",
+      "changedBy": "Modifié par {{name}}.",
+      "changedAt": "Modifié le {{date}}."
+    }
+  },
+  "about": {
+    "title": "À propos",
+    "description": "À propos d'Iris : version, licence et code source de l'application.",
+    "version": "Version {{version}}",
+    "revision": "Révision du code source {{revision}}",
+    "license": "Licence",
+    "licenseName": "GNU Affero General Public License v3.0",
+    "licenseLink": "Lire la licence",
+    "sourceLink": "Voir le code source",
+    "intro": "Iris est l’application de réservation du studio : planning, réservations, liste d’attente, cartes et compte élève, sur le web et sur mobile.",
+    "sourceNote": "Iris est un logiciel libre. Vous pouvez consulter, réutiliser et modifier son code source selon les termes de la licence GNU Affero GPL v3.0. Si vous utilisez une version modifiée d’Iris en ligne, vous devez en proposer le code source à vos utilisateurs.",
+    "privacy": "Le studio qui exploite ce service est responsable de vos données. Consultez sa politique de confidentialité et ses conditions d’utilisation."
+  },
+  "privacy": {
+    "account": {
+      "heading": "Vos données",
+      "data": "Télécharger mes données",
+      "delete": "Supprimer mon compte"
+    },
+    "data": {
+      "title": "Télécharger mes données",
+      "intro": "Obtenez une copie de vos données personnelles : profil, préférences, réservations, liste d'attente, cartes, paiements et réglages de notifications.",
+      "pdf": "Télécharger un document lisible (PDF)",
+      "json": "Télécharger un fichier exploitable (JSON)",
+      "limit": "Vous pouvez télécharger vos données jusqu'à 5 fois par heure.",
+      "webOnly": "Les téléchargements sont disponibles depuis le site web."
+    },
+    "delete": {
+      "title": "Supprimer mon compte",
+      "intro": "La suppression de votre compte est définitive. Voici ce qui se passe :",
+      "consequence": {
+        "bookings": "Vos réservations à venir sont annulées selon les règles de remboursement habituelles.",
+        "waitlist": "Vos inscriptions en liste d'attente sont retirées.",
+        "passes": "Les séances restantes de vos cartes sont perdues, sauf si la carte est remboursée avant, selon la règle des cartes inutilisées.",
+        "payments": "Votre nom et votre e-mail ne sont conservés que sur les paiements et remboursements, pendant 10 ans, pour la comptabilité légale.",
+        "anonymised": "Votre profil, vos préférences et vos appareils sont supprimés, vous ne pouvez plus vous connecter, et vos anciennes réservations apparaissent sous « Ancien élève »."
+      },
+      "phrasePrompt": "Pour confirmer, saisissez {{phrase}} ci-dessous.",
+      "phraseLabel": "Phrase de confirmation",
+      "confirm": "Supprimer mon compte",
+      "cancel": "Garder mon compte",
+      "staff": "Les propriétaires et les professeurs ne peuvent pas supprimer leur compte ici. Demandez d'abord à la propriétaire du studio de retirer votre accès dans la section Équipe."
+    },
+    "agreement": {
+      "title": "Accord mis à jour",
+      "intro": "Les conditions d'utilisation et la politique de confidentialité ont changé. Lisez-les et acceptez-les pour continuer à utiliser Iris.",
+      "accept": "J'accepte"
+    },
+    "editor": {
+      "title": "Accord utilisateur",
+      "open": "Modifier l'accord utilisateur",
+      "intro": "Brouillon de la version {{version}}. La publication crée une nouvelle version non modifiable.",
+      "frRequired": "Le texte en français est obligatoire.",
+      "save": "Enregistrer le brouillon",
+      "saved": "Le brouillon est enregistré.",
+      "saveFirst": "Enregistrez le brouillon avant de publier.",
+      "publish": "Publier",
+      "publishTitle": "Publier cette version ?",
+      "consequenceImmutable": "Une version publiée ne peut plus être modifiée.",
+      "consequenceAccept": "Chaque élève devra l'accepter à sa prochaine connexion.",
+      "published": "La version {{version}} est publiée.",
+      "stale": "Quelqu'un a modifié ce brouillon depuis votre ouverture. Votre texte n'a pas été enregistré.",
+      "loadLatest": "Charger le dernier brouillon (abandonner mon texte)",
+      "keepMine": "Garder mon texte et remplacer le dernier brouillon"
+    },
+    "errors": {
+      "generic": "Une erreur est survenue. Veuillez réessayer.",
+      "agreement": {
+        "acceptance_required": "Vous devez d'abord accepter l'accord mis à jour.",
+        "not_published": "Aucun accord n'a encore été publié.",
+        "not_latest": "Une version plus récente a été publiée. Lisez-la et acceptez-la.",
+        "draft_stale": "Quelqu'un a modifié ce brouillon depuis votre ouverture.",
+        "draft_missing": "Il n'y a pas encore de brouillon à publier.",
+        "texts_missing": "Les conditions et la politique de confidentialité en français sont obligatoires avant publication."
+      },
+      "privacy": {
+        "export_rate_limited": "Vous avez atteint la limite de téléchargements. Réessayez dans une heure.",
+        "export_unavailable": "Le téléchargement est indisponible pour le moment. Réessayez plus tard.",
+        "export_format_invalid": "Ce format de téléchargement n'est pas disponible.",
+        "deletion_role_conflict": "Les propriétaires et les professeurs ne peuvent pas supprimer leur compte tant qu'ils ont un rôle d'enseignement.",
+        "deletion_phrase_invalid": "La phrase de confirmation ne correspond pas. Vérifiez-la et réessayez."
+      }
+    }
+  },
+  "ui": {
+    "toast": {
+      "close": "Fermer"
+    },
+    "form": {
+      "save": "Enregistrer",
+      "cancel": "Annuler"
+    },
+    "list": {
+      "rowActions": "Actions pour {{name}}",
+      "loadMore": "Voir plus"
+    }
+  },
+  "richText": {
+    "cancel": "Annuler",
+    "opensInNewTab": "s’ouvre dans un nouvel onglet",
+    "toolbar": {
+      "label": "Mise en forme du texte",
+      "h2": "Titre 2",
+      "h3": "Titre 3",
+      "bold": "Gras",
+      "italic": "Italique",
+      "ul": "Liste à puces",
+      "ol": "Liste numérotée",
+      "link": "Lien",
+      "image": "Image"
+    },
+    "body": {
+      "fr": "Texte (français)",
+      "en": "Texte (anglais)"
+    },
+    "language": {
+      "label": "Langue de saisie",
+      "fr": "Français",
+      "en": "Anglais"
+    },
+    "preview": {
+      "toggle": "Aperçu",
+      "fr": "Aperçu (français)",
+      "en": "Aperçu (anglais)"
+    },
+    "link": {
+      "title": "Insérer un lien",
+      "address": "Adresse web",
+      "text": "Texte du lien (facultatif)",
+      "insert": "Insérer le lien",
+      "invalid": "Saisissez une adresse commençant par https://, mailto: ou tel:, ou une page de ce site commençant par /."
+    },
+    "image": {
+      "title": "Insérer une image",
+      "altFr": "Texte alternatif (français)",
+      "altEn": "Texte alternatif (anglais)",
+      "altEnHelp": "Facultatif. Si vous le laissez vide, le texte français est utilisé.",
+      "altRequired": "Saisissez le texte alternatif français de l’image.",
+      "choose": "Choisir une image",
+      "help": "JPEG, PNG ou WebP, 5 Mo maximum par défaut.",
+      "insert": "Insérer l’image"
+    },
+    "upload": {
+      "wrongType": "Ce fichier n’est pas une image acceptée. Formats acceptés : JPEG, PNG et WebP.",
+      "tooLarge": "Cette image est trop volumineuse. La limite par défaut est de 5 Mo.",
+      "unreadable": "Ce fichier n’a pas pu être lu comme une image. Choisissez-en un autre.",
+      "dimensions": "Cette image est trop grande en pixels (8 000 × 8 000 au maximum).",
+      "failed": "L’image n’a pas pu être envoyée. Votre texte est conservé. Réessayez."
+    },
+    "errors": {
+      "link": "Le lien « {{url}} » n’est pas autorisé. Utilisez https://, mailto:, tel: ou une page de ce site commençant par /.",
+      "imageAlt": "Une image n’a pas de texte alternatif. Ajoutez le texte alternatif français avant d’enregistrer."
+    },
+    "conflict": {
+      "title": "Ce texte a été modifié par quelqu’un d’autre",
+      "changedByAt": "Modifié par {{name}} le {{date}}.",
+      "changedBy": "Modifié par {{name}}.",
+      "anotherStaff": "un autre membre de l’équipe",
+      "kept": "Votre texte est toujours dans l’éditeur.",
+      "copy": "Copier mon texte",
+      "copied": "Votre texte a été copié.",
+      "load": "Charger la dernière version",
+      "confirmTitle": "Charger la dernière version ?",
+      "confirmLoss": "Votre texte non enregistré sera perdu.",
+      "confirmAction": "Remplacer par la dernière version"
+    }
+  },
+  "publicChrome": {
+    "announcement": {
+      "region": "Annonce",
+      "close": "Fermer l'annonce"
+    },
+    "social": {
+      "label": "Réseaux sociaux",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "youtube": "YouTube",
+      "tiktok": "TikTok",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "boot": {
+    "loading": "Chargement"
+  },
+  "rework": {
+    "public": {
+      "pageUnavailableTitle": "Page indisponible",
+      "classErrorTitle": "Cours indisponible"
+    },
+    "student": {
+      "payment": {
+        "title": "Votre paiement"
+      },
+      "invitation": {
+        "title": "Invitation à enseigner",
+        "missingTitle": "Lien d’invitation incomplet",
+        "missingBody": "Ce lien d’invitation est incomplet. Rouvrez le lien reçu par e-mail, ou demandez à la direction du studio de vous envoyer une nouvelle invitation.",
+        "welcome": "Bienvenue dans l’équipe d’enseignement. Avant d’utiliser l’espace d’administration, vous devrez configurer une application d’authentification.",
+        "goAdmin": "Aller à l’espace d’administration",
+        "acceptAs": "Accepter en tant que {{email}}. L’invitation ne fonctionne que pour l’adresse e-mail à laquelle elle a été envoyée, une seule fois, dans un délai de sept jours.",
+        "accept": "Accepter l’invitation",
+        "accepting": "Acceptation…",
+        "errorHint": "Si l’invitation a expiré ou a déjà été utilisée, demandez à la direction du studio d’en envoyer une nouvelle.",
+        "signInPrompt": "Connectez-vous, ou créez un compte avec l’adresse e-mail à laquelle l’invitation a été envoyée, puis revenez ici pour l’accepter.",
+        "signIn": "Se connecter",
+        "register": "Créer un compte",
+        "checking": "Vérification de votre connexion…"
+      }
+    },
+    "admin": {
+      "common": {
+        "discardChanges": "Annuler les modifications"
+      },
+      "settings": {
+        "regional": "Réglages régionaux"
+      },
+      "security": {
+        "events": {
+          "unknown": "Événement de sécurité",
+          "auth": {
+            "test_signin": {
+              "succeeded": "Connexion de test réussie",
+              "rejected": "Connexion de test refusée",
+              "signed_out": "Déconnexion du compte de test",
+              "reverified": "Connexion de test revérifiée",
+              "switched": "Changement de compte de test"
+            },
+            "test_session": {
+              "rejected": "Session de test refusée"
+            }
+          }
+        },
+        "colEvent": "Événement",
+        "colDate": "Date",
+        "filters": "Filtres"
+      },
+      "team": {
+        "colEmail": "E-mail",
+        "colStatus": "Statut",
+        "colExpires": "Expire le"
+      }
+    }
+  },
+  "booking": {
+    "dialog": {
+      "payWith": "Payer avec",
+      "online": "En ligne",
+      "pass": "Carte ({{count}} restantes)",
+      "voucher": "Bon cadeau",
+      "confirm": "Confirmer la réservation",
+      "cancel": "Annuler",
+      "joinWaitlist": "Rejoindre la liste d'attente",
+      "alreadyBooked": "Vous avez déjà réservé ce cours."
+    },
+    "confirmation": {
+      "title": "Réservation confirmée",
+      "addToCalendar": "Ajouter au calendrier",
+      "viewBooking": "Voir la réservation",
+      "done": "Terminé",
+      "paidWith": "Payé avec : {{method}}",
+      "pass": "Carte",
+      "creditsLeft_one": "{{count}} séance restante sur votre carte",
+      "creditsLeft_other": "{{count}} séances restantes sur votre carte"
+    }
+  },
+  "myPass": {
+    "button": "Mes séances",
+    "buttonA11y_one": "Mes séances, {{count}} séance restante",
+    "buttonA11y_other": "Mes séances, {{count}} séances restantes",
+    "title": "Mes séances",
+    "total_one": "{{count}} pratique restante",
+    "total_other": "{{count}} pratiques restantes",
+    "passLine": "{{count}} restantes · expire le {{date}}",
+    "expiresSoon": "expire bientôt",
+    "noPass": "Aucune carte active",
+    "upcoming": "À venir",
+    "noUpcoming": "Aucune réservation à venir",
+    "allBookings": "Toutes les réservations",
+    "buyPass": "Acheter une carte",
+    "seeMyPasses": "Voir mes cartes"
+  },
+  "pricing": {
+    "title": "Tarifs",
+    "bestValue": "Meilleur rapport qualité-prix",
+    "buy": "Acheter cette carte",
+    "singleClass": "Les cours à l'unité se réservent et se paient en ligne depuis le planning.",
+    "singleClassTitle": "À l'unité",
+    "singleClassFrom": "à partir de {{price}}",
+    "singleClassEach": "{{price}} le cours",
+    "seeSchedule": "Voir le planning",
+    "cancellation": "Politique d'annulation",
+    "intro": "Des cartes de cours à acheter en ligne et à utiliser pour réserver vos cours.",
+    "empty": "Aucune carte n'est proposée pour le moment.",
+    "practices_one": "{{count}} cours",
+    "practices_other": "{{count}} cours",
+    "validity": "Valable {{days}} jours",
+    "perPractice": "{{price}} par cours",
+    "buyTitle": "Acheter {{name}} pour {{price}} ?",
+    "confirm": "Confirmer l'achat",
+    "keep": "Pas maintenant",
+    "seeAll": "Voir tous les tarifs"
+  },
+  "profile": {
+    "title": "Mon profil",
+    "menuItem": "Mon profil",
+    "accountLink": "Gérer mon profil",
+    "identity": {
+      "title": "Identité",
+      "email": "E-mail",
+      "changeEmail": "Modifier",
+      "givenName": "Prénom",
+      "familyName": "Nom",
+      "splitHint": "Nous avons séparé votre nom en deux ; vérifiez-le.",
+      "publicDisplayName": "Nom public",
+      "publicDisplayNameHint": "Ce nom s’affiche sur la page des professeurs et dans le planning, sur la page du cours et dans la fenêtre de réservation, à la place de votre nom complet. Laissez vide pour afficher votre nom complet.",
+      "publicNameElsewhere": "Votre nom public se définit dans Mon profil.",
+      "publicNameLink": "Ouvrir Mon profil",
+      "emailUnavailable": "Cette adresse ne peut pas être modifiée ici pour le moment."
+    },
+    "contact": {
+      "title": "Coordonnées",
+      "phone": "Téléphone",
+      "line1": "Adresse",
+      "line2": "Complément d’adresse",
+      "postcode": "Code postal",
+      "city": "Ville",
+      "country": "Pays",
+      "removeAddress": "Supprimer l’adresse"
+    },
+    "birthDate": {
+      "title": "Date de naissance",
+      "label": "Date de naissance",
+      "choose": "Choisir une date",
+      "clear": "Effacer la date"
+    },
+    "purposeNote": "Le téléphone et l’adresse servent à vous contacter et figurent sur les factures ; la date de naissance sert uniquement à vérifier l’âge minimum de 16 ans. Ces champs sont facultatifs.",
+    "privacyLink": "Lire la politique de confidentialité",
+    "loading": "Chargement de votre profil…",
+    "editLink": "Modifier mon profil",
+    "notProvided": "Non renseigné",
+    "save": "Enregistrer",
+    "saved": "Profil enregistré",
+    "conflict": {
+      "title": "Votre profil a été modifié ailleurs",
+      "body": "Ces champs ont une valeur différente :",
+      "useCurrent": "Utiliser les valeurs actuelles",
+      "fields": {
+        "givenName": "Prénom",
+        "familyName": "Nom",
+        "publicDisplayName": "Nom public",
+        "phone": "Téléphone",
+        "address": "Adresse",
+        "birthDate": "Date de naissance"
+      },
+      "keepEditing": "Continuer ma saisie"
+    },
+    "pending": {
+      "waiting": "En attente de confirmation de {{email}}, valable jusqu’à {{time}}",
+      "resend": "Renvoyer",
+      "cancel": "Annuler"
+    },
+    "errors": {
+      "name_required": "Saisissez votre prénom et votre nom.",
+      "name_too_long": "Ce nom est trop long (80 caractères au maximum).",
+      "name_invalid": "Ce nom contient des caractères non autorisés.",
+      "public_name_invalid": "Ce nom public contient des caractères non autorisés.",
+      "public_name_too_long": "Ce nom public est trop long (60 caractères au maximum).",
+      "public_name_not_allowed": "Vous ne pouvez pas définir de nom public.",
+      "phone_invalid": "Ce numéro de téléphone n’est pas valide.",
+      "address_incomplete": "Complétez l’adresse (adresse, code postal, ville et pays) ou supprimez-la.",
+      "address_too_long": "Une partie de l’adresse est trop longue.",
+      "birth_date_invalid": "Saisissez une date de naissance valide.",
+      "load": "Votre profil n’a pas pu être chargé. Réessayez.",
+      "birth_date_future": "La date de naissance ne peut pas être dans le futur.",
+      "birth_date_under_minimum": "Vous devez avoir au moins 16 ans.",
+      "version_conflict": "Votre profil a été modifié ailleurs.",
+      "version_required": "Rechargez la page puis réessayez.",
+      "unknown": "Le profil n’a pas pu être enregistré. Réessayez."
+    }
+  },
+  "emailChange": {
+    "title": "Modifier mon e-mail",
+    "newEmail": "Nouvelle adresse e-mail",
+    "send": "Envoyer la confirmation",
+    "reauth": "Pour votre sécurité, reconnectez-vous avant de modifier votre adresse e-mail.",
+    "reauthAction": "Se reconnecter",
+    "sent": "Un lien de confirmation vient d’être envoyé à cette adresse.",
+    "confirm": {
+      "title": "Adresse e-mail modifiée",
+      "success": "Votre adresse e-mail a été modifiée. Connectez-vous avec la nouvelle adresse.",
+      "signIn": "Se connecter",
+      "working": "Confirmation en cours…",
+      "expired": "Ce lien a expiré ou a déjà été utilisé.",
+      "toProfile": "Aller à mon profil",
+      "unavailable": "Cette adresse ne peut pas être utilisée.",
+      "failed": "L’adresse n’a pas pu être confirmée pour le moment. Réessayez plus tard.",
+      "missing": "Ce lien de confirmation est incomplet. Rouvrez le lien reçu par e-mail.",
+      "retry": "Réessayer"
+    },
+    "errors": {
+      "email_change_not_allowed": "Les comptes de test ne peuvent pas modifier leur adresse.",
+      "email_unavailable": "Cette adresse ne peut pas être utilisée.",
+      "email_invalid": "Cette adresse e-mail n’est pas valide.",
+      "email_unchanged": "C’est déjà votre adresse actuelle.",
+      "email_change_unavailable": "La modification est indisponible pour le moment. Réessayez plus tard.",
+      "email_change_expired": "Ce lien a expiré ou a déjà été utilisé.",
+      "reauthentication_required": "Reconnectez-vous pour continuer.",
+      "rate_limited": "Trop de tentatives. Réessayez dans quelques minutes."
+    },
+    "pending": "En attente de confirmation de {{email}}. Le lien est valable jusqu’au {{until}}.",
+    "resend": "Renvoyer le lien",
+    "cancelChange": "Annuler le changement",
+    "resent": "Un nouveau lien de confirmation a été envoyé.",
+    "cancelled": "Le changement d’adresse e-mail a été annulé."
+  },
+  "myClass": {
+    "button": "Mon cours",
+    "a11yLabel": "Mon cours : ouvrir les présences de mon cours actuel",
+    "lookupFailed": "Nous n'avons pas trouvé votre cours.",
+    "openList": "Ouvrir mes cours"
+  },
+  "rosterContact": {
+    "title": "Coordonnées de l’élève",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "birthDate": "Date de naissance",
+    "notProvided": "Non renseigné",
+    "errors": {
+      "student_not_found": "Cet élève n’est pas inscrit à ce cours.",
+      "unavailable": "Les coordonnées sont indisponibles pour le moment. Réessayez.",
+      "unknown": "Les coordonnées n’ont pas pu être chargées. Réessayez."
+    }
+  },
+  "mapBlock": {
+    "toolbar": "Carte",
+    "dialog": {
+      "title": "Carte",
+      "address": "Adresse",
+      "search": "Rechercher",
+      "noResult": "Aucun lieu trouvé ; saisissez les coordonnées.",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "zoom": "Zoom",
+      "zoomCity": "Ville",
+      "zoomStreet": "Rue",
+      "zoomIn": "Zoom avant",
+      "zoomOut": "Zoom arrière",
+      "label": "Libellé ({{lang}})",
+      "addressText": "Adresse affichée ({{lang}})",
+      "preview": "Aperçu",
+      "apply": "Insérer la carte",
+      "remove": "Supprimer la carte",
+      "mapNotice": "L'ouverture de la carte charge des images de carte depuis OpenStreetMap.",
+      "openMap": "Ouvrir la carte",
+      "pinAtCentre": "Placer l'épingle au centre de la carte",
+      "mapLabel": "Carte : cliquez ou faites glisser l'épingle pour choisir le lieu"
+    },
+    "openInOsm": "Ouvrir dans OpenStreetMap",
+    "openInMaps": "Ouvrir dans l’application de cartes",
+    "attribution": "© contributeurs OpenStreetMap",
+    "load": "Afficher la carte",
+    "skip": "Passer la carte",
+    "use": "Utiliser la carte",
+    "notice": "L’affichage de cette carte transmet votre adresse IP et des informations sur votre navigateur à OpenStreetMap.",
+    "privacyLink": "En savoir plus sur la confidentialité",
+    "frameTitle": "Carte : {{label}}",
+    "loadError": "La carte n’a pas pu être chargée.",
+    "errors": {
+      "geocode_rate_limited": "Trop de recherches. Réessayez dans un instant.",
+      "geocode_unavailable": "La recherche d’adresse est indisponible. Saisissez les coordonnées.",
+      "map_invalid": "La carte est invalide : vérifiez les coordonnées et le zoom.",
+      "map_mismatch": "Les cartes du texte français et du texte anglais doivent avoir le même emplacement et le même zoom.",
+      "map_not_allowed": "Une carte ne peut être insérée que dans une page de contenu."
+    }
+  }
+}

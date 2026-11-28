@@ -1,0 +1,6 @@
+apiVersion: v2
+name: studio
+description: Iris studio content and class service
+type: application
+version: 0.2.2
+appVersion: "0.2.2"

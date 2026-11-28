@@ -1,0 +1,7 @@
+apiVersion: v2
+name: keycloak
+description: Keycloak identity provider for Iris (sign-in, MFA, recovery codes), one realm per environment
+type: application
+version: 0.2.2
+# renovate: datasource=docker depName=quay.io/keycloak/keycloak
+appVersion: "26.3.0"
