@@ -1,5 +1,6 @@
 # Getting started
 
+
 > **Development only.** The accounts and credentials below are published on purpose and work
 > only in the development and test Keycloak realms, which hold synthetic data. Their addresses
 > use the `.test` domain, which cannot reach real people. The seed command refuses to run in any
@@ -130,3 +131,5 @@ Recovery codes:
 - **Android:** run a development build with the `EXPO_PUBLIC_OIDC_*` settings from
   [identity-provider.md](../operations/identity-provider.md). The app opens the same Keycloak
   page in the system browser and returns to the app after sign-in.
+
+<!-- backport rehearsal -->
